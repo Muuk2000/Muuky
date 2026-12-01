@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T03:24+00:00",
+ "generated": "2026-12-01T10:03+00:00",
  "demo": false,
  "live": {
   "n": 426,
@@ -85,88 +85,88 @@
  },
  "live_offen": 0,
  "backtest": {
-  "n": 9982,
-  "hits": 4943,
-  "rate": 49.5,
+  "n": 9830,
+  "hits": 4860,
+  "rate": 49.4,
   "ci": 1.0,
-  "base_up": 50.9,
-  "edge": -1.3,
+  "base_up": 51.1,
+  "edge": -1.7,
   "by_group": {
    "Welt-Indizes": {
-    "n": 1604,
-    "rate": 48.1
+    "n": 1594,
+    "rate": 48.2
    },
    "Zinsen & Währungen": {
-    "n": 885,
-    "rate": 51.1
+    "n": 893,
+    "rate": 51.0
    },
    "Finanzen": {
-    "n": 1034,
-    "rate": 51.2
+    "n": 880,
+    "rate": 51.1
    },
    "Industrie": {
     "n": 681,
-    "rate": 49.2
+    "rate": 49.0
    },
    "Rüstung": {
     "n": 910,
-    "rate": 49.8
+    "rate": 49.9
    },
    "Energie & Versorger": {
-    "n": 910,
-    "rate": 50.0
+    "n": 912,
+    "rate": 49.9
    },
    "Gesundheit & Pharma": {
-    "n": 863,
-    "rate": 48.9
+    "n": 864,
+    "rate": 49.0
    },
    "Edelmetalle": {
-    "n": 436,
-    "rate": 50.7
+    "n": 438,
+    "rate": 50.5
    },
    "Industriemetalle": {
     "n": 520,
-    "rate": 48.1
+    "rate": 47.7
    },
    "Halbleiter": {
-    "n": 1251,
-    "rate": 49.9
+    "n": 1253,
+    "rate": 49.7
    },
    "AI": {
-    "n": 888,
+    "n": 885,
     "rate": 48.4
    }
   },
   "by_direction": {
    "steigt": {
-    "n": 5044,
-    "rate": 50.0
+    "n": 4943,
+    "rate": 50.2
    },
    "fällt": {
-    "n": 4938,
-    "rate": 49.0
+    "n": 4887,
+    "rate": 48.6
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 9982,
-    "rate": 49.5
+    "n": 9830,
+    "rate": 49.4
    },
    "Momentum (5 Tage)": {
-    "n": 9950,
+    "n": 9798,
     "rate": 49.0
    },
    "RSI-Extreme (Gegenbewegung)": {
-    "n": 812,
-    "rate": 54.9
+    "n": 777,
+    "rate": 55.0
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 6098,
+    "n": 5974,
     "rate": 50.2
    }
   },
-  "tage_x_werte": 14275,
-  "abdeckung": 70.3
+  "tage_x_werte": 14102,
+  "abdeckung": 70.1
  },
  "recent": [
   {
