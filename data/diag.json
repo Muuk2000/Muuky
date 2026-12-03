@@ -1,7 +1,9 @@
 {
- "news_google": 71,
- "news_yahoo": 3,
- "news_errors": [],
+ "news_google": 73,
+ "news_yahoo": 2,
+ "news_errors": [
+  "Google KBE: HTTP Error 429: Too Many Requests"
+ ],
  "sample": {
   "symbol": "^DJI",
   "query": "Dow Jones Börse aktuell",
