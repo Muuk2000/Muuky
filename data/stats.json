@@ -1,100 +1,100 @@
 {
- "generated": "2026-12-03T05:39+00:00",
+ "generated": "2026-12-03T21:04+00:00",
  "demo": false,
  "live": {
-  "n": 426,
-  "hits": 167,
-  "rate": 39.2,
-  "ci": 4.6,
-  "base_up": 60.6,
-  "edge": -21.4,
+  "n": 463,
+  "hits": 192,
+  "rate": 41.5,
+  "ci": 4.5,
+  "base_up": 61.8,
+  "edge": -20.3,
   "by_group": {
    "Welt-Indizes": {
-    "n": 80,
-    "rate": 47.5
+    "n": 84,
+    "rate": 50.0
    },
    "Zinsen & Währungen": {
-    "n": 29,
-    "rate": 37.9
+    "n": 31,
+    "rate": 41.9
    },
    "Finanzen": {
-    "n": 41,
-    "rate": 29.3
+    "n": 45,
+    "rate": 31.1
    },
    "Industrie": {
-    "n": 27,
-    "rate": 25.9
+    "n": 30,
+    "rate": 33.3
    },
    "Rüstung": {
-    "n": 35,
-    "rate": 42.9
+    "n": 40,
+    "rate": 50.0
    },
    "Energie & Versorger": {
-    "n": 37,
-    "rate": 35.1
+    "n": 40,
+    "rate": 40.0
    },
    "Gesundheit & Pharma": {
-    "n": 35,
-    "rate": 65.7
+    "n": 39,
+    "rate": 66.7
    },
    "Edelmetalle": {
     "n": 14,
     "rate": 71.4
    },
    "Industriemetalle": {
-    "n": 23,
-    "rate": 43.5
+    "n": 25,
+    "rate": 40.0
    },
    "Halbleiter": {
-    "n": 53,
-    "rate": 18.9
+    "n": 60,
+    "rate": 18.3
    },
    "AI": {
-    "n": 46,
-    "rate": 37.0
+    "n": 49,
+    "rate": 38.8
    }
   },
   "by_direction": {
    "steigt": {
-    "n": 185,
-    "rate": 49.7
+    "n": 209,
+    "rate": 53.6
    },
    "fällt": {
-    "n": 241,
-    "rate": 31.1
+    "n": 254,
+    "rate": 31.5
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 426,
-    "rate": 39.2
+    "n": 463,
+    "rate": 41.5
    },
    "Momentum (5 Tage)": {
-    "n": 425,
-    "rate": 41.2
+    "n": 462,
+    "rate": 44.2
    },
    "RSI-Extreme (Gegenbewegung)": {
     "n": 41,
     "rate": 63.4
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 310,
-    "rate": 41.6
+    "n": 336,
+    "rate": 43.5
    }
   }
  },
- "live_offen": 39,
+ "live_offen": 1,
  "backtest": {
-  "n": 9944,
-  "hits": 4920,
-  "rate": 49.5,
+  "n": 9949,
+  "hits": 4937,
+  "rate": 49.6,
   "ci": 1.0,
   "base_up": 51.3,
-  "edge": -1.9,
+  "edge": -1.7,
   "by_group": {
    "Welt-Indizes": {
-    "n": 1583,
-    "rate": 48.3
+    "n": 1582,
+    "rate": 48.5
    },
    "Zinsen & Währungen": {
     "n": 891,
@@ -102,191 +102,191 @@
    },
    "Finanzen": {
     "n": 1029,
-    "rate": 50.7
+    "rate": 51.1
    },
    "Industrie": {
-    "n": 677,
-    "rate": 49.3
+    "n": 676,
+    "rate": 49.6
    },
    "Rüstung": {
-    "n": 907,
-    "rate": 49.9
+    "n": 909,
+    "rate": 50.4
    },
    "Energie & Versorger": {
     "n": 907,
-    "rate": 50.1
+    "rate": 50.2
    },
    "Gesundheit & Pharma": {
-    "n": 862,
-    "rate": 49.0
+    "n": 863,
+    "rate": 49.1
    },
    "Edelmetalle": {
     "n": 435,
     "rate": 50.3
    },
    "Industriemetalle": {
-    "n": 518,
-    "rate": 47.5
+    "n": 519,
+    "rate": 47.4
    },
    "Halbleiter": {
-    "n": 1254,
+    "n": 1258,
     "rate": 49.4
    },
    "AI": {
-    "n": 881,
-    "rate": 48.4
+    "n": 880,
+    "rate": 48.5
    }
   },
   "by_direction": {
    "steigt": {
-    "n": 5008,
-    "rate": 50.5
+    "n": 5021,
+    "rate": 50.6
    },
    "fällt": {
-    "n": 4936,
-    "rate": 48.5
+    "n": 4928,
+    "rate": 48.6
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 9944,
-    "rate": 49.5
+    "n": 9949,
+    "rate": 49.6
    },
    "Momentum (5 Tage)": {
-    "n": 9913,
-    "rate": 49.2
+    "n": 9918,
+    "rate": 49.4
    },
    "RSI-Extreme (Gegenbewegung)": {
-    "n": 795,
+    "n": 790,
     "rate": 54.8
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 6079,
-    "rate": 50.1
+    "n": 6082,
+    "rate": 50.2
    }
   },
-  "tage_x_werte": 14287,
-  "abdeckung": 69.9
+  "tage_x_werte": 14294,
+  "abdeckung": 70.0
  },
  "recent": [
   {
-   "date": "2026-11-11",
-   "name": "Micron",
-   "symbol": "MU",
-   "pred": -1,
-   "chg": 11.89,
-   "hit": false
-  },
-  {
-   "date": "2026-11-11",
-   "name": "Rheinmetall",
-   "symbol": "RHM.DE",
-   "pred": -1,
-   "chg": -6.94,
+   "date": "2026-12-03",
+   "name": "Hensoldt",
+   "symbol": "HAG.DE",
+   "pred": 1,
+   "chg": 8.28,
    "hit": true
   },
   {
-   "date": "2026-11-11",
+   "date": "2026-12-03",
+   "name": "AMD",
+   "symbol": "AMD",
+   "pred": -1,
+   "chg": 7.14,
+   "hit": false
+  },
+  {
+   "date": "2026-12-03",
+   "name": "BAE Systems",
+   "symbol": "BA.L",
+   "pred": 1,
+   "chg": 5.69,
+   "hit": true
+  },
+  {
+   "date": "2026-12-03",
    "name": "Infineon",
    "symbol": "IFX.DE",
    "pred": -1,
-   "chg": 6.26,
+   "chg": 5.48,
    "hit": false
   },
   {
-   "date": "2026-11-11",
+   "date": "2026-12-03",
    "name": "Halbleiter US (ETF)",
    "symbol": "SOXX",
    "pred": -1,
-   "chg": 6.01,
+   "chg": 4.35,
    "hit": false
   },
   {
-   "date": "2026-11-11",
+   "date": "2026-12-03",
+   "name": "ASML",
+   "symbol": "ASML",
+   "pred": -1,
+   "chg": 4.33,
+   "hit": false
+  },
+  {
+   "date": "2026-12-03",
+   "name": "Erdgas (US)",
+   "symbol": "NG=F",
+   "pred": 1,
+   "chg": 3.58,
+   "hit": true
+  },
+  {
+   "date": "2026-12-03",
+   "name": "RWE",
+   "symbol": "RWE.DE",
+   "pred": 1,
+   "chg": 3.15,
+   "hit": true
+  },
+  {
+   "date": "2026-12-03",
    "name": "Halbleiter (ETF)",
    "symbol": "SMH",
    "pred": -1,
-   "chg": 4.82,
+   "chg": 3.02,
    "hit": false
   },
   {
-   "date": "2026-11-11",
-   "name": "TSMC",
-   "symbol": "TSM",
+   "date": "2026-12-03",
+   "name": "Banken (US, ETF)",
+   "symbol": "KBE",
    "pred": -1,
-   "chg": 4.25,
-   "hit": false
+   "chg": -2.03,
+   "hit": true
   },
   {
-   "date": "2026-11-11",
-   "name": "Broadcom",
-   "symbol": "AVGO",
-   "pred": -1,
-   "chg": 3.99,
-   "hit": false
-  },
-  {
-   "date": "2026-11-11",
-   "name": "Caterpillar",
-   "symbol": "CAT",
-   "pred": -1,
-   "chg": 2.91,
-   "hit": false
-  },
-  {
-   "date": "2026-11-11",
-   "name": "Nvidia",
-   "symbol": "NVDA",
-   "pred": -1,
-   "chg": 2.87,
-   "hit": false
-  },
-  {
-   "date": "2026-11-11",
-   "name": "Kospi",
-   "symbol": "^KS11",
-   "pred": -1,
-   "chg": 2.6,
-   "hit": false
-  },
-  {
-   "date": "2026-11-11",
-   "name": "AI & Big Data (ETF)",
-   "symbol": "AIQ",
-   "pred": -1,
-   "chg": 2.59,
-   "hit": false
-  },
-  {
-   "date": "2026-11-11",
-   "name": "Nasdaq 100",
-   "symbol": "^NDX",
-   "pred": -1,
-   "chg": 2.28,
-   "hit": false
-  },
-  {
-   "date": "2026-11-11",
+   "date": "2026-12-03",
    "name": "Microsoft",
    "symbol": "MSFT",
+   "pred": -1,
+   "chg": -1.98,
+   "hit": true
+  },
+  {
+   "date": "2026-12-03",
+   "name": "Lockheed Martin",
+   "symbol": "LMT",
    "pred": 1,
-   "chg": -2.26,
+   "chg": 1.92,
+   "hit": true
+  },
+  {
+   "date": "2026-12-03",
+   "name": "Luft/Rüstung US (ETF)",
+   "symbol": "ITA",
+   "pred": 1,
+   "chg": 1.47,
+   "hit": true
+  },
+  {
+   "date": "2026-12-03",
+   "name": "Deutsche Bank",
+   "symbol": "DBK.DE",
+   "pred": 1,
+   "chg": -1.4,
    "hit": false
   },
   {
-   "date": "2026-11-11",
-   "name": "Palantir",
-   "symbol": "PLTR",
-   "pred": -1,
-   "chg": 2.12,
-   "hit": false
-  },
-  {
-   "date": "2026-11-11",
-   "name": "Alphabet",
-   "symbol": "GOOGL",
-   "pred": -1,
-   "chg": 2.11,
+   "date": "2026-12-03",
+   "name": "Eli Lilly",
+   "symbol": "LLY",
+   "pred": 1,
+   "chg": -1.4,
    "hit": false
   }
  ],
