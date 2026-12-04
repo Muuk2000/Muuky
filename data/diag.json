@@ -1,8 +1,11 @@
 {
- "news_google": 73,
- "news_yahoo": 2,
+ "news_google": 71,
+ "news_yahoo": 4,
  "news_errors": [
-  "Google KBE: HTTP Error 429: Too Many Requests"
+  "Google ^KS11: HTTP Error 429: Too Many Requests",
+  "Google ITA: HTTP Error 429: Too Many Requests",
+  "Google EUAD: HTTP Error 429: Too Many Requests",
+  "Google HAG.DE: HTTP Error 429: Too Many Requests"
  ],
  "sample": {
   "symbol": "^DJI",

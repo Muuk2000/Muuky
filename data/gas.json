@@ -1,17 +1,16 @@
 {
- "price": 87.53,
- "d1": 4.53,
- "d7": -1.04,
- "d30": 2.9,
- "vs_sma50": 2.6,
- "vs_sma200": 43.8,
- "rsi": 50.8,
- "range_pctile": 92.0,
+ "price": 81.45,
+ "d1": -6.95,
+ "d7": -9.23,
+ "d30": -6.84,
+ "vs_sma50": -4.7,
+ "vs_sma200": 33.3,
+ "rsi": 44.2,
+ "range_pctile": 85.0,
  "low_1y": 26.6,
  "high_1y": 103.9,
- "vol30": 67.0,
+ "vol30": 70.0,
  "spark": [
-  79.25,
   82.05,
   79.52,
   82.57,
@@ -70,15 +69,13 @@
   83.2,
   85.83,
   83.74,
-  87.53
+  87.53,
+  81.45
  ],
- "henry_hub_eur_mwh": 11.0,
- "premium_x": 7.9,
- "points": 1,
- "state": "eher steigend",
- "why": [
-  "TTF über SMA50 und SMA200 (Aufwärtstrend)",
-  "Preis im oberen Bereich der 1-Jahres-Spanne (Perzentil 92)"
- ],
- "generated": "2026-12-03T05:40+00:00"
+ "henry_hub_eur_mwh": 11.6,
+ "premium_x": 7.0,
+ "points": 0,
+ "state": "neutral",
+ "why": [],
+ "generated": "2026-12-04T05:37+00:00"
 }

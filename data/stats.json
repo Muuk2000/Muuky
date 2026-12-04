@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-03T21:04+00:00",
+ "generated": "2026-12-04T05:36+00:00",
  "demo": false,
  "live": {
-  "n": 463,
+  "n": 464,
   "hits": 192,
-  "rate": 41.5,
+  "rate": 41.4,
   "ci": 4.5,
-  "base_up": 61.8,
+  "base_up": 61.6,
   "edge": -20.3,
   "by_group": {
    "Welt-Indizes": {
-    "n": 84,
-    "rate": 50.0
+    "n": 85,
+    "rate": 49.4
    },
    "Zinsen & Währungen": {
     "n": 31,
@@ -56,8 +56,8 @@
   },
   "by_direction": {
    "steigt": {
-    "n": 209,
-    "rate": 53.6
+    "n": 210,
+    "rate": 53.3
    },
    "fällt": {
     "n": 254,
@@ -66,70 +66,70 @@
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 463,
-    "rate": 41.5
+    "n": 464,
+    "rate": 41.4
    },
    "Momentum (5 Tage)": {
-    "n": 462,
-    "rate": 44.2
+    "n": 463,
+    "rate": 44.3
    },
    "RSI-Extreme (Gegenbewegung)": {
     "n": 41,
     "rate": 63.4
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 336,
-    "rate": 43.5
+    "n": 337,
+    "rate": 43.3
    }
   }
  },
- "live_offen": 1,
+ "live_offen": 38,
  "backtest": {
-  "n": 9949,
-  "hits": 4937,
-  "rate": 49.6,
+  "n": 9939,
+  "hits": 4935,
+  "rate": 49.7,
   "ci": 1.0,
   "base_up": 51.3,
-  "edge": -1.7,
+  "edge": -1.6,
   "by_group": {
    "Welt-Indizes": {
     "n": 1582,
-    "rate": 48.5
+    "rate": 48.6
    },
    "Zinsen & Währungen": {
-    "n": 891,
+    "n": 892,
     "rate": 51.5
    },
    "Finanzen": {
-    "n": 1029,
-    "rate": 51.1
+    "n": 1027,
+    "rate": 51.2
    },
    "Industrie": {
     "n": 676,
     "rate": 49.6
    },
    "Rüstung": {
-    "n": 909,
-    "rate": 50.4
+    "n": 906,
+    "rate": 50.2
    },
    "Energie & Versorger": {
     "n": 907,
-    "rate": 50.2
+    "rate": 50.3
    },
    "Gesundheit & Pharma": {
     "n": 863,
     "rate": 49.1
    },
    "Edelmetalle": {
-    "n": 435,
-    "rate": 50.3
+    "n": 432,
+    "rate": 50.5
    },
    "Industriemetalle": {
-    "n": 519,
+    "n": 517,
     "rate": 47.4
    },
    "Halbleiter": {
-    "n": 1258,
+    "n": 1257,
     "rate": 49.4
    },
    "AI": {
@@ -139,34 +139,34 @@
   },
   "by_direction": {
    "steigt": {
-    "n": 5021,
-    "rate": 50.6
+    "n": 5015,
+    "rate": 50.7
    },
    "fällt": {
-    "n": 4928,
+    "n": 4924,
     "rate": 48.6
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 9949,
-    "rate": 49.6
+    "n": 9939,
+    "rate": 49.7
    },
    "Momentum (5 Tage)": {
-    "n": 9918,
-    "rate": 49.4
+    "n": 9908,
+    "rate": 49.5
    },
    "RSI-Extreme (Gegenbewegung)": {
-    "n": 790,
+    "n": 789,
     "rate": 54.8
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 6082,
+    "n": 6075,
     "rate": 50.2
    }
   },
-  "tage_x_werte": 14294,
-  "abdeckung": 70.0
+  "tage_x_werte": 14287,
+  "abdeckung": 69.9
  },
  "recent": [
   {
