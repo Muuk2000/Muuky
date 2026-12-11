@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T09:51+00:00",
+ "generated": "2026-12-11T10:59+00:00",
  "demo": false,
  "live": {
   "n": 502,
@@ -85,24 +85,24 @@
  },
  "live_offen": 0,
  "backtest": {
-  "n": 9947,
-  "hits": 4935,
+  "n": 9949,
+  "hits": 4934,
   "rate": 49.6,
   "ci": 1.0,
-  "base_up": 51.3,
-  "edge": -1.7,
+  "base_up": 51.2,
+  "edge": -1.6,
   "by_group": {
    "Welt-Indizes": {
     "n": 1590,
     "rate": 48.3
    },
    "Zinsen & Währungen": {
-    "n": 885,
-    "rate": 51.8
+    "n": 883,
+    "rate": 51.5
    },
    "Finanzen": {
-    "n": 1024,
-    "rate": 50.3
+    "n": 1019,
+    "rate": 50.1
    },
    "Industrie": {
     "n": 679,
@@ -110,62 +110,62 @@
    },
    "Rüstung": {
     "n": 909,
-    "rate": 51.0
+    "rate": 51.2
    },
    "Energie & Versorger": {
     "n": 914,
-    "rate": 50.1
+    "rate": 50.2
    },
    "Gesundheit & Pharma": {
-    "n": 862,
-    "rate": 48.8
+    "n": 863,
+    "rate": 48.4
    },
    "Edelmetalle": {
-    "n": 421,
+    "n": 423,
     "rate": 51.3
    },
    "Industriemetalle": {
-    "n": 515,
-    "rate": 47.4
+    "n": 514,
+    "rate": 47.3
    },
    "Halbleiter": {
-    "n": 1260,
-    "rate": 49.7
+    "n": 1262,
+    "rate": 49.8
    },
    "AI": {
-    "n": 888,
-    "rate": 48.5
+    "n": 893,
+    "rate": 48.8
    }
   },
   "by_direction": {
    "steigt": {
-    "n": 5066,
-    "rate": 50.7
+    "n": 5070,
+    "rate": 50.5
    },
    "fällt": {
-    "n": 4881,
-    "rate": 48.5
+    "n": 4879,
+    "rate": 48.6
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 9947,
+    "n": 9949,
     "rate": 49.6
    },
    "Momentum (5 Tage)": {
-    "n": 9917,
-    "rate": 49.2
+    "n": 9919,
+    "rate": 49.3
    },
    "RSI-Extreme (Gegenbewegung)": {
-    "n": 781,
-    "rate": 54.5
+    "n": 785,
+    "rate": 54.6
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 6102,
-    "rate": 50.3
+    "n": 6113,
+    "rate": 50.1
    }
   },
-  "tage_x_werte": 14298,
+  "tage_x_werte": 14299,
   "abdeckung": 69.9
  },
  "recent": [
