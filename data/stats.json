@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T09:33+00:00",
+ "generated": "2026-12-17T01:51+00:00",
  "demo": false,
  "live": {
   "n": 502,
@@ -85,40 +85,40 @@
  },
  "live_offen": 0,
  "backtest": {
-  "n": 9915,
-  "hits": 4919,
-  "rate": 49.6,
+  "n": 9907,
+  "hits": 4924,
+  "rate": 49.7,
   "ci": 1.0,
-  "base_up": 51.0,
-  "edge": -1.4,
+  "base_up": 50.9,
+  "edge": -1.2,
   "by_group": {
    "Welt-Indizes": {
-    "n": 1576,
+    "n": 1572,
     "rate": 48.2
    },
    "Zinsen & Währungen": {
-    "n": 879,
+    "n": 880,
     "rate": 51.9
    },
    "Finanzen": {
-    "n": 1013,
-    "rate": 50.6
+    "n": 1011,
+    "rate": 51.1
    },
    "Industrie": {
     "n": 677,
-    "rate": 49.2
+    "rate": 49.3
    },
    "Rüstung": {
-    "n": 909,
-    "rate": 51.0
+    "n": 908,
+    "rate": 51.1
    },
    "Energie & Versorger": {
-    "n": 916,
-    "rate": 49.0
+    "n": 914,
+    "rate": 49.2
    },
    "Gesundheit & Pharma": {
-    "n": 853,
-    "rate": 48.4
+    "n": 854,
+    "rate": 48.2
    },
    "Edelmetalle": {
     "n": 429,
@@ -126,46 +126,46 @@
    },
    "Industriemetalle": {
     "n": 512,
-    "rate": 46.9
+    "rate": 47.1
    },
    "Halbleiter": {
-    "n": 1259,
+    "n": 1260,
     "rate": 49.8
    },
    "AI": {
-    "n": 892,
-    "rate": 49.1
+    "n": 890,
+    "rate": 49.2
    }
   },
   "by_direction": {
    "steigt": {
-    "n": 5065,
+    "n": 5054,
     "rate": 50.3
    },
    "fällt": {
-    "n": 4850,
-    "rate": 48.8
+    "n": 4853,
+    "rate": 49.1
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 9915,
-    "rate": 49.6
+    "n": 9907,
+    "rate": 49.7
    },
    "Momentum (5 Tage)": {
-    "n": 9886,
-    "rate": 49.3
+    "n": 9878,
+    "rate": 49.4
    },
    "RSI-Extreme (Gegenbewegung)": {
-    "n": 777,
-    "rate": 54.3
+    "n": 780,
+    "rate": 54.0
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 6096,
+    "n": 6092,
     "rate": 50.0
    }
   },
-  "tage_x_werte": 14247,
+  "tage_x_werte": 14244,
   "abdeckung": 69.9
  },
  "recent": [
