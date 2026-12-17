@@ -1,58 +1,55 @@
 {
- "generated": "2026-12-04T05:39+00:00",
+ "generated": "2026-12-17T11:19+00:00",
  "mode": "regelbasiert",
- "date": "2026-12-04",
- "words": 351,
+ "date": "2026-12-17",
+ "words": 330,
  "sections": [
   {
    "title": "Marktüberblick",
    "lines": [
-    "Stand 04.12.2026: 7 von 13 Weltindizes im Plus (Ø -0,6 %).",
-    "USA: Dow Jones -0,2 %, S&P 500 +0,1 %, Nasdaq 100 +0,9 %.",
-    "Europa: DAX +0,0 %, Euro Stoxx 50 +0,2 %, FTSE 100 +0,0 %.",
-    "Asien/Pazifik: Nikkei 225 -2,3 %, Hang Seng -1,0 %, Shanghai Comp. -1,4 %, Kospi -3,9 %, ASX 200 +0,4 %."
+    "Stand 17.12.2026: 10 von 13 Weltindizes im Plus (Ø +0,9 %).",
+    "USA: Dow Jones +0,4 %, S&P 500 +1,2 %, Nasdaq 100 +2,0 %.",
+    "Europa: DAX +1,2 %, Euro Stoxx 50 +1,3 %, FTSE 100 +0,3 %.",
+    "Asien/Pazifik: Nikkei 225 +3,0 %, Hang Seng -0,4 %, Shanghai Comp. -0,2 %, Kospi +2,3 %, ASX 200 +0,0 %."
    ]
   },
   {
    "title": "Branchen",
    "lines": [
-    "Stärkste Branchen heute: Halbleiter US (ETF) +4,3 %, Halbleiter (ETF) +3,0 %. Schwächste: Banken (US, ETF) -2,0 %, Finanzen Europa (ETF) -1,4 %.",
-    "Frühsignal (relative Stärke dreht nach oben, Kurs noch nicht bestätigt): Halbleiter US (ETF), AI & Big Data (ETF), Robotik & AI (ETF), Halbleiter (ETF).",
-    "Frühwarnung (relative Stärke lässt nach): Versicherer (US, ETF), Gesundheit (US, ETF), Financials (US, ETF).",
-    "Rohstoffe als mögliche Treiber: Gold -2,2 %, Öl (WTI) -1,0 %, Kupfer -0,9 %, US-Erdgas +0,7 %.",
-    "Zinsen und Währungen: US-Rendite 10 J. -0,0 %, Euro/Dollar -0,3 %, Dollar-Index +0,0 %."
+    "Stärkste Branchen heute: Halbleiter US (ETF) +6,6 %, Halbleiter (ETF) +5,5 %. Schwächste: Rüstung Europa (ETF) -1,8 %, Luft/Rüstung US (ETF) -1,5 %.",
+    "Frühsignal (relative Stärke dreht nach oben, Kurs noch nicht bestätigt): Robotik & AI (ETF), AI & Big Data (ETF), Halbleiter US (ETF), Halbleiter (ETF).",
+    "Rohstoffe als mögliche Treiber: Gold +1,6 %, Öl (WTI) +1,4 %, Kupfer +4,5 %, US-Erdgas +0,1 %.",
+    "Zinsen und Währungen: US-Rendite 10 J. +1,2 %, Euro/Dollar -0,5 %, Dollar-Index -0,3 %."
    ]
   },
   {
    "title": "Auffällige Einzelwerte",
    "lines": [
-    "AMD +7,1 % (Frühsignal: relative Stärke dreht nach oben (+16,6 % in 5 Tagen), Kurs noch nicht bestätigt). Schlagzeile: „Advanced Micro Devices, Inc. (AMD) Aktienkurs, Nachrichten, Kurs und Verlauf“ (Yahoo Finanzen Deutschland).",
-    "Micron +5,8 % (Frühsignal: relative Stärke dreht nach oben (+22,2 % in 5 Tagen), Kurs noch nicht bestätigt). Schlagzeile: „Leverage Shares 2x Micron Technology ETP Securities | IE00BKT66K01 | A3GUFU“ (extraETF).",
-    "Hensoldt +4,8 % (Starke Tagesbewegung +4,8 %). Schlagzeile: „Hensoldt (XTRA:HAG) Stock Looks Undervalued Based On Future Cash Flow“ (Simply Wall St.)."
+    "AMD +9,3 % (Frühsignal: relative Stärke dreht nach oben (+8,3 % in 5 Tagen), Kurs noch nicht bestätigt). Schlagzeile: „Radeon-Grafikkarten: Selbst das Schließen von Anwendungen konnte zum Problem werden“ (PC Games Hardware).",
+    "Micron +7,9 % (Starke Tagesbewegung +7,9 %). Schlagzeile: „Megatrend Folger: Micron – kurze Rally, neue Zweifel und eine entscheidende Woche“ (Der Aktionär).",
+    "Infineon +5,7 % (Frühsignal: relative Stärke dreht nach oben (+6,1 % in 5 Tagen), Kurs noch nicht bestätigt). Schlagzeile: „Infineon-Aktie legt kräftig zu: Das sind die Gründe“ (Der Aktionär)."
    ]
   },
   {
    "title": "Wirtschaft und Geopolitik",
    "lines": [
-    "China – Russland: Medienstimmung „unverändert“ (Ton -0,9 gegenüber -1,4 im 30-Tage-Schnitt).",
-    "Erdgas Europa (TTF): 81,5 €/MWh, -7,0 % heute, Lage „neutral“.",
-    "Bitcoin: 51.535 $, -12,5 % heute, Lage „neutral“.",
+    "USA – Russland: Medienstimmung „unverändert“ (Ton -0,8 gegenüber -1,9 im 30-Tage-Schnitt).",
+    "Erdgas Europa (TTF): 67,0 €/MWh, -6,5 % heute, Lage „eher fallend“.",
+    "Bitcoin: 45.703 $, +3,9 % heute, Lage „eher bärisch“.",
     "Konjunkturdaten sind nicht hinterlegt; keine Aussage dazu."
    ]
   },
   {
    "title": "Stimmung",
    "lines": [
-    "VIX 18,5 (+0,4 %): normale Schwankung; im Jahresvergleich Perzentil 65.",
-    "37 % der beobachteten Werte liegen über SMA50 und SMA200 (intakter Trend); 2 überkauft (RSI ≥ 70), 1 überverkauft (RSI ≤ 30).",
-    "Gesamtbild: eher vorsichtig."
+    "VIX 22,0 (-7,6 %): normale Schwankung; im Jahresvergleich Perzentil 83.",
+    "19 % der beobachteten Werte liegen über SMA50 und SMA200 (intakter Trend); 3 überkauft (RSI ≥ 70), 7 überverkauft (RSI ≤ 30).",
+    "Gesamtbild: gemischt/neutral."
    ]
   },
   {
    "title": "Ausblick",
    "lines": [
-    "09.12.: US-Notenbank Fed: Zinsentscheid",
-    "09.12.: Quartalszahlen Broadcom",
     "17.12.: EZB: Zinsentscheid",
     "17.12.: Quartalszahlen Micron",
     "Beobachten: Hält die relative Stärke der führenden Branchen? Bleiben überkaufte Werte oben, oder kommt ein Rücksetzer?"

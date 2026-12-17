@@ -1,16 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-09",
-   "what": "US-Notenbank Fed: Zinsentscheid",
-   "kind": "notenbank"
-  },
-  {
-   "date": "2026-12-09",
-   "what": "Quartalszahlen Broadcom",
-   "kind": "earnings"
-  },
-  {
    "date": "2026-12-17",
    "what": "EZB: Zinsentscheid",
    "kind": "notenbank"
