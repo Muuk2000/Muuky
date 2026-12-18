@@ -1,41 +1,41 @@
 {
- "generated": "2026-12-18T00:52+00:00",
+ "generated": "2026-12-18T10:50+00:00",
  "demo": false,
  "live": {
-  "n": 545,
+  "n": 557,
   "hits": 221,
-  "rate": 40.6,
+  "rate": 39.7,
   "ci": 4.1,
-  "base_up": 62.2,
-  "edge": -21.7,
+  "base_up": 62.3,
+  "edge": -22.6,
   "by_group": {
    "Welt-Indizes": {
-    "n": 94,
-    "rate": 50.0
+    "n": 100,
+    "rate": 47.0
    },
    "Zinsen & Währungen": {
-    "n": 39,
-    "rate": 41.0
+    "n": 40,
+    "rate": 40.0
    },
    "Finanzen": {
-    "n": 55,
-    "rate": 30.9
+    "n": 57,
+    "rate": 29.8
    },
    "Industrie": {
-    "n": 36,
-    "rate": 27.8
+    "n": 37,
+    "rate": 27.0
    },
    "Rüstung": {
     "n": 49,
     "rate": 46.9
    },
    "Energie & Versorger": {
-    "n": 50,
-    "rate": 38.0
+    "n": 51,
+    "rate": 37.3
    },
    "Gesundheit & Pharma": {
-    "n": 47,
-    "rate": 63.8
+    "n": 48,
+    "rate": 62.5
    },
    "Edelmetalle": {
     "n": 18,
@@ -56,81 +56,81 @@
   },
   "by_direction": {
    "steigt": {
-    "n": 243,
-    "rate": 53.1
+    "n": 247,
+    "rate": 52.2
    },
    "fällt": {
-    "n": 302,
-    "rate": 30.5
+    "n": 310,
+    "rate": 29.7
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 545,
-    "rate": 40.6
+    "n": 557,
+    "rate": 39.7
    },
    "Momentum (5 Tage)": {
-    "n": 544,
-    "rate": 41.7
+    "n": 556,
+    "rate": 41.2
    },
    "RSI-Extreme (Gegenbewegung)": {
     "n": 46,
     "rate": 67.4
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 376,
-    "rate": 44.4
+    "n": 383,
+    "rate": 44.1
    }
   }
  },
- "live_offen": 13,
+ "live_offen": 44,
  "backtest": {
-  "n": 9936,
-  "hits": 4901,
-  "rate": 49.3,
+  "n": 9812,
+  "hits": 4829,
+  "rate": 49.2,
   "ci": 1.0,
   "base_up": 51.2,
-  "edge": -1.9,
+  "edge": -2.0,
   "by_group": {
    "Welt-Indizes": {
-    "n": 1571,
-    "rate": 47.9
+    "n": 1580,
+    "rate": 47.6
    },
    "Zinsen & Währungen": {
-    "n": 877,
-    "rate": 51.7
+    "n": 878,
+    "rate": 51.6
    },
    "Finanzen": {
-    "n": 1019,
-    "rate": 50.4
+    "n": 1021,
+    "rate": 50.3
    },
    "Industrie": {
-    "n": 681,
-    "rate": 48.8
+    "n": 682,
+    "rate": 48.5
    },
    "Rüstung": {
-    "n": 912,
+    "n": 914,
     "rate": 50.4
    },
    "Energie & Versorger": {
-    "n": 916,
-    "rate": 49.1
+    "n": 917,
+    "rate": 49.3
    },
    "Gesundheit & Pharma": {
-    "n": 859,
-    "rate": 47.7
+    "n": 721,
+    "rate": 47.2
    },
    "Edelmetalle": {
-    "n": 430,
-    "rate": 52.3
+    "n": 429,
+    "rate": 52.2
    },
    "Industriemetalle": {
     "n": 514,
-    "rate": 46.7
+    "rate": 46.5
    },
    "Halbleiter": {
-    "n": 1264,
-    "rate": 49.7
+    "n": 1263,
+    "rate": 49.6
    },
    "AI": {
     "n": 893,
@@ -139,33 +139,33 @@
   },
   "by_direction": {
    "steigt": {
-    "n": 5061,
-    "rate": 50.3
+    "n": 4956,
+    "rate": 50.2
    },
    "fällt": {
-    "n": 4875,
-    "rate": 48.3
+    "n": 4856,
+    "rate": 48.2
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 9936,
-    "rate": 49.3
+    "n": 9812,
+    "rate": 49.2
    },
    "Momentum (5 Tage)": {
-    "n": 9907,
-    "rate": 49.1
+    "n": 9783,
+    "rate": 49.0
    },
    "RSI-Extreme (Gegenbewegung)": {
-    "n": 789,
-    "rate": 54.8
+    "n": 777,
+    "rate": 54.7
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 6109,
+    "n": 6020,
     "rate": 49.8
    }
   },
-  "tage_x_werte": 14279,
+  "tage_x_werte": 14109,
   "abdeckung": 69.9
  },
  "recent": [
@@ -283,10 +283,10 @@
   },
   {
    "date": "2026-12-17",
-   "name": "S&P 500",
-   "symbol": "^GSPC",
+   "name": "Siemens",
+   "symbol": "SIE.DE",
    "pred": -1,
-   "chg": 3.19,
+   "chg": 3.71,
    "hit": false
   }
  ],

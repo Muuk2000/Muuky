@@ -2,7 +2,7 @@
  "news_google": 72,
  "news_yahoo": 2,
  "news_errors": [
-  "Google ^DJI: HTTP Error 429: Too Many Requests",
+  "Google ^N225: HTTP Error 429: Too Many Requests",
   "Google 000001.SS: HTTP Error 429: Too Many Requests"
  ],
  "sample": {

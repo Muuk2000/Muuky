@@ -1,16 +1,5 @@
 {
- "events": [
-  {
-   "date": "2026-12-17",
-   "what": "EZB: Zinsentscheid",
-   "kind": "notenbank"
-  },
-  {
-   "date": "2026-12-17",
-   "what": "Quartalszahlen Micron",
-   "kind": "earnings"
-  }
- ],
+ "events": [],
  "errors": [],
  "hinweis": "Konjunkturdaten (z. B. Inflation, Arbeitsmarkt) sind nicht hinterlegt."
 }
