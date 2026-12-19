@@ -1,292 +1,292 @@
 {
- "generated": "2026-12-18T10:50+00:00",
+ "generated": "2026-12-19T00:46+00:00",
  "demo": false,
  "live": {
-  "n": 557,
-  "hits": 221,
-  "rate": 39.7,
-  "ci": 4.1,
-  "base_up": 62.3,
-  "edge": -22.6,
+  "n": 586,
+  "hits": 232,
+  "rate": 39.6,
+  "ci": 4.0,
+  "base_up": 63.0,
+  "edge": -23.4,
   "by_group": {
    "Welt-Indizes": {
-    "n": 100,
-    "rate": 47.0
+    "n": 103,
+    "rate": 45.6
    },
    "Zinsen & Währungen": {
-    "n": 40,
-    "rate": 40.0
+    "n": 42,
+    "rate": 40.5
    },
    "Finanzen": {
-    "n": 57,
-    "rate": 29.8
+    "n": 61,
+    "rate": 27.9
    },
    "Industrie": {
-    "n": 37,
-    "rate": 27.0
+    "n": 38,
+    "rate": 26.3
    },
    "Rüstung": {
-    "n": 49,
-    "rate": 46.9
+    "n": 52,
+    "rate": 48.1
    },
    "Energie & Versorger": {
-    "n": 51,
-    "rate": 37.3
+    "n": 55,
+    "rate": 38.2
    },
    "Gesundheit & Pharma": {
-    "n": 48,
-    "rate": 62.5
+    "n": 50,
+    "rate": 62.0
    },
    "Edelmetalle": {
-    "n": 18,
-    "rate": 55.6
+    "n": 20,
+    "rate": 60.0
    },
    "Industriemetalle": {
-    "n": 30,
-    "rate": 40.0
+    "n": 32,
+    "rate": 37.5
    },
    "Halbleiter": {
-    "n": 66,
-    "rate": 21.2
+    "n": 69,
+    "rate": 23.2
    },
    "AI": {
-    "n": 55,
-    "rate": 40.0
+    "n": 58,
+    "rate": 39.7
    }
   },
   "by_direction": {
    "steigt": {
-    "n": 247,
-    "rate": 52.2
+    "n": 255,
+    "rate": 52.9
    },
    "fällt": {
-    "n": 310,
-    "rate": 29.7
+    "n": 331,
+    "rate": 29.3
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 557,
-    "rate": 39.7
+    "n": 586,
+    "rate": 39.6
    },
    "Momentum (5 Tage)": {
-    "n": 556,
-    "rate": 41.2
+    "n": 585,
+    "rate": 40.9
    },
    "RSI-Extreme (Gegenbewegung)": {
     "n": 46,
     "rate": 67.4
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 383,
-    "rate": 44.1
+    "n": 394,
+    "rate": 43.9
    }
   }
  },
- "live_offen": 44,
+ "live_offen": 15,
  "backtest": {
-  "n": 9812,
-  "hits": 4829,
-  "rate": 49.2,
+  "n": 9801,
+  "hits": 4812,
+  "rate": 49.1,
   "ci": 1.0,
-  "base_up": 51.2,
-  "edge": -2.0,
+  "base_up": 51.4,
+  "edge": -2.3,
   "by_group": {
    "Welt-Indizes": {
-    "n": 1580,
+    "n": 1572,
     "rate": 47.6
    },
    "Zinsen & Währungen": {
-    "n": 878,
-    "rate": 51.6
+    "n": 874,
+    "rate": 51.5
    },
    "Finanzen": {
-    "n": 1021,
-    "rate": 50.3
+    "n": 899,
+    "rate": 49.8
    },
    "Industrie": {
-    "n": 682,
-    "rate": 48.5
+    "n": 678,
+    "rate": 48.2
    },
    "Rüstung": {
-    "n": 914,
+    "n": 911,
     "rate": 50.4
    },
    "Energie & Versorger": {
-    "n": 917,
-    "rate": 49.3
+    "n": 916,
+    "rate": 49.1
    },
    "Gesundheit & Pharma": {
-    "n": 721,
-    "rate": 47.2
+    "n": 858,
+    "rate": 47.4
    },
    "Edelmetalle": {
     "n": 429,
     "rate": 52.2
    },
    "Industriemetalle": {
-    "n": 514,
-    "rate": 46.5
+    "n": 513,
+    "rate": 46.2
    },
    "Halbleiter": {
-    "n": 1263,
-    "rate": 49.6
+    "n": 1260,
+    "rate": 49.8
    },
    "AI": {
-    "n": 893,
-    "rate": 48.8
+    "n": 891,
+    "rate": 48.6
    }
   },
   "by_direction": {
    "steigt": {
-    "n": 4956,
-    "rate": 50.2
+    "n": 4991,
+    "rate": 50.3
    },
    "fällt": {
-    "n": 4856,
-    "rate": 48.2
+    "n": 4810,
+    "rate": 47.9
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 9812,
-    "rate": 49.2
+    "n": 9801,
+    "rate": 49.1
    },
    "Momentum (5 Tage)": {
-    "n": 9783,
-    "rate": 49.0
+    "n": 9774,
+    "rate": 48.9
    },
    "RSI-Extreme (Gegenbewegung)": {
-    "n": 777,
-    "rate": 54.7
+    "n": 775,
+    "rate": 54.6
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 6020,
-    "rate": 49.8
+    "n": 5997,
+    "rate": 49.7
    }
   },
-  "tage_x_werte": 14109,
+  "tage_x_werte": 14090,
   "abdeckung": 69.9
  },
  "recent": [
   {
-   "date": "2026-12-17",
-   "name": "Nvidia",
-   "symbol": "NVDA",
-   "pred": -1,
-   "chg": 11.75,
-   "hit": false
-  },
-  {
-   "date": "2026-12-17",
-   "name": "Broadcom",
-   "symbol": "AVGO",
-   "pred": 1,
-   "chg": 7.87,
-   "hit": true
-  },
-  {
-   "date": "2026-12-17",
-   "name": "Palladium",
-   "symbol": "PA=F",
-   "pred": -1,
-   "chg": 7.4,
-   "hit": false
-  },
-  {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "name": "Micron",
    "symbol": "MU",
    "pred": 1,
-   "chg": 7.24,
-   "hit": true
-  },
-  {
-   "date": "2026-12-17",
-   "name": "TSMC",
-   "symbol": "TSM",
-   "pred": -1,
-   "chg": 7.1,
+   "chg": -6.22,
    "hit": false
   },
   {
-   "date": "2026-12-17",
-   "name": "Erdgas (US)",
-   "symbol": "NG=F",
-   "pred": 1,
-   "chg": -6.7,
-   "hit": false
-  },
-  {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "name": "Palantir",
    "symbol": "PLTR",
    "pred": 1,
-   "chg": 6.47,
+   "chg": 4.86,
    "hit": true
   },
   {
-   "date": "2026-12-17",
-   "name": "Alphabet",
-   "symbol": "GOOGL",
+   "date": "2026-12-18",
+   "name": "Lockheed Martin",
+   "symbol": "LMT",
    "pred": -1,
-   "chg": 5.23,
+   "chg": 3.18,
    "hit": false
   },
   {
-   "date": "2026-12-17",
-   "name": "Silber",
-   "symbol": "SI=F",
-   "pred": -1,
-   "chg": 4.93,
-   "hit": false
-  },
-  {
-   "date": "2026-12-17",
-   "name": "Kupfer",
-   "symbol": "HG=F",
-   "pred": -1,
-   "chg": 4.91,
-   "hit": false
-  },
-  {
-   "date": "2026-12-17",
-   "name": "Caterpillar",
-   "symbol": "CAT",
-   "pred": -1,
-   "chg": 4.59,
-   "hit": false
-  },
-  {
-   "date": "2026-12-17",
-   "name": "Kupferminen (ETF)",
-   "symbol": "COPX",
-   "pred": -1,
-   "chg": 4.4,
-   "hit": false
-  },
-  {
-   "date": "2026-12-17",
-   "name": "Platin",
-   "symbol": "PL=F",
-   "pred": -1,
-   "chg": 4.27,
-   "hit": false
-  },
-  {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "name": "Microsoft",
    "symbol": "MSFT",
    "pred": -1,
-   "chg": 4.0,
+   "chg": 2.95,
    "hit": false
   },
   {
-   "date": "2026-12-17",
-   "name": "Siemens",
-   "symbol": "SIE.DE",
+   "date": "2026-12-18",
+   "name": "Nvidia",
+   "symbol": "NVDA",
    "pred": -1,
-   "chg": 3.71,
+   "chg": 2.5,
+   "hit": false
+  },
+  {
+   "date": "2026-12-18",
+   "name": "Luft/Rüstung US (ETF)",
+   "symbol": "ITA",
+   "pred": 1,
+   "chg": 2.45,
+   "hit": true
+  },
+  {
+   "date": "2026-12-18",
+   "name": "Energie (US, ETF)",
+   "symbol": "XLE",
+   "pred": -1,
+   "chg": 2.32,
+   "hit": false
+  },
+  {
+   "date": "2026-12-18",
+   "name": "Brent Öl",
+   "symbol": "BZ=F",
+   "pred": -1,
+   "chg": -1.59,
+   "hit": true
+  },
+  {
+   "date": "2026-12-18",
+   "name": "Gold",
+   "symbol": "GC=F",
+   "pred": -1,
+   "chg": -1.59,
+   "hit": true
+  },
+  {
+   "date": "2026-12-18",
+   "name": "Dow Jones",
+   "symbol": "^DJI",
+   "pred": -1,
+   "chg": 1.23,
+   "hit": false
+  },
+  {
+   "date": "2026-12-18",
+   "name": "Financials (US, ETF)",
+   "symbol": "XLF",
+   "pred": -1,
+   "chg": 1.22,
+   "hit": false
+  },
+  {
+   "date": "2026-12-18",
+   "name": "AMD",
+   "symbol": "AMD",
+   "pred": 1,
+   "chg": 1.12,
+   "hit": true
+  },
+  {
+   "date": "2026-12-18",
+   "name": "JPMorgan",
+   "symbol": "JPM",
+   "pred": -1,
+   "chg": 1.11,
+   "hit": false
+  },
+  {
+   "date": "2026-12-18",
+   "name": "Transport (ETF)",
+   "symbol": "IYT",
+   "pred": -1,
+   "chg": 1.06,
+   "hit": false
+  },
+  {
+   "date": "2026-12-18",
+   "name": "Kupfer",
+   "symbol": "HG=F",
+   "pred": -1,
+   "chg": 1.02,
    "hit": false
   }
  ],
