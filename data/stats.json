@@ -1,41 +1,41 @@
 {
- "generated": "2026-12-19T00:46+00:00",
+ "generated": "2026-12-21T12:23+00:00",
  "demo": false,
  "live": {
-  "n": 586,
-  "hits": 232,
-  "rate": 39.6,
-  "ci": 4.0,
-  "base_up": 63.0,
-  "edge": -23.4,
+  "n": 601,
+  "hits": 237,
+  "rate": 39.4,
+  "ci": 3.9,
+  "base_up": 63.6,
+  "edge": -24.1,
   "by_group": {
    "Welt-Indizes": {
-    "n": 103,
-    "rate": 45.6
+    "n": 110,
+    "rate": 43.6
    },
    "Zinsen & Währungen": {
     "n": 42,
     "rate": 40.5
    },
    "Finanzen": {
-    "n": 61,
-    "rate": 27.9
+    "n": 63,
+    "rate": 27.0
    },
    "Industrie": {
-    "n": 38,
-    "rate": 26.3
+    "n": 39,
+    "rate": 25.6
    },
    "Rüstung": {
-    "n": 52,
-    "rate": 48.1
+    "n": 55,
+    "rate": 50.9
    },
    "Energie & Versorger": {
-    "n": 55,
-    "rate": 38.2
+    "n": 56,
+    "rate": 37.5
    },
    "Gesundheit & Pharma": {
-    "n": 50,
-    "rate": 62.0
+    "n": 51,
+    "rate": 62.7
    },
    "Edelmetalle": {
     "n": 20,
@@ -56,81 +56,81 @@
   },
   "by_direction": {
    "steigt": {
-    "n": 255,
-    "rate": 52.9
+    "n": 258,
+    "rate": 53.5
    },
    "fällt": {
-    "n": 331,
-    "rate": 29.3
+    "n": 343,
+    "rate": 28.9
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 586,
-    "rate": 39.6
+    "n": 601,
+    "rate": 39.4
    },
    "Momentum (5 Tage)": {
-    "n": 585,
-    "rate": 40.9
+    "n": 600,
+    "rate": 40.3
    },
    "RSI-Extreme (Gegenbewegung)": {
-    "n": 46,
-    "rate": 67.4
+    "n": 47,
+    "rate": 68.1
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 394,
-    "rate": 43.9
+    "n": 401,
+    "rate": 43.6
    }
   }
  },
- "live_offen": 15,
+ "live_offen": 38,
  "backtest": {
-  "n": 9801,
-  "hits": 4812,
+  "n": 9907,
+  "hits": 4866,
   "rate": 49.1,
   "ci": 1.0,
-  "base_up": 51.4,
-  "edge": -2.3,
+  "base_up": 51.5,
+  "edge": -2.4,
   "by_group": {
    "Welt-Indizes": {
-    "n": 1572,
-    "rate": 47.6
+    "n": 1570,
+    "rate": 47.5
    },
    "Zinsen & Währungen": {
-    "n": 874,
-    "rate": 51.5
+    "n": 872,
+    "rate": 51.7
    },
    "Finanzen": {
-    "n": 899,
-    "rate": 49.8
+    "n": 1020,
+    "rate": 50.2
    },
    "Industrie": {
     "n": 678,
-    "rate": 48.2
+    "rate": 48.1
    },
    "Rüstung": {
-    "n": 911,
-    "rate": 50.4
+    "n": 912,
+    "rate": 50.5
    },
    "Energie & Versorger": {
-    "n": 916,
-    "rate": 49.1
+    "n": 910,
+    "rate": 49.2
    },
    "Gesundheit & Pharma": {
-    "n": 858,
+    "n": 859,
     "rate": 47.4
    },
    "Edelmetalle": {
-    "n": 429,
-    "rate": 52.2
+    "n": 424,
+    "rate": 51.4
    },
    "Industriemetalle": {
-    "n": 513,
-    "rate": 46.2
+    "n": 512,
+    "rate": 46.1
    },
    "Halbleiter": {
-    "n": 1260,
-    "rate": 49.8
+    "n": 1259,
+    "rate": 50.0
    },
    "AI": {
     "n": 891,
@@ -139,34 +139,34 @@
   },
   "by_direction": {
    "steigt": {
-    "n": 4991,
-    "rate": 50.3
+    "n": 5055,
+    "rate": 50.4
    },
    "fällt": {
-    "n": 4810,
-    "rate": 47.9
+    "n": 4852,
+    "rate": 47.8
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 9801,
+    "n": 9907,
     "rate": 49.1
    },
    "Momentum (5 Tage)": {
-    "n": 9774,
-    "rate": 48.9
+    "n": 9878,
+    "rate": 48.8
    },
    "RSI-Extreme (Gegenbewegung)": {
-    "n": 775,
-    "rate": 54.6
+    "n": 782,
+    "rate": 54.5
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 5997,
-    "rate": 49.7
+    "n": 6086,
+    "rate": 49.8
    }
   },
-  "tage_x_werte": 14090,
-  "abdeckung": 69.9
+  "tage_x_werte": 14265,
+  "abdeckung": 69.8
  },
  "recent": [
   {
@@ -243,6 +243,14 @@
   },
   {
    "date": "2026-12-18",
+   "name": "Rheinmetall",
+   "symbol": "RHM.DE",
+   "pred": -1,
+   "chg": -1.38,
+   "hit": true
+  },
+  {
+   "date": "2026-12-18",
    "name": "Dow Jones",
    "symbol": "^DJI",
    "pred": -1,
@@ -259,34 +267,26 @@
   },
   {
    "date": "2026-12-18",
-   "name": "AMD",
-   "symbol": "AMD",
-   "pred": 1,
-   "chg": 1.12,
-   "hit": true
-  },
-  {
-   "date": "2026-12-18",
-   "name": "JPMorgan",
-   "symbol": "JPM",
+   "name": "Nikkei 225",
+   "symbol": "^N225",
    "pred": -1,
-   "chg": 1.11,
+   "chg": 1.2,
    "hit": false
   },
   {
    "date": "2026-12-18",
-   "name": "Transport (ETF)",
-   "symbol": "IYT",
+   "name": "DAX",
+   "symbol": "^GDAXI",
    "pred": -1,
-   "chg": 1.06,
+   "chg": 1.15,
    "hit": false
   },
   {
    "date": "2026-12-18",
-   "name": "Kupfer",
-   "symbol": "HG=F",
+   "name": "Euro Stoxx 50",
+   "symbol": "^STOXX50E",
    "pred": -1,
-   "chg": 1.02,
+   "chg": 1.15,
    "hit": false
   }
  ],

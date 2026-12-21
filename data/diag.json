@@ -1,9 +1,10 @@
 {
  "news_google": 72,
- "news_yahoo": 2,
+ "news_yahoo": 3,
  "news_errors": [
-  "Google ^N225: HTTP Error 429: Too Many Requests",
-  "Google 000001.SS: HTTP Error 429: Too Many Requests"
+  "Google IBB: HTTP Error 429: Too Many Requests",
+  "Google ALI=F: HTTP Error 429: Too Many Requests",
+  "Google AMD: HTTP Error 429: Too Many Requests"
  ],
  "sample": {
   "symbol": "^DJI",
