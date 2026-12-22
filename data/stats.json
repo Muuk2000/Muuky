@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-22T02:47+00:00",
+ "generated": "2026-12-22T12:09+00:00",
  "demo": false,
  "live": {
-  "n": 630,
-  "hits": 250,
-  "rate": 39.7,
+  "n": 639,
+  "hits": 255,
+  "rate": 39.9,
   "ci": 3.8,
-  "base_up": 63.5,
-  "edge": -23.8,
+  "base_up": 63.8,
+  "edge": -23.9,
   "by_group": {
    "Welt-Indizes": {
     "n": 115,
@@ -18,24 +18,24 @@
     "rate": 40.9
    },
    "Finanzen": {
-    "n": 67,
-    "rate": 26.9
+    "n": 69,
+    "rate": 27.5
    },
    "Industrie": {
-    "n": 41,
-    "rate": 26.8
+    "n": 42,
+    "rate": 26.2
    },
    "Rüstung": {
-    "n": 56,
-    "rate": 51.8
+    "n": 59,
+    "rate": 52.5
    },
    "Energie & Versorger": {
-    "n": 56,
-    "rate": 37.5
+    "n": 57,
+    "rate": 38.6
    },
    "Gesundheit & Pharma": {
-    "n": 55,
-    "rate": 61.8
+    "n": 56,
+    "rate": 62.5
    },
    "Edelmetalle": {
     "n": 22,
@@ -46,8 +46,8 @@
     "rate": 40.0
    },
    "Halbleiter": {
-    "n": 72,
-    "rate": 23.6
+    "n": 73,
+    "rate": 23.3
    },
    "AI": {
     "n": 61,
@@ -56,81 +56,81 @@
   },
   "by_direction": {
    "steigt": {
-    "n": 266,
-    "rate": 53.8
+    "n": 272,
+    "rate": 54.4
    },
    "fällt": {
-    "n": 364,
-    "rate": 29.4
+    "n": 367,
+    "rate": 29.2
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 630,
-    "rate": 39.7
+    "n": 639,
+    "rate": 39.9
    },
    "Momentum (5 Tage)": {
-    "n": 628,
-    "rate": 40.9
+    "n": 637,
+    "rate": 40.8
    },
    "RSI-Extreme (Gegenbewegung)": {
     "n": 48,
     "rate": 66.7
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 417,
+    "n": 422,
     "rate": 43.6
    }
   }
  },
- "live_offen": 9,
+ "live_offen": 39,
  "backtest": {
-  "n": 9747,
-  "hits": 4770,
-  "rate": 48.9,
+  "n": 9909,
+  "hits": 4852,
+  "rate": 49.0,
   "ci": 1.0,
   "base_up": 51.7,
   "edge": -2.7,
   "by_group": {
    "Welt-Indizes": {
-    "n": 1571,
-    "rate": 47.4
+    "n": 1572,
+    "rate": 47.3
    },
    "Zinsen & Währungen": {
-    "n": 869,
-    "rate": 51.3
+    "n": 870,
+    "rate": 51.1
    },
    "Finanzen": {
-    "n": 1017,
-    "rate": 50.0
+    "n": 1020,
+    "rate": 49.9
    },
    "Industrie": {
-    "n": 675,
-    "rate": 47.9
+    "n": 677,
+    "rate": 47.7
    },
    "Rüstung": {
-    "n": 765,
-    "rate": 50.1
+    "n": 914,
+    "rate": 50.4
    },
    "Energie & Versorger": {
-    "n": 907,
+    "n": 908,
     "rate": 49.3
    },
    "Gesundheit & Pharma": {
-    "n": 858,
-    "rate": 47.2
+    "n": 859,
+    "rate": 47.3
    },
    "Edelmetalle": {
-    "n": 424,
-    "rate": 51.7
+    "n": 425,
+    "rate": 51.8
    },
    "Industriemetalle": {
-    "n": 512,
-    "rate": 45.9
+    "n": 513,
+    "rate": 46.0
    },
    "Halbleiter": {
-    "n": 1259,
-    "rate": 49.9
+    "n": 1261,
+    "rate": 49.8
    },
    "AI": {
     "n": 890,
@@ -139,36 +139,52 @@
   },
   "by_direction": {
    "steigt": {
-    "n": 4994,
-    "rate": 50.3
+    "n": 5059,
+    "rate": 50.4
    },
    "fällt": {
-    "n": 4753,
+    "n": 4850,
     "rate": 47.5
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 9747,
-    "rate": 48.9
+    "n": 9909,
+    "rate": 49.0
    },
    "Momentum (5 Tage)": {
-    "n": 9718,
+    "n": 9879,
     "rate": 48.7
    },
    "RSI-Extreme (Gegenbewegung)": {
-    "n": 765,
-    "rate": 54.8
+    "n": 782,
+    "rate": 54.7
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 5964,
+    "n": 6086,
     "rate": 49.7
    }
   },
-  "tage_x_werte": 14067,
-  "abdeckung": 69.6
+  "tage_x_werte": 14293,
+  "abdeckung": 69.7
  },
  "recent": [
+  {
+   "date": "2026-12-21",
+   "name": "BAE Systems",
+   "symbol": "BA.L",
+   "pred": 1,
+   "chg": 5.25,
+   "hit": true
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Hensoldt",
+   "symbol": "HAG.DE",
+   "pred": 1,
+   "chg": 4.44,
+   "hit": true
+  },
   {
    "date": "2026-12-21",
    "name": "GE Aerospace",
@@ -200,6 +216,22 @@
    "pred": 1,
    "chg": 1.94,
    "hit": true
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Rheinmetall",
+   "symbol": "RHM.DE",
+   "pred": -1,
+   "chg": 1.94,
+   "hit": false
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Deutsche Bank",
+   "symbol": "DBK.DE",
+   "pred": -1,
+   "chg": 1.69,
+   "hit": false
   },
   {
    "date": "2026-12-21",
@@ -255,38 +287,6 @@
    "symbol": "GC=F",
    "pred": -1,
    "chg": -1.21,
-   "hit": true
-  },
-  {
-   "date": "2026-12-21",
-   "name": "ASX 200",
-   "symbol": "^AXJO",
-   "pred": -1,
-   "chg": 0.99,
-   "hit": false
-  },
-  {
-   "date": "2026-12-21",
-   "name": "Silber",
-   "symbol": "SI=F",
-   "pred": -1,
-   "chg": -0.96,
-   "hit": true
-  },
-  {
-   "date": "2026-12-21",
-   "name": "Hang Seng",
-   "symbol": "^HSI",
-   "pred": -1,
-   "chg": 0.95,
-   "hit": false
-  },
-  {
-   "date": "2026-12-21",
-   "name": "Novo Nordisk",
-   "symbol": "NVO",
-   "pred": -1,
-   "chg": -0.91,
    "hit": true
   }
  ],
