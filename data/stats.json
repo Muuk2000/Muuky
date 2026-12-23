@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-22T12:09+00:00",
+ "generated": "2026-12-23T01:32+00:00",
  "demo": false,
  "live": {
-  "n": 639,
-  "hits": 255,
-  "rate": 39.9,
+  "n": 646,
+  "hits": 259,
+  "rate": 40.1,
   "ci": 3.8,
-  "base_up": 63.8,
-  "edge": -23.9,
+  "base_up": 63.6,
+  "edge": -23.5,
   "by_group": {
    "Welt-Indizes": {
-    "n": 115,
-    "rate": 41.7
+    "n": 116,
+    "rate": 41.4
    },
    "Zinsen & Währungen": {
-    "n": 44,
-    "rate": 40.9
+    "n": 48,
+    "rate": 41.7
    },
    "Finanzen": {
     "n": 69,
@@ -38,12 +38,12 @@
     "rate": 62.5
    },
    "Edelmetalle": {
-    "n": 22,
-    "rate": 63.6
+    "n": 23,
+    "rate": 65.2
    },
    "Industriemetalle": {
-    "n": 35,
-    "rate": 40.0
+    "n": 36,
+    "rate": 41.7
    },
    "Halbleiter": {
     "n": 73,
@@ -56,119 +56,183 @@
   },
   "by_direction": {
    "steigt": {
-    "n": 272,
-    "rate": 54.4
+    "n": 276,
+    "rate": 54.3
    },
    "fällt": {
-    "n": 367,
-    "rate": 29.2
+    "n": 370,
+    "rate": 29.5
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 639,
-    "rate": 39.9
+    "n": 646,
+    "rate": 40.1
    },
    "Momentum (5 Tage)": {
-    "n": 637,
-    "rate": 40.8
+    "n": 644,
+    "rate": 41.0
    },
    "RSI-Extreme (Gegenbewegung)": {
     "n": 48,
     "rate": 66.7
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 422,
-    "rate": 43.6
+    "n": 423,
+    "rate": 43.5
    }
   }
  },
- "live_offen": 39,
+ "live_offen": 31,
  "backtest": {
-  "n": 9909,
-  "hits": 4852,
-  "rate": 49.0,
+  "n": 9709,
+  "hits": 4768,
+  "rate": 49.1,
   "ci": 1.0,
-  "base_up": 51.7,
-  "edge": -2.7,
+  "base_up": 51.5,
+  "edge": -2.4,
   "by_group": {
    "Welt-Indizes": {
-    "n": 1572,
-    "rate": 47.3
+    "n": 1564,
+    "rate": 47.4
    },
    "Zinsen & Währungen": {
-    "n": 870,
-    "rate": 51.1
+    "n": 871,
+    "rate": 51.3
    },
    "Finanzen": {
-    "n": 1020,
-    "rate": 49.9
+    "n": 1018,
+    "rate": 50.0
    },
    "Industrie": {
-    "n": 677,
-    "rate": 47.7
+    "n": 672,
+    "rate": 48.1
    },
    "Rüstung": {
-    "n": 914,
-    "rate": 50.4
+    "n": 908,
+    "rate": 50.7
    },
    "Energie & Versorger": {
-    "n": 908,
+    "n": 906,
     "rate": 49.3
    },
    "Gesundheit & Pharma": {
-    "n": 859,
-    "rate": 47.3
+    "n": 855,
+    "rate": 47.5
    },
    "Edelmetalle": {
     "n": 425,
     "rate": 51.8
    },
    "Industriemetalle": {
-    "n": 513,
-    "rate": 46.0
+    "n": 511,
+    "rate": 46.2
    },
    "Halbleiter": {
-    "n": 1261,
-    "rate": 49.8
+    "n": 1093,
+    "rate": 50.0
    },
    "AI": {
-    "n": 890,
-    "rate": 48.5
+    "n": 886,
+    "rate": 48.8
    }
   },
   "by_direction": {
    "steigt": {
-    "n": 5059,
+    "n": 4989,
     "rate": 50.4
    },
    "fällt": {
-    "n": 4850,
-    "rate": 47.5
+    "n": 4720,
+    "rate": 47.8
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 9909,
-    "rate": 49.0
+    "n": 9709,
+    "rate": 49.1
    },
    "Momentum (5 Tage)": {
-    "n": 9879,
-    "rate": 48.7
+    "n": 9680,
+    "rate": 48.9
    },
    "RSI-Extreme (Gegenbewegung)": {
-    "n": 782,
-    "rate": 54.7
+    "n": 748,
+    "rate": 54.8
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 6086,
-    "rate": 49.7
+    "n": 5921,
+    "rate": 49.8
    }
   },
-  "tage_x_werte": 14293,
-  "abdeckung": 69.7
+  "tage_x_werte": 14048,
+  "abdeckung": 69.5
  },
  "recent": [
+  {
+   "date": "2026-12-22",
+   "name": "Aluminium",
+   "symbol": "ALI=F",
+   "pred": -1,
+   "chg": -5.38,
+   "hit": true
+  },
+  {
+   "date": "2026-12-22",
+   "name": "Nasdaq 100",
+   "symbol": "^NDX",
+   "pred": 1,
+   "chg": -1.33,
+   "hit": false
+  },
+  {
+   "date": "2026-12-22",
+   "name": "Gold",
+   "symbol": "GC=F",
+   "pred": -1,
+   "chg": -0.57,
+   "hit": true
+  },
+  {
+   "date": "2026-12-22",
+   "name": "Euro/US-Dollar",
+   "symbol": "EURUSD=X",
+   "pred": -1,
+   "chg": 0.24,
+   "hit": false
+  },
+  {
+   "date": "2026-12-22",
+   "name": "US-Rendite 10 J.",
+   "symbol": "^TNX",
+   "pred": 1,
+   "chg": 0.02,
+   "hit": true
+  },
+  {
+   "date": "2026-12-22",
+   "name": "US-Rendite 5 J.",
+   "symbol": "^FVX",
+   "pred": 1,
+   "chg": -0.02,
+   "hit": false
+  },
+  {
+   "date": "2026-12-22",
+   "name": "Dollar-Index",
+   "symbol": "DX-Y.NYB",
+   "pred": 1,
+   "chg": 0.02,
+   "hit": true
+  },
+  {
+   "date": "2026-12-22",
+   "name": "US-Dollar/Yen",
+   "symbol": "JPY=X",
+   "pred": 1,
+   "chg": 0.0,
+   "hit": null
+  },
   {
    "date": "2026-12-21",
    "name": "BAE Systems",
@@ -224,70 +288,6 @@
    "pred": -1,
    "chg": 1.94,
    "hit": false
-  },
-  {
-   "date": "2026-12-21",
-   "name": "Deutsche Bank",
-   "symbol": "DBK.DE",
-   "pred": -1,
-   "chg": 1.69,
-   "hit": false
-  },
-  {
-   "date": "2026-12-21",
-   "name": "Finanzen Europa (ETF)",
-   "symbol": "EUFN",
-   "pred": -1,
-   "chg": 1.64,
-   "hit": false
-  },
-  {
-   "date": "2026-12-21",
-   "name": "AMD",
-   "symbol": "AMD",
-   "pred": 1,
-   "chg": -1.54,
-   "hit": false
-  },
-  {
-   "date": "2026-12-21",
-   "name": "Microsoft",
-   "symbol": "MSFT",
-   "pred": -1,
-   "chg": 1.46,
-   "hit": false
-  },
-  {
-   "date": "2026-12-21",
-   "name": "Bovespa",
-   "symbol": "^BVSP",
-   "pred": -1,
-   "chg": 1.41,
-   "hit": false
-  },
-  {
-   "date": "2026-12-21",
-   "name": "Roche (ADR)",
-   "symbol": "RHHBY",
-   "pred": -1,
-   "chg": 1.39,
-   "hit": false
-  },
-  {
-   "date": "2026-12-21",
-   "name": "Palantir",
-   "symbol": "PLTR",
-   "pred": 1,
-   "chg": 1.36,
-   "hit": true
-  },
-  {
-   "date": "2026-12-21",
-   "name": "Gold",
-   "symbol": "GC=F",
-   "pred": -1,
-   "chg": -1.21,
-   "hit": true
   }
  ],
  "method": "Prognose = Vorzeichen eines Punktesystems aus vier Indikatoren (Trend (Kurs über/unter SMA50); Momentum (5 Tage); RSI-Extreme (Gegenbewegung); Relative Stärke (Frühindikator)), nur ab Betrag 1.0. Sie nutzt ausschließlich Daten bis zum Vortagesschluss und wird morgens im Repo festgeschrieben. Bewertung: Schlusskurs des Tages gegen Vortagesschluss. Rückschau = dieselben Regeln auf die letzten 200 Handelstage, ohne spätere Daten; die Regeln wurden nicht an diesen Daten optimiert, sind aber vor der Rückschau festgelegt worden - Zufallstreffer sind möglich."
