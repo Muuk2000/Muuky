@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-22T12:14+00:00",
+ "generated": "2026-12-23T11:55+00:00",
  "mode": "regelbasiert",
- "date": "2026-12-22",
- "words": 350,
+ "date": "2026-12-23",
+ "words": 329,
  "sections": [
   {
    "title": "Marktüberblick",
    "lines": [
-    "Stand 22.12.2026: 9 von 13 Weltindizes im Plus (Ø +0,0 %).",
+    "Stand 23.12.2026: 9 von 13 Weltindizes im Plus (Ø +0,4 %).",
     "USA: Dow Jones +0,5 %, S&P 500 +0,7 %, Nasdaq 100 +0,3 %.",
-    "Europa: DAX +0,7 %, Euro Stoxx 50 +0,2 %, FTSE 100 +0,2 %.",
-    "Asien/Pazifik: Nikkei 225 -0,7 %, Hang Seng +0,1 %, Shanghai Comp. -0,6 %, Kospi -2,2 %, ASX 200 +0,2 %."
+    "Europa: DAX +1,9 %, Euro Stoxx 50 +1,2 %, FTSE 100 +1,3 %.",
+    "Asien/Pazifik: Nikkei 225 -2,0 %, Hang Seng +1,7 %, Shanghai Comp. -1,3 %, Kospi -1,3 %, ASX 200 +1,1 %."
    ]
   },
   {
@@ -19,34 +19,32 @@
     "Stärkste Branchen heute: Rüstung Europa (ETF) +4,3 %, Luft/Rüstung US (ETF) +1,9 %. Schwächste: Halbleiter US (ETF) -0,8 %, Halbleiter (ETF) -0,7 %.",
     "Frühsignal (relative Stärke dreht nach oben, Kurs noch nicht bestätigt): Halbleiter US (ETF), Halbleiter (ETF).",
     "Frühwarnung (relative Stärke lässt nach): Biotech (US, ETF), Industrials (US, ETF), Versorger (US, ETF).",
-    "Rohstoffe als mögliche Treiber: Gold -0,8 %, Öl (WTI) +0,9 %, Kupfer +0,4 %, US-Erdgas +3,2 %.",
-    "Zinsen und Währungen: US-Rendite 10 J. +0,6 %, Euro/Dollar +0,2 %, Dollar-Index -0,0 %."
+    "Rohstoffe als mögliche Treiber: Gold +0,3 %, Öl (WTI) -3,2 %, Kupfer +1,3 %, US-Erdgas -11,2 %.",
+    "Zinsen und Währungen: US-Rendite 10 J. +0,6 %, Euro/Dollar -0,2 %, Dollar-Index +0,1 %."
    ]
   },
   {
    "title": "Auffällige Einzelwerte",
    "lines": [
-    "GE Aerospace +2,9 % (Starke Tagesbewegung +2,9 %). Schlagzeile: „GE Aerospace (ex General Electric) Aktie News: GE Aerospace (ex General Electric) tendiert am Abend auf rotem Terrain“ (Finanzen.net).",
-    "Alphabet +2,7 % (Frühsignal: relative Stärke dreht nach oben (+4,4 % in 5 Tagen), Kurs noch nicht bestätigt). Schlagzeile: „Dank Alphabet-News: Mag7 geben Gas“ (Der Aktionär).",
-    "Infineon -2,4 %. Schlagzeile: „Infineon Aktie: Jahresendrallye hängt an der 52-Euro-Marke“ (AktienCheck.de)."
+    "GE Aerospace +2,9 % (Starke Tagesbewegung +2,9 %). Schlagzeile: „GE Aerospace (ex General Electric) Aktie News: GE Aerospace (ex General Electric) am Nachmittag mit Abschlägen“ (Finanzen.net).",
+    "Alphabet +2,7 % (Frühsignal: relative Stärke dreht nach oben (+4,4 % in 5 Tagen), Kurs noch nicht bestätigt). Schlagzeile: „Alphabet-Aktie an der NASDAQ fester: Erholung nach dem Oktober-Einbruch und was Analysten erwarten“ (Finanzen.net).",
+    "Broadcom +2,4 %. Schlagzeile: „Discount Optionsschein Call auf Broadcom Inc 390,00 / 420,00 18.3.2027“ (CMC Markets)."
    ]
   },
   {
    "title": "Wirtschaft und Geopolitik",
    "lines": [
-    "USA – China: Medienstimmung „unverändert“ (Ton -1,3 gegenüber -1,2 im 30-Tage-Schnitt).",
-    "USA – Russland: Medienstimmung „unverändert“ (Ton -1,2 gegenüber -1,8 im 30-Tage-Schnitt).",
-    "China – Russland: Medienstimmung „Anspannung steigt“ (Ton -2,0 gegenüber -1,7 im 30-Tage-Schnitt).",
-    "Erdgas Europa (TTF): 70,2 €/MWh, +2,7 % heute, Lage „neutral“.",
-    "Bitcoin: 45.359 $, +0,8 % heute, Lage „eher bärisch“.",
+    "USA – Russland: Medienstimmung „unverändert“ (Ton -1,3 gegenüber -1,8 im 30-Tage-Schnitt).",
+    "Erdgas Europa (TTF): 68,2 €/MWh, -2,7 % heute, Lage „eher fallend“.",
+    "Bitcoin: 47.194 $, -1,6 % heute, Lage „eher bärisch“.",
     "Konjunkturdaten sind nicht hinterlegt; keine Aussage dazu."
    ]
   },
   {
    "title": "Stimmung",
    "lines": [
-    "VIX 17,8 (+4,4 %): normale Schwankung; im Jahresvergleich Perzentil 52.",
-    "31 % der beobachteten Werte liegen über SMA50 und SMA200 (intakter Trend); 1 überkauft (RSI ≥ 70), 1 überverkauft (RSI ≤ 30).",
+    "VIX 17,3 (+1,6 %): normale Schwankung; im Jahresvergleich Perzentil 46.",
+    "32 % der beobachteten Werte liegen über SMA50 und SMA200 (intakter Trend); 1 überkauft (RSI ≥ 70), 2 überverkauft (RSI ≤ 30).",
     "Gesamtbild: gemischt/neutral."
    ]
   },
@@ -60,7 +58,6 @@
   {
    "title": "Anlegerperspektive",
    "lines": [
-    "Geopolitische Anspannung kann Rohstoffe, Rüstung und Schwankung treiben.",
     "Beobachtungen aus Kursdaten, keine Anlageberatung und keine Prognose."
    ]
   }

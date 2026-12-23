@@ -1,17 +1,16 @@
 {
- "price": 70.24,
- "d1": 2.66,
- "d7": -5.93,
- "d30": -14.86,
- "vs_sma50": -17.2,
- "vs_sma200": 11.1,
- "rsi": 40.9,
- "range_pctile": 70.0,
+ "price": 68.21,
+ "d1": -2.69,
+ "d7": -3.1,
+ "d30": -19.5,
+ "vs_sma50": -19.3,
+ "vs_sma200": 7.7,
+ "rsi": 38.9,
+ "range_pctile": 68.0,
  "low_1y": 27.4,
  "high_1y": 103.9,
  "vol30": 71.0,
  "spark": [
-  69.81,
   72.36,
   73.94,
   74.76,
@@ -70,12 +69,15 @@
   69.79,
   71.69,
   68.42,
-  70.24
+  70.09,
+  68.21
  ],
- "henry_hub_eur_mwh": 11.5,
- "premium_x": 6.1,
- "points": 0,
- "state": "neutral",
- "why": [],
- "generated": "2026-12-22T12:10+00:00"
+ "henry_hub_eur_mwh": 10.1,
+ "premium_x": 6.7,
+ "points": -1,
+ "state": "eher fallend",
+ "why": [
+  "Monatsmomentum -19 %"
+ ],
+ "generated": "2026-12-23T11:53+00:00"
 }

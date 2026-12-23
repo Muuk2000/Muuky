@@ -2,7 +2,7 @@
  "news_google": 74,
  "news_yahoo": 1,
  "news_errors": [
-  "Google PA=F: HTTP Error 429: Too Many Requests"
+  "Google BAYN.DE: HTTP Error 429: Too Many Requests"
  ],
  "sample": {
   "symbol": "^DJI",
