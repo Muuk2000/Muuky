@@ -1,5 +1,16 @@
 {
- "events": [],
+ "events": [
+  {
+   "date": "2027-01-14",
+   "what": "Quartalszahlen JPMorgan",
+   "kind": "earnings"
+  },
+  {
+   "date": "2027-01-14",
+   "what": "Quartalszahlen TSMC",
+   "kind": "earnings"
+  }
+ ],
  "errors": [],
  "hinweis": "Konjunkturdaten (z. B. Inflation, Arbeitsmarkt) sind nicht hinterlegt."
 }

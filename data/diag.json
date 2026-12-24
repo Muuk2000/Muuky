@@ -1,9 +1,7 @@
 {
- "news_google": 74,
- "news_yahoo": 1,
- "news_errors": [
-  "Google BAYN.DE: HTTP Error 429: Too Many Requests"
- ],
+ "news_google": 75,
+ "news_yahoo": 0,
+ "news_errors": [],
  "sample": {
   "symbol": "^DJI",
   "query": "Dow Jones Börse aktuell",

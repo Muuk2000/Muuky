@@ -1,17 +1,16 @@
 {
- "price": 47194.0,
- "d1": -1.64,
- "d7": 7.29,
- "d30": -22.9,
- "rsi": 41.7,
- "vs_sma50": -18.3,
- "vs_sma200": -31.2,
- "mayer": 0.69,
- "from_high": -51.3,
- "vol30": 86.0,
+ "price": 48224.0,
+ "d1": 2.61,
+ "d7": 7.71,
+ "d30": -19.29,
+ "rsi": 44.9,
+ "vs_sma50": -15.6,
+ "vs_sma200": -29.6,
+ "mayer": 0.7,
+ "from_high": -50.2,
+ "vol30": 87.0,
  "vol_long": 50.0,
  "spark": [
-  80024.0,
   80007.0,
   80805.0,
   81268.0,
@@ -70,22 +69,23 @@
   46406.0,
   44984.0,
   47984.0,
-  47194.0
+  46999.0,
+  48224.0
  ],
- "corr_nasdaq": 0.43,
+ "corr_nasdaq": 0.34,
  "fear_greed": {
-  "value": 10,
+  "value": 13,
   "label": "Extreme Fear",
-  "avg30": 9.5
+  "avg30": 9.6
  },
  "points": -1,
  "state": "eher bärisch",
  "why": [
   "Kurs unter SMA50 und SMA200 (Abwärtstrend)",
-  "Monatsmomentum -23 %",
-  "Überverkauft (RSI 42, Mayer-Multiple 0.69)",
-  "Extreme Angst im Markt (Fear & Greed 10) - historisch oft Gegenindikator",
-  "Volatilität erhöht (86 % p. a. gegenüber 50 % im Jahresschnitt)"
+  "Monatsmomentum -19 %",
+  "Überverkauft (RSI 45, Mayer-Multiple 0.70)",
+  "Extreme Angst im Markt (Fear & Greed 13) - historisch oft Gegenindikator",
+  "Volatilität erhöht (87 % p. a. gegenüber 50 % im Jahresschnitt)"
  ],
- "generated": "2026-12-23T11:53+00:00"
+ "generated": "2026-12-24T11:59+00:00"
 }

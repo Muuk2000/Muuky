@@ -4,194 +4,185 @@
    "symbol": "SOXX",
    "name": "Halbleiter US (ETF)",
    "group": "Halbleiter",
-   "rs5": 9.55,
-   "rs20": 12.94,
-   "state": "frueh_rein",
-   "d1": -0.82
-  },
-  {
-   "symbol": "SMH",
-   "name": "Halbleiter (ETF)",
-   "group": "Halbleiter",
-   "rs5": 8.0,
-   "rs20": 10.15,
-   "state": "frueh_rein",
-   "d1": -0.73
-  },
-  {
-   "symbol": "AIQ",
-   "name": "AI & Big Data (ETF)",
-   "group": "AI",
-   "rs5": 4.05,
-   "rs20": 10.11,
+   "rs5": -0.33,
+   "rs20": 8.77,
    "state": "fuehrend",
-   "d1": 0.64
-  },
-  {
-   "symbol": "BOTZ",
-   "name": "Robotik & AI (ETF)",
-   "group": "AI",
-   "rs5": 3.16,
-   "rs20": 9.09,
-   "state": "fuehrend",
-   "d1": 1.8
+   "d1": 1.79
   },
   {
    "symbol": "ITA",
    "name": "Luft/Rüstung US (ETF)",
    "group": "Rüstung",
-   "rs5": -1.42,
-   "rs20": 6.59,
+   "rs5": 2.34,
+   "rs20": 8.04,
    "state": "fuehrend",
-   "d1": 1.94
+   "d1": 1.32
+  },
+  {
+   "symbol": "AIQ",
+   "name": "AI & Big Data (ETF)",
+   "group": "AI",
+   "rs5": 1.51,
+   "rs20": 7.85,
+   "state": "fuehrend",
+   "d1": 1.33
   },
   {
    "symbol": "EUAD",
    "name": "Rüstung Europa (ETF)",
    "group": "Rüstung",
-   "rs5": -1.55,
-   "rs20": 6.44,
+   "rs5": 1.11,
+   "rs20": 7.34,
    "state": "fuehrend",
-   "d1": 4.29
+   "d1": 0.77
   },
   {
-   "symbol": "IBB",
-   "name": "Biotech (US, ETF)",
-   "group": "Gesundheit & Pharma",
-   "rs5": -2.46,
-   "rs20": 4.53,
-   "state": "frueh_raus",
-   "d1": 0.11
+   "symbol": "BOTZ",
+   "name": "Robotik & AI (ETF)",
+   "group": "AI",
+   "rs5": 0.15,
+   "rs20": 3.72,
+   "state": "fuehrend",
+   "d1": 0.03
   },
   {
    "symbol": "COPX",
    "name": "Kupferminen (ETF)",
    "group": "Industriemetalle",
-   "rs5": -0.36,
-   "rs20": 1.94,
+   "rs5": -0.84,
+   "rs20": 3.71,
    "state": "neutral",
-   "d1": -0.18
+   "d1": 1.54
+  },
+  {
+   "symbol": "SMH",
+   "name": "Halbleiter (ETF)",
+   "group": "Halbleiter",
+   "rs5": -0.17,
+   "rs20": 3.57,
+   "state": "fuehrend",
+   "d1": 1.76
   },
   {
    "symbol": "XLI",
    "name": "Industrials (US, ETF)",
    "group": "Industrie",
-   "rs5": -1.04,
-   "rs20": 0.92,
-   "state": "frueh_raus",
-   "d1": 0.79
-  },
-  {
-   "symbol": "XLB",
-   "name": "Materialien (US, ETF)",
-   "group": "Industriemetalle",
-   "rs5": -3.79,
-   "rs20": -3.89,
-   "state": "schwach",
-   "d1": 0.6
-  },
-  {
-   "symbol": "XLU",
-   "name": "Versorger (US, ETF)",
-   "group": "Energie & Versorger",
-   "rs5": -1.72,
-   "rs20": -4.57,
-   "state": "frueh_raus",
-   "d1": 0.52
-  },
-  {
-   "symbol": "XLF",
-   "name": "Financials (US, ETF)",
-   "group": "Finanzen",
-   "rs5": -1.4,
-   "rs20": -4.65,
-   "state": "schwach",
-   "d1": 0.46
-  },
-  {
-   "symbol": "XLV",
-   "name": "Gesundheit (US, ETF)",
-   "group": "Gesundheit & Pharma",
-   "rs5": -3.88,
-   "rs20": -4.86,
-   "state": "schwach",
-   "d1": 0.41
+   "rs5": 0.65,
+   "rs20": 2.13,
+   "state": "neutral",
+   "d1": 1.28
   },
   {
    "symbol": "XLE",
    "name": "Energie (US, ETF)",
    "group": "Energie & Versorger",
-   "rs5": 0.31,
-   "rs20": -4.98,
-   "state": "schwach",
-   "d1": 1.51
+   "rs5": 3.22,
+   "rs20": 0.02,
+   "state": "neutral",
+   "d1": 0.15
+  },
+  {
+   "symbol": "IBB",
+   "name": "Biotech (US, ETF)",
+   "group": "Gesundheit & Pharma",
+   "rs5": -3.09,
+   "rs20": -1.46,
+   "state": "frueh_raus",
+   "d1": 0.91
+  },
+  {
+   "symbol": "XLU",
+   "name": "Versorger (US, ETF)",
+   "group": "Energie & Versorger",
+   "rs5": -0.74,
+   "rs20": -1.72,
+   "state": "frueh_raus",
+   "d1": 0.6
   },
   {
    "symbol": "IYT",
    "name": "Transport (ETF)",
    "group": "Industrie",
-   "rs5": -3.56,
-   "rs20": -5.22,
+   "rs5": 0.02,
+   "rs20": -2.62,
+   "state": "neutral",
+   "d1": 1.34
+  },
+  {
+   "symbol": "XLF",
+   "name": "Financials (US, ETF)",
+   "group": "Finanzen",
+   "rs5": -0.11,
+   "rs20": -3.06,
    "state": "schwach",
-   "d1": 0.55
+   "d1": 0.49
   },
   {
    "symbol": "EUFN",
    "name": "Finanzen Europa (ETF)",
    "group": "Finanzen",
-   "rs5": -2.46,
-   "rs20": -5.94,
+   "rs5": 0.66,
+   "rs20": -3.26,
    "state": "schwach",
-   "d1": 1.64
+   "d1": 0.63
+  },
+  {
+   "symbol": "XLB",
+   "name": "Materialien (US, ETF)",
+   "group": "Industriemetalle",
+   "rs5": -1.18,
+   "rs20": -3.29,
+   "state": "schwach",
+   "d1": 0.86
+  },
+  {
+   "symbol": "XLV",
+   "name": "Gesundheit (US, ETF)",
+   "group": "Gesundheit & Pharma",
+   "rs5": -2.47,
+   "rs20": -4.64,
+   "state": "schwach",
+   "d1": 0.68
   },
   {
    "symbol": "KIE",
    "name": "Versicherer (US, ETF)",
    "group": "Finanzen",
-   "rs5": -2.71,
-   "rs20": -9.93,
+   "rs5": -1.24,
+   "rs20": -7.89,
    "state": "schwach",
-   "d1": 0.77
+   "d1": 0.47
   },
   {
    "symbol": "KBE",
    "name": "Banken (US, ETF)",
    "group": "Finanzen",
-   "rs5": -3.82,
-   "rs20": -13.64,
+   "rs5": -2.52,
+   "rs20": -12.25,
    "state": "schwach",
-   "d1": 0.03
+   "d1": 0.56
   }
  ],
- "generated": "2026-12-23T11:52+00:00",
+ "generated": "2026-12-24T11:58+00:00",
  "demo": false,
  "top_signals": [
   {
    "symbol": "ALI=F",
    "name": "Aluminium",
    "group": "Industriemetalle",
-   "d1": -4.84,
+   "d1": -2.84,
    "signals": [
-    "RSI 27: überverkauft - mögliche Gegenbewegung",
-    "Starke Tagesbewegung -4.8 %"
-   ]
-  },
-  {
-   "symbol": "KBE",
-   "name": "Banken (US, ETF)",
-   "group": "Finanzen",
-   "d1": 0.03,
-   "signals": [
-    "RSI 28: überverkauft - mögliche Gegenbewegung"
+    "RSI 25: überverkauft - mögliche Gegenbewegung",
+    "Starke Tagesbewegung -2.8 %"
    ]
   },
   {
    "symbol": "^IRX",
    "name": "US-Rendite 3 M.",
    "group": "Zinsen & Währungen",
-   "d1": 0.3,
+   "d1": 0.12,
    "signals": [
-    "RSI 81: überkauft - Rücksetzer-Risiko",
+    "RSI 84: überkauft - Rücksetzer-Risiko",
     "Nahe/auf 52-Wochen-Hoch - Ausbruch/Trendstärke"
    ]
   },
@@ -199,9 +190,9 @@
    "symbol": "EXX6.DE",
    "name": "Bundesanleihen (ETF)",
    "group": "Zinsen & Währungen",
-   "d1": -0.0,
+   "d1": -0.43,
    "signals": [
-    "Frühwarnung: relative Stärke lässt nach (-6.1 % in 5 Tagen), Kurs hält noch",
+    "Frühwarnung: relative Stärke lässt nach (-6.9 % in 5 Tagen), Kurs hält noch",
     "Golden Cross (SMA50 über SMA200) in den letzten 5 Tagen"
    ]
   },
@@ -209,78 +200,86 @@
    "symbol": "PA=F",
    "name": "Palladium",
    "group": "Edelmetalle",
-   "d1": 2.71,
+   "d1": 2.69,
    "signals": [
-    "Volumen 6.0x über Schnitt bei +2.7 % - Bewegung mit Überzeugung",
+    "Volumen 5.8x über Schnitt bei +2.7 % - Bewegung mit Überzeugung",
     "Starke Tagesbewegung +2.7 %"
    ]
   },
   {
-   "symbol": "GOOGL",
-   "name": "Alphabet",
+   "symbol": "NVDA",
+   "name": "Nvidia",
    "group": "AI",
-   "d1": 2.72,
+   "d1": 4.36,
    "signals": [
-    "Frühsignal: relative Stärke dreht nach oben (+4.4 % in 5 Tagen), Kurs noch nicht bestätigt",
-    "Starke Tagesbewegung +2.7 %"
+    "Frühsignal: relative Stärke dreht nach oben (+8.8 % in 5 Tagen), Kurs noch nicht bestätigt",
+    "Starke Tagesbewegung +4.4 %"
+   ]
+  },
+  {
+   "symbol": "SI=F",
+   "name": "Silber",
+   "group": "Edelmetalle",
+   "d1": 2.8,
+   "signals": [
+    "Volumen 4.1x über Schnitt bei +2.8 % - Bewegung mit Überzeugung",
+    "Starke Tagesbewegung +2.8 %"
    ]
   },
   {
    "symbol": "NG=F",
    "name": "Erdgas (US)",
    "group": "Energie & Versorger",
-   "d1": -11.18,
+   "d1": -12.08,
    "signals": [
-    "Starke Tagesbewegung -11.2 %"
+    "Starke Tagesbewegung -12.1 %"
+   ]
+  },
+  {
+   "symbol": "HG=F",
+   "name": "Kupfer",
+   "group": "Industriemetalle",
+   "d1": 1.89,
+   "signals": [
+    "Volumen 3.6x über Schnitt bei +1.9 % - Bewegung mit Überzeugung"
    ]
   },
   {
    "symbol": "^GSPC",
    "name": "S&P 500",
    "group": "Welt-Indizes",
-   "d1": 0.66,
+   "d1": 0.82,
    "signals": [
-    "Frühsignal: relative Stärke dreht nach oben (+0.9 % in 5 Tagen), Kurs noch nicht bestätigt"
-   ]
-  },
-  {
-   "symbol": "^FTSE",
-   "name": "FTSE 100",
-   "group": "Welt-Indizes",
-   "d1": 1.28,
-   "signals": [
-    "Frühwarnung: relative Stärke lässt nach (-2.5 % in 5 Tagen), Kurs hält noch"
+    "Frühsignal: relative Stärke dreht nach oben (+0.8 % in 5 Tagen), Kurs noch nicht bestätigt"
    ]
   },
   {
    "symbol": "^NSEI",
    "name": "Nifty 50",
    "group": "Welt-Indizes",
-   "d1": -0.14,
+   "d1": -0.96,
    "signals": [
-    "Frühwarnung: relative Stärke lässt nach (-6.5 % in 5 Tagen), Kurs hält noch"
+    "Frühwarnung: relative Stärke lässt nach (-3.6 % in 5 Tagen), Kurs hält noch"
    ]
   }
  ],
  "groups": [
   {
    "name": "Welt-Indizes",
-   "comment": "Welt-Indizes: Tagesstimmung freundlich (Ø +0.4 %, 9 von 13 im Plus). Stärkster: DAX (+1.9 %), schwächster: Nikkei 225 (-2.0 %). Auf Monatssicht Ø +3.3 %.",
+   "comment": "Welt-Indizes: Tagesstimmung freundlich (Ø +0.5 %, 11 von 13 im Plus). Stärkster: DAX (+1.4 %), schwächster: Nifty 50 (-1.0 %). Auf Monatssicht Ø +3.9 %.",
    "items": [
     {
      "symbol": "^DJI",
      "name": "Dow Jones",
-     "price": 49799.83,
-     "d1": 0.45,
-     "d5": 2.68,
-     "m1": 1.43,
-     "rsi": 48.1,
-     "vs_sma50": -2.45,
-     "vs_sma200": -2.05,
-     "from_high": -8.37,
+     "price": 50106.46,
+     "d1": 0.65,
+     "d5": 4.57,
+     "m1": 1.03,
+     "rsi": 50.7,
+     "vs_sma50": -1.71,
+     "vs_sma200": -1.49,
+     "from_high": -7.81,
      "spark": [
-      52389.75,
-      52231.89,
       52486.49,
       52297.09,
       52347.55,
@@ -308,11 +307,13 @@
       47916.42,
       48973.79,
       49574.63,
-      49799.83
+      49799.83,
+      49781.23,
+      50106.46
      ],
-     "vol_ratio": 0.72,
-     "rs5": -1.52,
-     "rs20": -2.44,
+     "vol_ratio": 0.67,
+     "rs5": -0.35,
+     "rs20": -2.23,
      "rs_state": "neutral",
      "signals": [],
      "score": 0,
@@ -326,33 +327,31 @@
        "d": "2026-12-21"
       },
       {
-       "t": "Dow Jones Transportation mit neuem 6-Monats-Tief",
-       "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT2x5YWJHcVMtcmFfVHBVMzNnNm5HYmgtemFFNVNyTlNldkZDdy1YaHhwN2h6cmJmR2FqOUVMNWs3emNfNmNackZYaHpZcDFwdEwzT1NSZzZoYXQ0RGJSS1N1TW5QY3dmaU85LVlzcmgzZm5WUzhXN2JuYjdFWHlvQVZ1N1VrOU42YUdhVzBLbjFuNmQ2N3fSAZsBQVVfeXFMUGpQWWppT2E2ZzhSRUR3ZE9iN3ZnYndjYkcwd241OTdMVXppR2JnRDVtWVZ0eEpOM1V3OVZMcWVYZmZlNEVKX25LSm5obTQ2SEhGWld4YkI1UzUtekZBN0FpSTd3bm10UlctWVhjemNuaEZyTnM5UnA3U2U4X0w5QmhVaklCXzJtSDFfUUpCejdPUWUzalFtTGtzMlE?oc=5",
-       "p": "boerse.de",
-       "d": "2026-12-17"
+       "t": "Dow Jones: Man sollte das Fell der Bären nicht verkaufen, bevor …",
+       "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONGdaZVFNNVF6emZvTUZjRFREVXhPekxiZjBvSG9ZSVl1ZnFlZW1xMWJFUUNGUW1OSVBlVU5QQ0lyaTVyNXlNWjh0SlRQTnpWQmV2V3ZFdGVUUGpySFBTY2lWYXJzNFpSMVNRZFpZSVVQUExWMkpCVXRPRjRIWGlPV1Z6aUlSUmc?oc=5",
+       "p": "LYNX Online Broker",
+       "d": "2026-12-21"
       },
       {
-       "t": "Gewinne in New York: So performt der Dow Jones aktuell",
-       "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMlg4dEpGb1ZCTGZreXVZb3dBRi15eXp2YUtrTnZDQ19NTU9EVGFqUU5ucTF5Rm4yLTEydnYzY0c5OWh0bVl5VHA2TnlMWGhNZGEzZk5YSm1rclFBQjBtWW1UY1FkZ3RTMXE1dXU0a1hNS09WclpOSXFYNTZzOUVhOXVyaE9IaW9EWlg0WkV1TVpZeG9MWHlvd3NBNlZtN1lnbi1lWGEtOWhpTjA?oc=5",
-       "p": "finanzen.ch",
-       "d": "2026-12-21"
+       "t": "Dow Jones über 20-Tage-Linie",
+       "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53bk1iby1iYktuQlFabHJjcnh2V0dILTZqYUlfNGwtLWl2RlFqaWp2LW9CSHUxX2EyOTY0d2pvcF9UdDRDSzJPdzNFSjhLdi1Jck9SdVhsSHVtaTlCVWwwNWlkSFMwUlJsUnJfTVM5T2U2a2lpV1hKeUlnMmjSAYIBQVVfeXFMT2xiNkE2endDMUVhVmM5YmRZWFM5ZDFOQ2o0UVljc2gzNFRXMktVZnJSMlNhbFhrTXNSU0R4N2tkWHZaaENjeWVuTWFTT1piQk5pY281clpISkF3RGl4QjU2ZlVtZ1VJaXdoTkRXRmp5Q1lZR1NzRUZubG41OE91Q0pnUQ?oc=5",
+       "p": "boerse.de",
+       "d": "2026-12-24"
       }
      ]
     },
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "price": 7349.16,
-     "d1": 0.66,
-     "d5": 5.22,
-     "m1": 2.42,
-     "rsi": 53.9,
-     "vs_sma50": -1.09,
-     "vs_sma200": -0.45,
-     "from_high": -6.01,
+     "price": 7378.44,
+     "d1": 0.82,
+     "d5": 5.8,
+     "m1": 1.95,
+     "rsi": 54.9,
+     "vs_sma50": -0.45,
+     "vs_sma200": -0.13,
+     "from_high": -5.63,
      "spark": [
-      7549.94,
-      7520.93,
       7619.38,
       7592.4,
       7561.67,
@@ -380,14 +379,16 @@
       6974.08,
       7196.6,
       7301.33,
-      7349.16
+      7349.16,
+      7318.07,
+      7378.44
      ],
-     "vol_ratio": 0.48,
-     "rs5": 0.92,
-     "rs20": 0.31,
+     "vol_ratio": 0.72,
+     "rs5": 0.82,
+     "rs20": -0.0,
      "rs_state": "frueh_rein",
      "signals": [
-      "Frühsignal: relative Stärke dreht nach oben (+0.9 % in 5 Tagen), Kurs noch nicht bestätigt"
+      "Frühsignal: relative Stärke dreht nach oben (+0.8 % in 5 Tagen), Kurs noch nicht bestätigt"
      ],
      "score": 10,
      "trend": "ab",
@@ -400,15 +401,15 @@
        "d": "2026-12-22"
       },
       {
-       "t": "S&P 500 über 38-Tage-Linie",
-       "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jem5ibmFYTVhHMTlYckhBYzZVaTltdFcxNFR6MmJZSW5oZkp2VUJ3N0RDRGFOU3NvekVFSjRRamRNVm9IbE40QU8zUGthTFNlQ1Y5bGJKaktHOF9TSjAxSU9rcGJuSlA0N2ZIWGJjMC1mM3dLajFqakJNREnSAYIBQVVfeXFMTXpleUZJVXpvZTNvMEM2X3Q3VjBPaXV4b0haaXRBcDJ3S01LZUZpZFFwR3E2T0FSLU5YYUhJM1E3R1Bfc3Q4bkQ5cE1XTGgyaEdCRGZoM2J2VVVEdzFhdDNRdURpcjJjM3BSSUx4cEE4MU5QQkNqYWZjb1pCZy12R3E2dw?oc=5",
+       "t": "S&P 500 über 20-Tage-Linie",
+       "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DSlkxVjg0eEtiSWpDTXFsemRSRlh5YjdLV2s4WjRQTVFOMWhJOGZ5bjRFdUlCZ0o5T3dqQVVHc2gtWVU3bElxdU1SdzBQSENOME5WWkEtSXdjUzRRYTBySkxPRU1qT3puZjIxZzMwTm02QUZVZVp5MkpmRmbSAYIBQVVfeXFMTUxSLW4xNzBQR21Ed1BGNmJvU2NlcTdBNzJaMGZDVlFfeVl4MnVka2dhNXRJcEZycEV0dG4yakxIQnJTd0pyaXllT3R2QWEwbkR0cHhvb2liaThUUVhvUDE1QVdWVGtESVBBZnE2aEt4UXR3MWtVSE9pSmE0ZjZMVURrZw?oc=5",
        "p": "boerse.de",
-       "d": "2026-12-22"
+       "d": "2026-12-18"
       },
       {
        "t": "S&P 500 aktuell: S&P 500 mittags mit grünem Vorzeichen",
        "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaFlmNUVRSnJKdC14SlQxajR2cEIxRmp2aHRXYTJGYmFWc0ZlOGZiUXRFenk0bXdxQXdad29WLUg2bDdxM2EyX1F5bE9SaUR3UE1MbEw0Q0MzVnUtd09KUF9wd2w0OWdaeHdBdlJkWlV3NnRhVnpuWHM1eURnajZsaTl3T1NRRjc0cGhBMklPdHU2dHN6ZjJMamozaTVGWjFiNzgtVzJmR0NiOWdy?oc=5",
-       "p": "finanzen.ch",
+       "p": "Finanzen.ch",
        "d": "2026-12-21"
       }
      ]
@@ -416,17 +417,15 @@
     {
      "symbol": "^NDX",
      "name": "Nasdaq 100",
-     "price": 27897.92,
-     "d1": 0.26,
-     "d5": 7.5,
-     "m1": 5.21,
-     "rsi": 56.5,
-     "vs_sma50": 0.32,
-     "vs_sma200": -1.27,
-     "from_high": -10.65,
+     "price": 27865.04,
+     "d1": 1.22,
+     "d5": 6.14,
+     "m1": 4.18,
+     "rsi": 55.7,
+     "vs_sma50": 0.62,
+     "vs_sma200": -1.48,
+     "from_high": -10.76,
      "spark": [
-      27907.63,
-      27740.79,
       28374.25,
       28289.19,
       27943.74,
@@ -454,16 +453,16 @@
       26252.68,
       27406.29,
       27826.76,
-      27897.92
+      27897.92,
+      27528.26,
+      27865.04
      ],
-     "vol_ratio": 0.15,
-     "rs5": 3.11,
-     "rs20": 5.14,
+     "vol_ratio": 0.76,
+     "rs5": 1.14,
+     "rs20": 3.74,
      "rs_state": "fuehrend",
-     "signals": [
-      "Death Cross (SMA50 unter SMA200) in den letzten 5 Tagen"
-     ],
-     "score": 9,
+     "signals": [],
+     "score": 0,
      "trend": "seitwärts",
      "group": "Welt-Indizes",
      "forecast": "up",
@@ -491,16 +490,15 @@
     {
      "symbol": "^GDAXI",
      "name": "DAX",
-     "price": 26290.84,
-     "d1": 1.95,
-     "d5": 4.57,
-     "m1": 3.76,
-     "rsi": 60.0,
+     "price": 26305.62,
+     "d1": 1.41,
+     "d5": 5.97,
+     "m1": 5.15,
+     "rsi": 60.5,
      "vs_sma50": 2.36,
-     "vs_sma200": 4.75,
-     "from_high": -1.8,
+     "vs_sma200": 4.76,
+     "from_high": -1.74,
      "spark": [
-      26662.77,
       26771.88,
       26749.95,
       26598.64,
@@ -529,12 +527,13 @@
       25175.51,
       25464.88,
       25786.97,
-      26290.84
+      25939.93,
+      26305.62
      ],
-     "vol_ratio": 0.0,
-     "rs5": -0.74,
-     "rs20": 2.98,
-     "rs_state": "neutral",
+     "vol_ratio": 0.68,
+     "rs5": 0.98,
+     "rs20": 3.83,
+     "rs_state": "fuehrend",
      "signals": [],
      "score": 0,
      "trend": "auf",
@@ -542,15 +541,15 @@
      "forecast": "up",
      "news": [
       {
-       "t": "Dax aktuell: Dax schließt nach schwachen Konjunkturdaten im Minus",
-       "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTXo1emhVRDYwZS13WkxwcFBxSUJZbFpCclAwU2l2d3JleGdKdV9iTk1CZlBYdVdCWG5vWEJ3TjZucXB5NDNxVG9VaWZ5QUN3QUJYenRudWk4Tm1yQklILUt4emxlNzl3c08xc2hNRUQ2enpvYWxWQUtVUDJlNC1jVU9IOTZrV0N3QXRzME41bFVjT3FZSmdFSjJqak9ZRXdJaGxBaU9BOG01bnJkZEJHN1dyYmtMVzQxeVI2RjAxcnQ3YUxiNW5fRlFDLUF2b2g5S0NUM3dXWQ?oc=5",
-       "p": "Handelsblatt",
-       "d": "2026-12-16"
-      },
-      {
        "t": "DAX: Weihnachtsrallye aus dem Kopierer?",
        "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CMjFOclJFU3JJMWVibzlMT2VCbm1NVEdOLWJSR2RqbERheDlOa1diVWJfUGEzbURmVlUxem90WmtpN3BhWlBwRnhXTDMycjFlRmNfZGpwYlRTcVFvNVVDNHBqVC1CWXVKVHlZNDFjSXpaUDVBNjNB?oc=5",
        "p": "LYNX Online Broker",
+       "d": "2026-12-22"
+      },
+      {
+       "t": "Börse, Aktienkurse, Fonds und Zertifikate",
+       "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fYUlYU3E0a21TQ01oOXNwMVQ2bjlueG5oTm1ZdzBleUZ0MUlUWmVVVUF1djM4RGo1eEwxR1hPSGhzQWxFV2RzeQ?oc=5",
+       "p": "n-tv.de",
        "d": "2026-12-21"
       },
       {
@@ -564,17 +563,15 @@
     {
      "symbol": "^STOXX50E",
      "name": "Euro Stoxx 50",
-     "price": 6236.31,
-     "d1": 1.23,
-     "d5": 3.79,
-     "m1": 2.66,
-     "rsi": 57.0,
-     "vs_sma50": 1.29,
-     "vs_sma200": 1.53,
-     "from_high": -4.81,
+     "price": 6241.5,
+     "d1": 0.0,
+     "d5": 3.14,
+     "m1": 5.89,
+     "rsi": 57.6,
+     "vs_sma50": 1.35,
+     "vs_sma200": 1.54,
+     "from_high": -4.73,
      "spark": [
-      6393.39,
-      6398.98,
       6386.86,
       6348.35,
       6212.11,
@@ -602,16 +599,19 @@
       6051.28,
       6120.59,
       6160.26,
-      6236.31
+      6173.03,
+      6241.5,
+      6241.5
      ],
      "vol_ratio": 0.0,
-     "rs5": -1.48,
-     "rs20": 1.79,
+     "rs5": 0.94,
+     "rs20": 1.18,
      "rs_state": "neutral",
      "signals": [],
      "score": 0,
      "trend": "auf",
      "group": "Welt-Indizes",
+     "forecast": "up",
      "news": [
       {
        "t": "Börse Europa: Pluszeichen im Euro STOXX 50",
@@ -628,7 +628,7 @@
       {
        "t": "Euro STOXX 50 aktuell: Euro STOXX 50 letztendlich im Plus",
        "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWGJocmtxZl9lb2tqSnFHRno3R2MzN3VpVmZkTDZhbG54TjVfOUk3aC1BYlJfQkZNenctb0sybG1zN05tUHFuQmk0T21ZX3c0bno5M0tIcG51WWpySnZaNnR0NjRQS29xdmgxVnM2R3BJM0RwUWllU1Rwb1NjYzI3bWE5RE9KdzRNLU0xdEZMMDVYRzItR3ZzbGNKYzVUeTFKR3JON1R5WjkySXpyNF9j?oc=5",
-       "p": "finanzen.ch",
+       "p": "Finanzen.ch",
        "d": "2026-12-22"
       }
      ]
@@ -636,17 +636,15 @@
     {
      "symbol": "^FTSE",
      "name": "FTSE 100",
-     "price": 10890.69,
-     "d1": 1.28,
-     "d5": 2.69,
-     "m1": 3.91,
-     "rsi": 57.1,
-     "vs_sma50": 1.44,
-     "vs_sma200": 2.93,
-     "from_high": -0.8,
+     "price": 10945.09,
+     "d1": 0.35,
+     "d5": 3.29,
+     "m1": 4.97,
+     "rsi": 59.6,
+     "vs_sma50": 1.91,
+     "vs_sma200": 3.39,
+     "from_high": -0.3,
      "spark": [
-      10835.5,
-      10863.1,
       10902.6,
       10881.6,
       10689.9,
@@ -674,30 +672,32 @@
       10596.3,
       10684.8,
       10753.5,
-      10890.69
+      10802.3,
+      10907.4,
+      10945.09
      ],
      "vol_ratio": 0.0,
-     "rs5": -2.52,
-     "rs20": 1.96,
-     "rs_state": "frueh_raus",
+     "rs5": 1.09,
+     "rs20": 0.59,
+     "rs_state": "neutral",
      "signals": [
-      "Frühwarnung: relative Stärke lässt nach (-2.5 % in 5 Tagen), Kurs hält noch"
+      "Nahe/auf 52-Wochen-Hoch - Ausbruch/Trendstärke"
      ],
-     "score": 10,
+     "score": 8,
      "trend": "auf",
      "group": "Welt-Indizes",
      "news": [
-      {
-       "t": "Londoner Börse 2026: Warum der FTSE 100 besser lief als fast alle europäischen Märkte",
-       "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ1E0LWhRNE9UdEE1SlkwMmhTS254b2VXQmg0cnh1UkhPalZKMEZCNVFYRnNwRlhrU3hxOXV6WWhHSW9YSDZjR3QtS3REMjJXVEFoUGROdjRtVmxORFFnOTlBd2RJWFBpQjBKSHRrRFNzS3V5VnllWTR0ZHktTlVBREotUUl0bmNtUmVjT1pyR3dkY3IyR2xESTNYLW5HMGZ1Z1RtdlAyV1ROUUxPR1lyQWsxbG5TM2k5VUxEMkNibjR4aW5fekFsdkdkbWxkNlRQLS12cE5GbVBNcWg3WFdDRXp3d3lyN1E?oc=5",
-       "p": "FAZ",
-       "d": "2026-12-21"
-      },
       {
        "t": "Börse London: FTSE 100 bewegt sich zum Start des Mittwochshandels im Plus",
        "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdFcxLWc5Z1Fsa1d0eDFuSTFVanhIUF9ocl96cGtGM1NKc0hrWnpQYkhsZnZIMmJQNzlJRFNMUmNkdTVPSU1KVG5iUE9JSVc0NkxsY3UtemZaaTNtZHRQRERrcGMzXzBNeDhTbEdjRWhJVlpseHpyRVAtRmo3d0lYMHh2MUZuVURwaUF1TjdhTG5HdmZDczcxS2JmbFE2al9aV1hTVWktTS1SMTFOMnRYUk9CSHJlRTFaUjN1RzhmOG10dw?oc=5",
        "p": "Finanzen.net",
        "d": "2026-12-23"
+      },
+      {
+       "t": "Londoner Börse 2026: Warum der FTSE 100 besser lief als fast alle europäischen Märkte",
+       "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ1E0LWhRNE9UdEE1SlkwMmhTS254b2VXQmg0cnh1UkhPalZKMEZCNVFYRnNwRlhrU3hxOXV6WWhHSW9YSDZjR3QtS3REMjJXVEFoUGROdjRtVmxORFFnOTlBd2RJWFBpQjBKSHRrRFNzS3V5VnllWTR0ZHktTlVBREotUUl0bmNtUmVjT1pyR3dkY3IyR2xESTNYLW5HMGZ1Z1RtdlAyV1ROUUxPR1lyQWsxbG5TM2k5VUxEMkNibjR4aW5fekFsdkdkbWxkNlRQLS12cE5GbVBNcWg3WFdDRXp3d3lyN1E?oc=5",
+       "p": "FAZ",
+       "d": "2026-12-21"
       },
       {
        "t": "FTSE 100 über 100-Tage-Linie",
@@ -710,17 +710,15 @@
     {
      "symbol": "^N225",
      "name": "Nikkei 225",
-     "price": 60196.63,
-     "d1": -2.02,
-     "d5": 3.43,
-     "m1": 6.66,
-     "rsi": 50.8,
-     "vs_sma50": -1.58,
-     "vs_sma200": -3.91,
-     "from_high": -16.82,
+     "price": 60615.39,
+     "d1": 0.7,
+     "d5": 1.42,
+     "m1": 6.32,
+     "rsi": 52.3,
+     "vs_sma50": -0.4,
+     "vs_sma200": -3.28,
+     "from_high": -16.24,
      "spark": [
-      60459.58,
-      61248.59,
       60819.36,
       61142.35,
       59662.02,
@@ -748,52 +746,51 @@
       59765.96,
       60482.35,
       61438.76,
-      60196.63
+      61013.6,
+      60196.63,
+      60615.39
      ],
      "vol_ratio": 0.0,
-     "rs5": -1.82,
-     "rs20": 0.59,
+     "rs5": -0.74,
+     "rs20": 2.79,
      "rs_state": "neutral",
      "signals": [],
      "score": 0,
      "trend": "ab",
      "group": "Welt-Indizes",
-     "forecast": "up",
      "news": [
       {
-       "t": "Nikkei 225 über 20-Tage-Linie",
-       "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSbWlnekN2NU1SallrVGhNNXVtekNNWjBkbnhIWGh6ZGNsUWNRLW93aHpQQ3EyMkJuV3h5N1FoTXUxX1E4cC15bWQtOG82TTFtR0lZRkU3WFZSOFZEbkpyY29hRWp6UDZEZVhBU0NlU3NfdUZHdmwtbGxfUnVIUdIBgwFBVV95cUxOMzU3bWU0T2hwd3c2WkVsSVRZQUkyTFRmZkxCcWNsT2dfWl9rWUR5R0FySkZlWjhJamU0M1ZJUWdySEFqZWxhYzNnVk1yVjJMNW5uUlJEUmZGVUlWcTI2UjJmNnZGWVJZOTAtLU9vTndWcFR3S2RuS1NBVkIyYUJwM05aYw?oc=5",
+       "t": "Nikkei 225 unter 50-Tage-Linie",
+       "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WdTRYUjZDWnBJVGVNTl9KSmZYWHM4RVlhUkptNUk5N2Q0cXVOcUJ5TjJ3N0tvMEJiZWhIODh0R19MMUJ3R3g4SGJTbUhyTFFqMlZ3OVVpTWpkZ0lvYzRhampSd1Vfc2Z0RVU1aFpVLWtLLWJodkloS3ZkNHl3QdIBgwFBVV95cUxOZzdTNnVwOEQyNnI5dWhJOHdBeUJqaE5iUUVqMXdFRXNuamlkZXpJUXBVODhuZzhDWnVkcmFqM2xYWUU0emxxRHdWYmFUWHotbWxWQ09Pc09uNDFnNXYzQnBCWmtTSmV2SURYN1E5Z2MyZUJlUVdONk9WS2NIYXl1LXNIRQ?oc=5",
        "p": "boerse.de",
-       "d": "2026-12-18"
+       "d": "2026-12-24"
+      },
+      {
+       "t": "Handelsfrieden zwischen USA und China beflügelt Asiens Börsen",
+       "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORXJNbzFiei1EdDJiY01jRXp2TmZDVXRhNnBtRlZVbU5OZHhaT1lLZ210VnkxWjVmSUZnZTVBUDh0TjJ5Q2k2amZtS1FhQmFrZGllX3ZUc29wWFRRNjJqZTBrSW54UTFQUGFBWEtjWUQyb0dXdk1zYmxnLVQ0NTJyRHZrU2xDc2VaZW5jekZ5SFNYaG9Ua1dZR0FVbm5sanBySGFjNkVhMXl6ZGtoZDRWSUdoN0ZJN1RadnhEX0U5dWZZOGI1cHYwU1pPUkk?oc=5",
+       "p": "FAZ",
+       "d": "2026-12-24"
       },
       {
        "t": "XTRACKERS NIKKEI 225 ETF 1D Kurs | DBX0NJ | LU0839027447",
        "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EelJLejVnRmpFbF9INV9TWmoxSXNPNml5YlRid3dOT1Y0YkdDZDFPb1dNRG1OWTloc1hZVkxqY2JldDd6QVpha2FJR0ZPanNoN3o1M0NaMnpmUUhZWVNvT2tfSk1EQnowdTdTT0lDTlZadE91UnRvTA?oc=5",
        "p": "Finanzen.net",
        "d": "2026-12-17"
-      },
-      {
-       "t": "Nikkei 225 Analyse: Renesas bricht nach Milliardenkauf ein",
-       "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTnFoSHRyR3Ruc3llMlFqbWhELXphamg2cWREeUJXeTV0TGFwTEVpN0xKdUszazhCWmV4cGRsR29kd0Voald5N1NnTWRLaFV6UlBVOVVoeFNwM0owVEh1YkhjSkFuRXh3WS0yQnB3TEJnRmk1SVdzcV9ZMU5xMUp1czJzVEpETUxjd3poMkFKTVdDZw?oc=5",
-       "p": "AktienCheck.de",
-       "d": "2026-12-18"
       }
      ]
     },
     {
      "symbol": "^HSI",
      "name": "Hang Seng",
-     "price": 22593.49,
-     "d1": 1.7,
-     "d5": 2.11,
-     "m1": 0.94,
-     "rsi": 50.2,
-     "vs_sma50": -2.17,
-     "vs_sma200": -8.32,
-     "from_high": -19.22,
+     "price": 22697.41,
+     "d1": 0.46,
+     "d5": 3.77,
+     "m1": 3.33,
+     "rsi": 52.7,
+     "vs_sma50": -1.4,
+     "vs_sma200": -7.78,
+     "from_high": -18.85,
      "spark": [
-      24315.92,
-      24008.55,
       23637.6,
       23753.84,
       23508.17,
@@ -821,23 +818,24 @@
       21872.67,
       22006.64,
       22214.8,
-      22593.49
+      22230.68,
+      22593.49,
+      22697.41
      ],
      "vol_ratio": 0.0,
-     "rs5": -3.08,
-     "rs20": -0.35,
+     "rs5": 1.55,
+     "rs20": -0.43,
      "rs_state": "neutral",
      "signals": [],
      "score": 0,
      "trend": "ab",
      "group": "Welt-Indizes",
-     "forecast": "down",
      "news": [
       {
-       "t": "Hang Seng mit neuem 12-Monats-Tief",
-       "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUzI2aVRqbER1aFpZQTlmQTE4STQ3UGRwd3h1RTRtWUVWMFVfMTM0SEZ5ZERaSjdNM3haQkc4U3ZyY0FXTC1xbkYwdFVYeC0yV0JFTjVScVE3TnZYQkZSSTdnWTdza1ZYVklNNExkR3FQRnQ3NUJaNmFFVW8xVjRGN2E1a9IBiAFBVV95cUxPMjNYMXF3QkJWYjJ5eGRNN1lCcXMtVFVyZ2NMc2dFNVMxT2J4UmdFRGFKSmM3MVlZamFlYnd6N2JKVzVmRUQ1UzBwUGdJOFFGMWg4Y0lvNElhWVJwdlJZcFl6QnQ3Zm1QOVQ5OFpUdXlFVU91dnZjOURvcGpPaFZtSFIyMVZwSXpN?oc=5",
+       "t": "Hang Seng über 20-Tage-Linie",
+       "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56N0pvVG9VX0p2OGtFRXQxRW81Sm9BVUJaWFp2dVA0NUxnX2dldU5YWU85Uk9LUTdVOGFveUtXT3hESV9HTVZLR2kxZVpscExwUmloZzl3MXo0V1pqdFdoaEEwM2ZSNzJTcGFpeTcxaGdHZHJqaF9nclF2bnPSAYIBQVVfeXFMUFIxU0Frc1ZBN1lkTGVPVlViVVk4Z1FUZURhcV9vWlctM2tLQzFaRElPeGxHSWo0cGVJMlltT2p6UW1uUk4wQXhzdElLOU1ydjNkbThBbXNseFpSVFpyT0k1a3hjcm0tVGFVZGlZNWZ1Wk1ycVFBai1KVWxyRWFhc3lfdw?oc=5",
        "p": "boerse.de",
-       "d": "2026-12-18"
+       "d": "2026-12-24"
       },
       {
        "t": "China 2027: mein Ausblick für das große Comeback des Drachen",
@@ -846,27 +844,25 @@
        "d": "2026-12-22"
       },
       {
-       "t": "HSBC integriert Anlagegeschäft von Hang Seng - erste größere Integration seit der Übernahme",
-       "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVGxhSzBsaVhVamlvTWctQk8xVk1RWEktVWdaQzd0S095TDJzYnh5TW9MZ3F0Q0VxMjVmdW5ZbzJhNjFPcTB5VE1vVGU1X1ZiUVcxYVI0UWVVOG9pRXZBdy1CQ0xHRmc1cjd1eFBMWThzYUpDNUlWeHZIWGRtSjVhU0VCbE0xamd0QTgyWnFiTDJLdDZKSS1KWG5WVTNsV0Q0dU9id1M2TVB6dlczbE5FMVAtd2lVeE1YbHFXWGwyXzFoM2gwaXVXNVZxd1RlZlphYkV4TUF1czkxMTdtRjFQM1NvZ2pfVVJqMUJHdGhFNXg?oc=5",
-       "p": "MarketScreener Deutschland",
-       "d": "2026-12-21"
+       "t": "HSBC HANG SENG TECH ETF Kurs | | IE00BMWXKN31",
+       "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMTnJVVGlPSHZ5SmpoOTFiWVJ6bXpKMnVEaHRQZWxDUWJOd0puRzRVNVB2U3VjRTFCNFJxNXdzZHJtb2NWZ0I4dTk1TmpIM1g4VGNPdEd5cklOb09Bc1k0N1dURWtUbWdVX2t3Ri1vN3FsMDQ?oc=5",
+       "p": "Finanzen.net",
+       "d": "2026-12-20"
       }
      ]
     },
     {
      "symbol": "000001.SS",
      "name": "Shanghai Comp.",
-     "price": 3578.63,
-     "d1": -1.26,
-     "d5": -1.35,
-     "m1": 1.12,
-     "rsi": 41.6,
-     "vs_sma50": -1.61,
-     "vs_sma200": -8.31,
-     "from_high": -15.65,
+     "price": 3583.72,
+     "d1": 0.14,
+     "d5": -0.89,
+     "m1": 3.09,
+     "rsi": 42.4,
+     "vs_sma50": -1.31,
+     "vs_sma200": -8.06,
+     "from_high": -15.53,
      "spark": [
-      3680.64,
-      3655.83,
       3634.35,
       3602.57,
       3584.58,
@@ -894,10 +890,12 @@
       3616.04,
       3619.74,
       3624.26,
-      3578.63
+      3603.06,
+      3578.63,
+      3583.72
      ],
-     "rs5": -6.36,
-     "rs20": -1.17,
+     "rs5": -3.01,
+     "rs20": 0.5,
      "rs_state": "neutral",
      "signals": [],
      "score": 0,
@@ -916,17 +914,15 @@
     {
      "symbol": "^NSEI",
      "name": "Nifty 50",
-     "price": 25526.0,
-     "d1": -0.14,
-     "d5": -1.45,
-     "m1": -1.06,
-     "rsi": 52.0,
-     "vs_sma50": 3.64,
-     "vs_sma200": 6.3,
-     "from_high": -3.05,
+     "price": 25280.4,
+     "d1": -0.96,
+     "d5": -1.48,
+     "m1": -2.09,
+     "rsi": 46.1,
+     "vs_sma50": 2.16,
+     "vs_sma200": 5.26,
+     "from_high": -3.98,
      "spark": [
-      25044.65,
-      25255.05,
       25299.35,
       25144.3,
       25291.1,
@@ -954,24 +950,26 @@
       25660.25,
       25728.55,
       25562.55,
-      25526.0
+      25465.2,
+      25526.0,
+      25280.4
      ],
      "vol_ratio": 0.0,
-     "rs5": -6.45,
-     "rs20": -0.79,
+     "rs5": -3.58,
+     "rs20": -4.77,
      "rs_state": "frueh_raus",
      "signals": [
-      "Frühwarnung: relative Stärke lässt nach (-6.5 % in 5 Tagen), Kurs hält noch"
+      "Frühwarnung: relative Stärke lässt nach (-3.6 % in 5 Tagen), Kurs hält noch"
      ],
      "score": 10,
      "trend": "auf",
      "group": "Welt-Indizes",
      "news": [
       {
-       "t": "XTRACKERS NIFTY 50 SWAP ETF 1C Kurs | DBX1NN | LU0292109690",
-       "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nZWp1bFFyN0U5MVkyejliN1A2MmFPOGdHT05mZlItb19Xdk5EaktBdmEtdnN1Y1dacEZtamtzN3dpZWQ4OEhyd1h6V1Y3T1cxUE0zZkRpcFZQeXR4dHgwU0twaFlFX0F6NDEwZXJFTUZwd2RtZDUxZXhUYmg?oc=5",
+       "t": "Anti-AI-Gewinner: Dieser riesige Emerging Market hängt die Tech-Börsen seit Monaten ab",
+       "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTnd6SVJFdmRhOVZGZmlOUVktc25WM1FYU3Y0dHVpeHVIckVzTVdPWVl0VUozbkkxWDNhOUVwNVhyQ1ppMl9NMi02bGwzRHFjNzNiQ2hLc1FqbnNOazBfdTAxRXJXWmV3aU9xTEhsWlVuTElsVnk5WTRwZjZPSDFCbFFPYW9hTnQ1emxyN0tfQzlJaUhPRV9kUDYxYnZsUkljMHdHZlphclFMYWdhWURuMksxVlR0eHdhZzJySkMtb2JvenRvU2pDSjFrZmV0cFJhTXpIWjVENjdLeDM2NklTMHpXcGhlbTZ2YW5BVTVOTjR0eFYzRG90Tk9tYWtBblZ3?oc=5",
        "p": "Finanzen.net",
-       "d": "2026-12-16"
+       "d": "2026-12-17"
       },
       {
        "t": "Indische Aktien holen Jahresverluste auf: Anti-KI-Trade lockt Anleger zurück",
@@ -990,17 +988,15 @@
     {
      "symbol": "^BVSP",
      "name": "Bovespa",
-     "price": 167388.0,
-     "d1": 1.41,
-     "d5": 2.35,
-     "m1": 0.61,
-     "rsi": 45.5,
-     "vs_sma50": -5.6,
-     "vs_sma200": -6.6,
-     "from_high": -19.94,
+     "price": 166987.0,
+     "d1": 0.63,
+     "d5": 2.06,
+     "m1": 1.77,
+     "rsi": 45.3,
+     "vs_sma50": -4.95,
+     "vs_sma200": -6.75,
+     "from_high": -20.13,
      "spark": [
-      172236.0,
-      171337.0,
       172060.0,
       171324.0,
       172458.0,
@@ -1028,11 +1024,13 @@
       163610.0,
       165026.0,
       165061.0,
-      167388.0
+      167388.0,
+      165945.0,
+      166987.0
      ],
-     "vol_ratio": 0.68,
-     "rs5": -1.84,
-     "rs20": 0.08,
+     "vol_ratio": 0.71,
+     "rs5": -2.74,
+     "rs20": -2.32,
      "rs_state": "neutral",
      "signals": [
       "Death Cross (SMA50 unter SMA200) in den letzten 5 Tagen"
@@ -1042,39 +1040,37 @@
      "group": "Welt-Indizes",
      "news": [
       {
+       "t": "Bovespa schließt 0,63 Prozent höher – Industrie und Immobilien führen an",
+       "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZlBqSFRnSEFzN1NCRXR3dGpqLVJhQ0FudGRTdEJRR083a2RPTU43ejV5NGFhZ25UOXptMjU3WTZ2TzdWS1pzQXJ1WkR0X3E5SEhyTjlTR2lLUnRzYlMzZXVHNnhWeFZBRWRCbTNtaXVHTzlqV2NINTk2Wlp1T0tIMFl0SU5HUjg3blVzc0tGdTVoRkF3ajNyTDBR?oc=5",
+       "p": "aktien.news",
+       "d": "2026-12-24"
+      },
+      {
+       "t": "Bovespa schloss vor Weihnachtspause 0,63 Prozent höher",
+       "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUno4N2VUSVpPc09IR0xRM0l2RC1qZHNndWhOb1N1cG5LWi10XzM5Ml9kOXBCbEpsQnQ2UW5zX3RGUlF3RjRkR1FPc2JXUGw1eTlBWWQwczFFcVZheGpaSm03SVNWc2ZxLVFGZXFkNkY4aGNVbVpGRjVOSzhBcUVxOHYyVFI3QTJrWTU2bFN1S1lTb3RuTFljdWZiMWpYY3I2NFNocS04THpnWVhMSnY0bVlDMkMtSzQz?oc=5",
+       "p": "AD HOC NEWS",
+       "d": "2026-12-24"
+      },
+      {
        "t": "Bovespa schloss am Dienstag 0,86 Prozent tiefer bei 165.944,87",
        "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUUNWVjhBNEVKd05Nd2RrZGhNMkpCMjE1UlotQ1lCbWJ2U0RvNnVyYlZKaWNOZ25WNTlWMEwtTFg1dGlxV0h6Nm01TGtfcVRSa0gwQ1kwX2tiaHdzUDBndTBZOU9mU01UeFQwZGY2QlFscDR6QUZZYnRSWUc4UDZSTjh5cmdCRXRRYmdtdDVfVmRuSDh5WGY3X0t3S3ZWQnllWThJNmZLSzlpYlhMbTVGektqdUFpOW9BQldtSko3dWEwdw?oc=5",
        "p": "AD HOC NEWS",
        "d": "2026-12-23"
-      },
-      {
-       "t": "Bovespa schloss am Montag 1,41 Prozent höher bei 167.388",
-       "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHpGTVcxSDRIc0x5SGRKZ011aVVCRXo2OXczaXE5QzBqTHp3NnA2QW9sVTNySXFQM2NNS2ZMcU43MnUxYWVfb1FsRUVzX0pWd05VTHhFOFJfN21DelhtNHc2SmVSQ1JzLVdVZTF6MEM2Z0c2RGJSbEZaeEZ2LWhBNmY3RzExampaZVJncGYwR0t3d3VVejlkcUk2Wk9RTTE2a1o4alBYNUdyR044WEY3eVVlUHJ0VmlYR2Rv?oc=5",
-       "p": "AD HOC NEWS",
-       "d": "2026-12-22"
-      },
-      {
-       "t": "Bovespa legt 0,97 Prozent zu - Energieaktien treiben den Leitindex",
-       "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPckpBRkZiV3RwV3hyR1lDdXlEREpKVjFzU2gwTEdIeG5LY2NBMTFMRmI2RXVxeU1CX2ZtZWhzbmFuSC0zUzJZeURWcWxzX3VNazhVendfYTVqd3ZMRGZYbjRzbkxOMy1TR3N1UW9IbmYxNVZiOW5lUTY2d3p2ZGJiZXdXVDloc2FWU3hUQmhnd1I3UlhYelhVbGVRN3FULUlMV09pSGl2Z3ZNYTNWQ25KdmxweW43dHlDaGlZVVlpT3NEVGZJ?oc=5",
-       "p": "AD HOC NEWS",
-       "d": "2026-12-17"
       }
      ]
     },
     {
      "symbol": "^AXJO",
      "name": "ASX 200",
-     "price": 8968.5,
-     "d1": 1.05,
-     "d5": 1.47,
-     "m1": 4.64,
-     "rsi": 53.8,
-     "vs_sma50": 0.79,
-     "vs_sma200": 1.56,
-     "from_high": -3.27,
+     "price": 9026.9,
+     "d1": 0.65,
+     "d5": 3.47,
+     "m1": 3.85,
+     "rsi": 57.4,
+     "vs_sma50": 1.34,
+     "vs_sma200": 2.18,
+     "from_high": -2.64,
      "spark": [
-      9153.2,
-      9146.8,
       9082.2,
       9044.7,
       8883.2,
@@ -1102,30 +1098,30 @@
       8724.4,
       8788.3,
       8875.3,
-      8968.5
+      8890.6,
+      8968.5,
+      9026.9
      ],
      "vol_ratio": 0.0,
-     "rs5": -3.68,
-     "rs20": 0.72,
-     "rs_state": "frueh_raus",
-     "signals": [
-      "Frühwarnung: relative Stärke lässt nach (-3.7 % in 5 Tagen), Kurs hält noch"
-     ],
-     "score": 10,
+     "rs5": 1.26,
+     "rs20": 0.43,
+     "rs_state": "neutral",
+     "signals": [],
+     "score": 0,
      "trend": "auf",
      "group": "Welt-Indizes",
      "news": [
       {
-       "t": "ASX 200 über 200-Tage-Linie",
-       "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhOEo5cndhd3NPWmxWODRHajAtRjEwR0cxR045akExOXNJQjlxeGoxdzZ3RFNHV2R4Wk5tLWxaOWxUQU4xRzNza3RzMGRDc0xsT3RFWXEzMEFjck1nNk9fVzNkeVhHejBobjlPdzg3OE16Q05zNW16RlJHVdIBgAFBVV95cUxNa3BPLURDblJJNVQwNG9HVlpmMllpXzlmdVA3ZFdkSjNTeHVPaGRlR3NxaDlSWHh3NXEzNktYZlZPNlFjUW1oYzVPZE1HVWlKTTNoYXVEWkM5Q3p6QXhtcFFsSzItLVlBR1RCc1dQeUMtbEVnOFM2Z1JwdWpWYWNuTg?oc=5",
+       "t": "ASX 200 über 100-Tage-Linie",
+       "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Qa0swRFk5b3dEUkFGNzNzRnFmekgwWEx6SFFfWVZFczdSejNIUW41Wk1qUllUMGx5OUFORFRRSW1BT3ZyMXJhWHNKdFFUOEFJYlE0LTYxV0l2SG5TZ2VXN0ZmXzhEM25iQmMzOVpXcUlKSmpXaGdmbUJENNIBgAFBVV95cUxNMDFmTFR2aGpybWwxR1k1bGN1dU9rT281alBXRjlvdFd5bXM1bHVGZVVSMG54RTZ6N3BCelZjUFAxcWFWWFJfN0w2U3gzQ0ZBYjVKRDY1T1BvVnpDd1VVMzJtRmJqUHBkMVIxcmNjOG5FbG91TE1Qa21MUlF0MC1GVg?oc=5",
        "p": "boerse.de",
-       "d": "2026-12-22"
+       "d": "2026-12-24"
       },
       {
-       "t": "AMUNDI AUSTRALIA (S&P/ASX 200) ETF - D Kurs | LYX0FU | LU0496786905",
-       "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaWJ0eDFqc1lESE9vcjd1dzZnanBPRFFyYm1WaWZheFRIQ0Z1QWdnN0NScEJJdmJrdGJ4dnpFUGVaeFhYT2RLSUhJeUFwTFVZUzVFQk03MHRDYWxtdDI4QWRfbFFhSnJCaHJfSFdlZC1rY09XUmtOSmJVVWdzcjhfdA?oc=5",
-       "p": "Finanzen.net",
-       "d": "2026-12-17"
+       "t": "Australische Aktien schließen höher: S&P/ASX 200 steigt um 0,88 Prozent",
+       "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUF0aEtScnFHaG8zak1ybFJycVFKN0hYRW90U280WTZZQ3NWTDhTbVh0WUFPNXE4Z0NzdnV1NEc4MzZyVmxXUkRsVU5qMGNIWjlLNGFsT3FjWnQwRVRCajBDdmRLVjU5dWZpRjUwQmJwQTh5bGRMN2xFRlZDaWtDTVpkVE0xazJmN1pNdXZsUHFmRDVRMlBZ?oc=5",
+       "p": "aktien.news",
+       "d": "2026-12-23"
       },
       {
        "t": "Australische Aktien erreichen bei dünnem Handel den höchsten Stand seit einer Woche",
@@ -1138,17 +1134,15 @@
     {
      "symbol": "^KS11",
      "name": "Kospi",
-     "price": 5223.44,
-     "d1": -1.26,
-     "d5": 4.26,
-     "m1": 10.94,
-     "rsi": 49.8,
-     "vs_sma50": -1.85,
-     "vs_sma200": -19.43,
-     "from_high": -42.69,
+     "price": 5246.43,
+     "d1": 0.44,
+     "d5": 1.8,
+     "m1": 11.69,
+     "rsi": 50.6,
+     "vs_sma50": -0.99,
+     "vs_sma200": -19.06,
+     "from_high": -42.44,
      "spark": [
-      5375.36,
-      5342.73,
       5290.53,
       5100.5,
       4968.48,
@@ -1176,11 +1170,13 @@
       5153.66,
       5150.48,
       5290.34,
-      5223.44
+      5173.41,
+      5223.44,
+      5246.43
      ],
-     "vol_ratio": 0.92,
-     "rs5": -1.04,
-     "rs20": 2.25,
+     "vol_ratio": 0.74,
+     "rs5": -0.37,
+     "rs20": 8.58,
      "rs_state": "neutral",
      "signals": [],
      "score": 0,
@@ -1211,22 +1207,20 @@
   },
   {
    "name": "Zinsen & Währungen",
-   "comment": "Zinsen & Währungen: Tagesstimmung unentschlossen (Ø +0.2 %, 5 von 8 im Plus). Stärkster: US-Rendite 5 J. (+0.8 %), schwächster: Euro/US-Dollar (-0.2 %). Auf Monatssicht Ø +0.8 %.",
+   "comment": "Zinsen & Währungen: Tagesstimmung unentschlossen (Ø +0.0 %, 4 von 8 im Plus). Stärkster: US-Rendite 10 J. (+0.3 %), schwächster: Bundesanleihen (ETF) (-0.4 %). Auf Monatssicht Ø +1.5 %.",
    "items": [
     {
      "symbol": "^TNX",
      "name": "US-Rendite 10 J.",
-     "price": 5.01,
-     "d1": 0.62,
-     "d5": 3.11,
-     "m1": -0.83,
-     "rsi": 54.2,
-     "vs_sma50": 0.21,
-     "vs_sma200": 6.83,
-     "from_high": -5.67,
+     "price": 5.03,
+     "d1": 0.34,
+     "d5": 2.72,
+     "m1": 2.24,
+     "rsi": 55.8,
+     "vs_sma50": 0.74,
+     "vs_sma200": 7.01,
+     "from_high": -5.33,
      "spark": [
-      4.86,
-      4.98,
       5.0,
       5.1,
       5.15,
@@ -1254,7 +1248,9 @@
       4.89,
       4.97,
       4.98,
-      5.01
+      5.01,
+      5.01,
+      5.03
      ],
      "signals": [],
      "score": 0,
@@ -1263,39 +1259,37 @@
      "forecast": "up",
      "news": [
       {
-       "t": "US-Rendite wieder bei 4,90 %: Was die Anleihen jetzt treibt",
-       "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZVR5SG13YkI4YmdCYjRMWEU4SURraGt3SDZtMzFmaU43a2t5T1dPQkh1QUJUODFTQ1dGbm1ISzhmRHpnTlYyeFVkdHVOaGNEM1pqb0M4bVBVSEtZbEtMMld4YmFuSEI3WW9UNFNRcDF0ajBZUG1WRmN6V04yelV4S3FrdmpDcTl0MTQ5WWNhaHFFdlczR19DM2VKY2ZnRUVTY2puR1V3?oc=5",
-       "p": "AktienCheck.de",
-       "d": "2026-12-16"
-      },
-      {
        "t": "Showdown an der Börse: Warum die Anleiherenditen jetzt über 2027 entscheiden könnten",
        "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVFl0a3QxQVg0S21OeEFha2RkNHRxNHl2MWMycEFsSklZTkhDamxSd0tyQ3pVVG85R09kamZYWC1lYVVNeEI5MnZZS1BFM1lfNkRPc2hzb1ZJdGYzcTluTU83WXJOVEdxam13ZkZRckdVY3F1S3NIRXFDUjR4STZfVTZHVDZaOWhVMXhReTFndmpicVJQc0VQd0dNWDFqY1h4S095cFloRHQ1Qmh5ajI2djRFcVU0ZXpURVA5WVNIcGtpZGlyQWc?oc=5",
        "p": "Investing.com Deutsch",
        "d": "2026-12-22"
       },
       {
-       "t": "Nasdaq US Small Cap Full Line Insurance Index [Index]",
-       "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTmlreElRSmZ6Y0dDZEdWTDd6Q1dyR3ZoVXZCMEFQQ3lOX3hzRzF5YTh6azJPNTVtNUMwWGFEQ3l4ckRvUXRPdV83QlNwMS1xSWM0Mmx0VmJYTDh3b1ZmNHptMlBXc1ZrZEVac2t4NmREMGVHWEpfLXlpdV82blluUFJsRVViMHY4aEJBVGVCUGc4a0xwdjhvTWdrY3VSdzdtdTg4?oc=5",
-       "p": "boerse.de",
-       "d": "2026-12-22"
+       "t": "US-Zehnjahresrendite nahe 5 Prozent: Ab wann Anleihen für Aktien zur echten Konkurrenz werden",
+       "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRVBXVG9qaEN1bFdmazRVTnBUSzYzYWNseXpGVFQxRkpFaGExYnVLNENJX0YyOEQtVlhudllYV2JocDdmaVJ3bXhsTW93SlZGMEdTM2VOUXpXZlJ4TXVHYXQtcE5pNk1icnZzc1d6dVpOSEpmWGNnSzN6Ykp4V3hqT3ZnbmtSNHF3eDdsZ1Rlb3ZNX3U4Q3d0MXp2Tnc0QQ?oc=5",
+       "p": "AktienCheck.de",
+       "d": "2026-12-18"
+      },
+      {
+       "t": "Diese 3 Rendite-Raketen vereinen solide Gewinne mit rasantem Kurszuwachs",
+       "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNk1FT1FWSWQ5eS1Yd0pQbTFSc0lTbnhyZHRyUG9XeGhXZlVVSzZiTUhTaEtTOHB3WVhETG81ZnBLbXBIN1JKRE1UU3gyU2xUam5HZk5zUGVBbjRJSzRfdDNxUHVmWnhQZktvLXF3NEViNWl3aF9ZRW5iNFdXUVVhVkp3TTk3b05JQW5id1BPUUs0ZEd5b1haQ3V1aEZWcHhVazRSOGVpZ0lVNkJSbHlKSk03bl9xekNsUFBMdm1NN2RYd0hjanAzX28tME81NGM?oc=5",
+       "p": "Börse Online",
+       "d": "2026-12-20"
       }
      ]
     },
     {
      "symbol": "^FVX",
      "name": "US-Rendite 5 J.",
-     "price": 4.85,
-     "d1": 0.75,
-     "d5": 3.17,
-     "m1": -0.25,
-     "rsi": 55.0,
-     "vs_sma50": 0.74,
-     "vs_sma200": 9.73,
-     "from_high": -4.62,
+     "price": 4.87,
+     "d1": 0.33,
+     "d5": 3.05,
+     "m1": 2.98,
+     "rsi": 56.3,
+     "vs_sma50": 1.18,
+     "vs_sma200": 9.78,
+     "from_high": -4.32,
      "spark": [
-      4.66,
-      4.81,
       4.83,
       4.95,
       4.98,
@@ -1323,7 +1317,9 @@
       4.72,
       4.8,
       4.82,
-      4.85
+      4.85,
+      4.85,
+      4.87
      ],
      "signals": [],
      "score": 0,
@@ -1344,27 +1340,25 @@
        "d": "2026-12-19"
       },
       {
-       "t": "Schwarze Schwäne 2027: 10 Szenarien, die die Börsen erschüttern könnten",
-       "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZXo4RHhYbURGa29qM0RJT0EycXZJRzBNejlreEUyUGlqai0xNnR5eUU0WjJsaXp5anZXTTdoUW5rQU00eThfdlBkUkYyMDUzOTV2eDd1Z0N4ZmxNVVJ5aHFfS0xPdkZoWUZzZ2J3YnVhQk9sVU9xTFg1Nkdna05SUEZOMF9GclpCMUlzXzVfa195aHdjWGRZMVdzbzdFTEgxMVVScElnSlRwOFhzSjZpWnJ4VQ?oc=5",
-       "p": "Investing.com Deutsch",
-       "d": "2026-12-23"
+       "t": "US High Interest Savings Account I (0P0001PNM1) Performance-Verlauf",
+       "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IYzk4UVUtdVY2Sy13OWkyMzRReHVWOTRWMVJvMndYZWFnTURIb1BPUy1uMTNzaE4tM0xTNW5ndG00X3lRM0xHdnFCNWNHZ0pLS2U2SExZb2stM1BobzVqbTNuX3JnR2podHc?oc=5",
+       "p": "Yahoo! Finanzen Deutschland",
+       "d": "2026-12-17"
       }
      ]
     },
     {
      "symbol": "^IRX",
      "name": "US-Rendite 3 M.",
-     "price": 4.3,
-     "d1": 0.3,
-     "d5": 0.94,
-     "m1": 3.76,
-     "rsi": 81.1,
-     "vs_sma50": 4.25,
-     "vs_sma200": 12.94,
+     "price": 4.34,
+     "d1": 0.12,
+     "d5": 1.4,
+     "m1": 4.53,
+     "rsi": 84.3,
+     "vs_sma50": 4.74,
+     "vs_sma200": 13.56,
      "from_high": 0.0,
      "spark": [
-      4.03,
-      4.11,
       4.11,
       4.13,
       4.12,
@@ -1392,16 +1386,24 @@
       4.28,
       4.28,
       4.29,
-      4.3
+      4.3,
+      4.33,
+      4.34
      ],
      "signals": [
-      "RSI 81: überkauft - Rücksetzer-Risiko",
+      "RSI 84: überkauft - Rücksetzer-Risiko",
       "Nahe/auf 52-Wochen-Hoch - Ausbruch/Trendstärke"
      ],
-     "score": 29.1,
+     "score": 32.3,
      "trend": "auf",
      "group": "Zinsen & Währungen",
      "news": [
+      {
+       "t": "Nasdaq US Benchmark Media Agencies NTR Index [Index]",
+       "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ0JpSVVObXVELTkybl9TN2wxV05nNy1fZVRpZ1plcW9hdkVTeHFKZ3RPZUxHMk14cUo5LVE2R1VXSXlMcEVjSEF1eWFVbWFHbDZyNEY3a0IzYzFGS1NmTklPdVdSRk1ma09XeXVEVGlieGdDYVdsc3lxWno3WlBDWEtMUlRzXzNWcDhIZENvZm8xdV90TXp6ZC04YXZzTHNZalE?oc=5",
+       "p": "boerse.de",
+       "d": "2026-12-21"
+      },
       {
        "t": "Börse Aktuell: DAX erobert 26.000 Punkte trotz US Chipgesetz und steigender Anleiherenditen",
        "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUnJ2OW4teTVjMzhETmRNV2Q3eVVma0FWbnRmcTEwR0wtM2tlV1FMaHYwV3V5VVg2Q3pNbkdVRXJ4RURWSFBiS1c4MmJHVjlqOFBYUmhzalpEVzdjcWFYTXozS1hiZ0Z4VWZRaVFrcUk0NFN2NEp6U2o2c2RxWXNYTFMyOUc2ZWRaUVhZc3pKV0o1U0hUdWVpMFpWVmFoMU1kSFNuWkNhb0RrLVZkQWItNExpQVVubS1tTGtMdFlWRnNTb2hNUzhTVzFEQnFGVDJaM1N3YkpCZ2U?oc=5",
@@ -1409,14 +1411,8 @@
        "d": "2026-12-21"
       },
       {
-       "t": "Luxuskrise? Dieser Münchner Onlinehändler überrascht die Wall Street",
-       "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM2ZRNzNKMkZMbGVwVGMwSFVHa0R2MEhQV2E1LVlQTHBwMkZGNmlhbWF4SkZreUlzYW5nZDQ4NkZXZHN2RVIwM0F1ZWF1MVZLRVVKWW9fLXVqMVpDMzFJX1JoUlRSa050ZGFZRkYzN29rZkd0X3dxbHJhUWxRamhRZVllRzd0ZEd4ZlIxTUJnRUxhWTUtWko2Q0xpUVdGNUZybUNJc2oxWXZuUmRFT0I2NnJPUjhJQ0czYndzd0F6NDNOZWI3ZXc?oc=5",
-       "p": "wallstreetONLINE",
-       "d": "2026-12-19"
-      },
-      {
-       "t": "Nasdaq US Large Cap Real Estate NTR Index [Index]",
-       "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOakdITjVvYlg1VTBHeTdYOEViRUJYV1hoaVhSdWJzenZ6dWRyLWFBbURFWDlYdFdianFkZlJGVlA2X0w3T0dWWE5IUzBfV0FSNC05OGIxa3gwS3FPb0V4ZXdQdzBsMzV1VXNZWGhvT1dHaDBSSWFzX1RtclJJcTdxU1BoT0JvbTh4T3ZqLWQ2MTVSdlJGT0lNOVVVR3lSQQ?oc=5",
+       "t": "Nasdaq US Small Cap Automobiles and Parts NTR Index [Index]",
+       "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNck04TDlaVWg0MG9PZmFGUDVFekpUd0kzQmswSW0tSkNoS0RWcHkzbWN1dmZnd1FMS3Q2ejlkVWVtcXE3VEhyWmZxaHh0c3BWQUVtc3hrOU5nQ1dRaVc3MURab00ybkVSWjFpbENGRURZUXYzNkxnOVI5NWtoLUxHb1N1cXNidG1aUElwTmtfektGaDlUWDhGM2MzODVIREF2WldxajI4RGdKZlk?oc=5",
        "p": "boerse.de",
        "d": "2026-12-22"
       }
@@ -1425,14 +1421,14 @@
     {
      "symbol": "EXX6.DE",
      "name": "Bundesanleihen (ETF)",
-     "price": 111.41,
-     "d1": -0.0,
-     "d5": -2.11,
-     "m1": 0.43,
-     "rsi": 47.1,
-     "vs_sma50": 0.45,
-     "vs_sma200": 0.48,
-     "from_high": -4.23,
+     "price": 110.94,
+     "d1": -0.43,
+     "d5": -2.53,
+     "m1": 0.0,
+     "rsi": 43.8,
+     "vs_sma50": 0.03,
+     "vs_sma200": 0.06,
+     "from_high": -4.64,
      "spark": [
       111.03,
       110.82,
@@ -1463,14 +1459,14 @@
       113.26,
       112.28,
       111.42,
-      111.41
+      110.94
      ],
-     "vol_ratio": 0.0,
-     "rs5": -6.11,
-     "rs20": -1.38,
+     "vol_ratio": 0.51,
+     "rs5": -6.89,
+     "rs20": -2.2,
      "rs_state": "frueh_raus",
      "signals": [
-      "Frühwarnung: relative Stärke lässt nach (-6.1 % in 5 Tagen), Kurs hält noch",
+      "Frühwarnung: relative Stärke lässt nach (-6.9 % in 5 Tagen), Kurs hält noch",
       "Golden Cross (SMA50 über SMA200) in den letzten 5 Tagen"
      ],
      "score": 19,
@@ -1478,22 +1474,22 @@
      "group": "Zinsen & Währungen",
      "news": [
       {
+       "t": "AMUNDI EURO GOVERNMENT BOND 1-3Y ETF Kurs | LYX0XH | LU1650487413",
+       "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWjlUZk1oQmRaTXFuRGZ1SWlHSWEyUVpGSjRCcnExLWg1NUhKVjVZa1JnYUVFejYzSXI5cTVXakhublRRU0RyUFBZUW84TEhEbmVLVWg4ZC05SUFJbTNDUXpVTXVseS1hZFd3Zy1nd0pueXZEREFLV1AzcDg0NGpoSG9RR20?oc=5",
+       "p": "Finanzen.net",
+       "d": "2026-12-20"
+      },
+      {
        "t": "ETF-Depot im Plus? Dann will das Finanzamt jetzt seinen Anteil",
        "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSzFHSDVsc2VOdWZqWU94bE9udXZyVFBKNVFVbTZvZ3hZanZtYWZOZ1VGcjU4QklaNzFMRENZd2hIYzVKazY5cTRSM0EtbHYybnlvWC1OU3gtWWtIRHQzUmFnc2N2QUpDZjY4VUFNSmt2QUQzRmxUZ0ctX25RclE0WmtjNlhYYk5YWDZGSXJlNDFCZ19hcUFiLXZTeG9WOWxjYWNyUWtMTE9WUEJjb3NWdlVTSEpFMUh5?oc=5",
        "p": "Capital.de",
        "d": "2026-12-23"
       },
       {
-       "t": "ISHARES GERMANY GOVT BOND ETF Kurs | A1JXZG | IE00B5V94313",
-       "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UZDRhZ3hOazM2OWgxWWJzUEZWbURXaWpFUU9WQ2FId09fLTVtcGg2WUxScHM0WmZOMzc4NXM2cnFiaXkwX3gtLUZqYUtQdkdZWVEzMVNrSmJQS2pRMU1JS3RxTkg4U0xvY2J6akVlbWlCNUJ6YmRkcGZIdw?oc=5",
+       "t": "XTRACKERS ARTIFICIAL INTELLIGENCE & BIG DATA ETF 1C Kurs | A2N6LC | IE00BGV5VN51",
+       "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0ptSVZtVlp6akxrQnhjUWR0bjFtLVQzN3pyN29FdkJrQktZTnp2cG1pbWplcUl6TjUzR204Q1luTEloUUNxeUlOMjdkWlhwWklCRnRGX09RZXlpWVc3X0FrN3JidzFqaXI1cXZDdTROUUtyd1RqZFBQUFJLenZzUnQ4Q2w1MUk3eFkwdHNhNS1MZEVDRnc?oc=5",
        "p": "Finanzen.net",
-       "d": "2026-12-17"
-      },
-      {
-       "t": "Anleihen so attraktiv wie seit 20 Jahren nicht mehr: Was Anleger jetzt wissen sollten",
-       "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNXd4aGxMVTFsRUs0SDg1YmhhamJJSHF4bmZYT1B5bHoxbnpucjZiZFViV2NWd1Yxcll4UWlvOEZoTFdpQ0MwTEU5dzZWR0ZzNXFlaFpJRjdTdXJvQlBHUzZZVUxaT0djMnprTk1hSEoybzJnTFpWOUNXa3lmTGI3TEVDWUMxMEVXanZXYmpkaU12c3VZS2NjUnVkbXhidlVHSEF4ZjRJQ2NmWFV0QWItRl9jMmZTQzItQWI5NTFoQ2hVTWU2ZkMxNEpuWDdGOUpBX0dZTjRSMnJMZjhmLVhnaw?oc=5",
-       "p": "FAZ",
-       "d": "2026-12-17"
+       "d": "2026-12-20"
       }
      ]
     },
@@ -1501,15 +1497,14 @@
      "symbol": "EURUSD=X",
      "name": "Euro/US-Dollar",
      "price": 1.07,
-     "d1": -0.21,
-     "d5": -0.71,
-     "m1": -2.06,
-     "rsi": 32.7,
-     "vs_sma50": -2.9,
-     "vs_sma200": -6.35,
-     "from_high": -11.1,
+     "d1": -0.08,
+     "d5": 0.21,
+     "m1": -2.45,
+     "rsi": 33.4,
+     "vs_sma50": -2.72,
+     "vs_sma200": -6.23,
+     "from_high": -11.01,
      "spark": [
-      1.11,
       1.11,
       1.1,
       1.1,
@@ -1534,6 +1529,7 @@
       1.08,
       1.07,
       1.08,
+      1.07,
       1.07,
       1.07,
       1.07,
@@ -1547,39 +1543,37 @@
      "forecast": "down",
      "news": [
       {
-       "t": "Dollarkurs (Euro / Dollar) Kurs - Währung, Devisen",
-       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PXzZBNkxOZ3RjdmxYMklXNnJPVWtESDhaaHhxb3NWUTJiUWR5WUtIM29rQm0tb24tZUw5WlpEdEFwR2tDdWJoME5ic2tzOFdkS2pGd1ZpRGJRN1Fl?oc=5",
-       "p": "Ariva",
-       "d": "2026-12-18"
-      },
-      {
-       "t": "EUR/USD am 17.12.: Euro-Absturz trifft auf EZB-Zinsentscheid",
-       "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wZE5zZnZYd1BoZ0NZdGZPVWJmd3R0MDNDOFN4TFg2bHNmLWY4eVNHeWNZTUpqUGRJeFg3dU5QN01tUmk5TG5wNEZrTndoNlBzQi1xUzJTNWI2ZWQxVW81VWZVSEtYR0N1bXUzTmFfdw?oc=5",
-       "p": "AktienCheck.de",
-       "d": "2026-12-17"
-      },
-      {
-       "t": "Devisen: Euro legt zum US-Dollar etwas zu",
-       "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLVYzcEVfZDFlM0hjMTV5U0IzMWNyek5tNjQxQUg5ZEpOT1F2bE51cldsMkRvTHRsVE1ZSmMzX1dGS0xnQ1lRNnctX09wU3dpWHl2UkJhcnVBbW1DZzg0Y1pxLUxwMVhPeUxiNm9lM0xMdXJjUU9nMmhEeGVSX0Z6N1FQcExWckluOGVpTzRFNHBITkMzSEtz?oc=5",
+       "t": "Euro-Dollar-Kurs: US-Dollar profitiert von US-Inflationsdaten und Arbeitsmarkt",
+       "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX0lJc1N4M2FaSG5sZm13SEVkczJHbDZ1X2lhYjR4UVdJWnc2akhUOGJRcnJRN01wUjRmTzJldjBFd0JJUkd5THFPR2xGM0EzNDBpbW1QWEJqWmJRNk9fVXEzUUFyeXdWLVR3cFFyMW9KT0c4ekNRbEFUdUxqZy1QeEloU0ZtWmprb3A4SnJ5SlprSDE0NlVIUGlVVlQyUjRkRy10XzdvOEc0R0JtSnlxQjNMRmJ4WnVVRHNkREJUUXpzbUNHSnBXWFAwUU41bzZzdjhEbkFuQQ?oc=5",
        "p": "Finanzen.net",
+       "d": "2026-12-23"
+      },
+      {
+       "t": "Devisen: Eurokurs gestiegen - EZB-Referenzkurs: 1,0707 US-Dollar",
+       "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUlXOHdhUzNiU1N3OE5lMDlfVkFRN2d5YUVrRkhOQ3F3bkRQbndscWR5am1GNTN0ZkJtZE1WMTV3Z184Ri1nYnZhQ1RWWDdRNXNiM0dXZW12NDA3aGd3SXFYaVZrM2pQaDZFMWZWaFplUEtWWlJrTjlVQzdnSFhaUzlWOVU2d05MakFQUmE3V3FtX2JuZGNxdFBnSXhzQTlLOGFNQTBn0gGrAUFVX3lxTE1BWE9QT2FJX2xhTE5sc0RYT3Q3NjNRMWhuajZ6b0tpRHpHd1JjWGF0SFFOVUl3cXNZS3Juek1DcXdfMXlRZF9fY1pDUnRkTXRIZ2hNX0lYMTYwaXBaUkhOdXpfSE1wbVNlYVM4ZFM0ZVprQzdjY19VZEpSWjhWUEZqZnRpakpqV2VmeUc3cF91M1dzdnN2eERiUTNaU1NhcVp4V0FZbW0tUE94TQ?oc=5",
+       "p": "boerse.de",
        "d": "2026-12-21"
+      },
+      {
+       "t": "Devisen: Eurokurs gibt zum US-Dollar nach",
+       "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYUxQZk9lX1B6b1dxNU5OZzZjWExoU3RXT3BSU29Ya0dGSmgzNGRhVFMyYWpnaU9RMS05SFVJS1JIM0ctbW9lS2p2Zm45U3laM0t4T3BiZkl1RW5pVDBJUFBHYjlRc0JhcGp1UFFQQ0FPNEdfMHBJendmR21FVVpCa3dZSGdoS2ZEdURKa0ZXaURDYkVZaW5FdzZ1UmtaS1NwaXZjNTRHaFE?oc=5",
+       "p": "T-Online",
+       "d": "2026-12-23"
       }
      ]
     },
     {
      "symbol": "DX-Y.NYB",
      "name": "Dollar-Index",
-     "price": 106.32,
-     "d1": 0.15,
-     "d5": 0.57,
-     "m1": 2.42,
-     "rsi": 67.6,
-     "vs_sma50": 2.69,
-     "vs_sma200": 5.51,
-     "from_high": -0.28,
+     "price": 106.23,
+     "d1": -0.13,
+     "d5": 0.17,
+     "m1": 2.33,
+     "rsi": 65.4,
+     "vs_sma50": 2.45,
+     "vs_sma200": 5.34,
+     "from_high": -0.37,
      "spark": [
-      102.23,
-      102.91,
       103.17,
       103.41,
       103.55,
@@ -1607,7 +1601,9 @@
       106.05,
       106.29,
       106.16,
-      106.32
+      106.11,
+      106.37,
+      106.23
      ],
      "signals": [
       "Nahe/auf 52-Wochen-Hoch - Ausbruch/Trendstärke"
@@ -1615,7 +1611,6 @@
      "score": 8,
      "trend": "auf",
      "group": "Zinsen & Währungen",
-     "forecast": "up",
      "news": [
       {
        "t": "INVESCO DB US DOLLAR INDEX BULLISH FUND Kurs | A2JMS8 | US46141D2036",
@@ -1624,10 +1619,10 @@
        "d": "2026-12-17"
       },
       {
-       "t": "US-Dollar-Index gewinnt vor den US-PCE-Inflationsdaten wieder an Boden",
-       "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iM21qaFp6VGRKQ0RGZ0lTNkVKYVRHRkNDUG15ZVRGVVBMTDQ4WU5NMnJmY3AzajROSGkxMFN3QWhPTDF5RS16NnJxS0Qtc1E4QkVuU09tdE9kYVg0SkpBTlloWlNyY3pO?oc=5",
+       "t": "US Dollar Index Pride-Prognose: Benötigt neuen Impuls, um die Rallye über die Trendlinie nahe 106,60 hinaus auszuweiten",
+       "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OUDJueWZRekduakw0cTlyUDI1Um1teHBtZUVHTEc0d3FmbjlNOVIzekFXQXJqa28yZTV1ODRCT193Qm5vc3NmTGhhQlh6MGNuY1hwSHRPRVh6ZGkweFZFVVNkdm92VmY4?oc=5",
        "p": "TradingView",
-       "d": "2026-12-23"
+       "d": "2026-12-24"
       },
       {
        "t": "USD folgt dem Kurs von 2018: Damals kam es zum Rücksetzer zum Jahresende",
@@ -1640,16 +1635,15 @@
     {
      "symbol": "JPY=X",
      "name": "US-Dollar/Yen",
-     "price": 161.76,
-     "d1": 0.04,
-     "d5": -0.02,
-     "m1": 1.73,
-     "rsi": 64.6,
-     "vs_sma50": 1.47,
-     "vs_sma200": 1.54,
-     "from_high": -1.28,
+     "price": 161.95,
+     "d1": 0.21,
+     "d5": -0.12,
+     "m1": 1.69,
+     "rsi": 65.8,
+     "vs_sma50": 1.54,
+     "vs_sma200": 1.66,
+     "from_high": -1.17,
      "spark": [
-      159.73,
       159.88,
       159.78,
       159.52,
@@ -1678,7 +1672,8 @@
       161.5,
       161.69,
       161.69,
-      161.76
+      161.61,
+      161.95
      ],
      "signals": [
       "Golden Cross (SMA50 über SMA200) in den letzten 5 Tagen"
@@ -1700,27 +1695,26 @@
        "d": "2026-12-21"
       },
       {
-       "t": "Euro, Dollar, Yen: Kennen Sie sich am Devisenmarkt aus?",
-       "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS3l5dWVKb1llNVBSTzM1N2JueEdpVFM3NndJTXVfSEN0NDRQMmZVM0FjMC1XZ1N0dDlTN1FyWmJWWkdIUnhhWVBWVDhFOVV3WkhGbUp0WlRRaWlaMUdWdWl0LWhLVEFNZ1VjMVhhR0h3WlZYQ3VtSDd1Z0FCRGlZcnpNODRIdFU0czR0U3BCNWY?oc=5",
-       "p": "FONDS professionell Österreich",
-       "d": "2026-12-17"
+       "t": "Japanischer Yen fällt gegenüber dem US-Dollar im Vorfeld der US-PCE-Inflationsdaten",
+       "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82NF9WWmFYaF9FdnVvTTc4ekdnTFk1eWRPWmI0WUZsckphNjVKNnZqNjhQc1FqXzFvOHRaMWJxbUpSRWtMSzNxUTg0YW5yOWdqUVNMaFE0b0UxTkJXZDhtVmd6dUlXVjY4MXc?oc=5",
+       "p": "TradingView",
+       "d": "2026-12-23"
       }
      ]
     },
     {
      "symbol": "EURCHF=X",
      "name": "Euro/Franken",
-     "price": 0.93,
-     "d1": -0.15,
-     "d5": -0.93,
-     "m1": 0.8,
-     "rsi": 48.7,
-     "vs_sma50": 0.21,
-     "vs_sma200": -0.05,
-     "from_high": -2.28,
+     "price": 0.92,
+     "d1": -0.09,
+     "d5": -0.69,
+     "m1": 0.94,
+     "rsi": 47.7,
+     "vs_sma50": 0.17,
+     "vs_sma200": -0.11,
+     "from_high": -2.33,
      "spark": [
       0.92,
-      0.92,
       0.93,
       0.92,
       0.92,
@@ -1748,7 +1742,8 @@
       0.93,
       0.93,
       0.93,
-      0.93
+      0.93,
+      0.92
      ],
      "signals": [],
      "score": 0,
@@ -1756,22 +1751,22 @@
      "group": "Zinsen & Währungen",
      "news": [
       {
+       "t": "KI-Firmen leihen sich Geld in Euro und Franken: Was das für die Zinsen bedeutet",
+       "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOc1lLZEhpQVlYTlZibGdtZWJOdmNsV3NIbThFZUV1ekVQZC1WVDUzcDBnMDF2c3RFMG1mNXNZMjl0SC1FTjI3ekxEbDhHV0RYd1JycWsydWRkQUlISzdKcW5vUGxKLTdQNXVXN2ZvMHp0V283Y2JQNnM5RE9rdDdBN2k4WG9EODh6RFJkNEJNc0xKWEJvdWY4eko0cHRucUpQcktyVGNBYmNHTkY3UzYyMlZGTUU3RnNISWZqRVhJVDVZcS1Id1p6UnBSUWpPS01vcFhSRFpiSjRZUQ?oc=5",
+       "p": "FAZ",
+       "d": "2026-12-24"
+      },
+      {
        "t": "Devisen: Euro gibt zum Franken und Dollar leicht nach",
        "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcVdFRk9OUDg3bEZqVk1iUGNvSEZ6d1lSUU9Ca2NZMy1WZktFNnI2MHJtc2VJX0hCVHFYWUd6WDhEWVgzRVJReXlIVnZxRERKajJ0Q2phcDM2OU9kM0tBakpyNXdVMl92aFJCcE56OVlMSllzcTF6MHY5WUdhR3dRenp2NlBuOEd2Z2N0cmoyWdIBlAFBVV95cUxQQUQtcXRjRVhqNWFabEZWdnY4SHZGb0I0TWFobnlSbTJDQWNBYjhKWUN5VV9ZNWVtUlNCS2xXOG55Wl9yQ29hd3k5akVKWEJIZE00Vi1TNmRXd19laG1lN1BYN2l1a25MdDhvc3had0F4WEVYVG82M1lOSUo4UFFLU3lCRmVjeHM2ZkJsRmxtelhoUWJM?oc=5",
        "p": "Moneycab",
        "d": "2026-12-22"
       },
       {
-       "t": "Euro / Franken: Kurs, Chart & Nachrichten",
-       "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tS1R2NlBfTk44V1BnTVhwUnh4OEU3VHcxMkJKcnpnNHh3Q1A2THBhR2w5ZHhzeHJZOGYtODJac19rNXpSZGdmMFZWTWRVdw?oc=5",
-       "p": "aktien.news",
-       "d": "2026-12-21"
-      },
-      {
-       "t": "Schweizer Franken legt zu – Euro und Dollar geraten unter Druck",
-       "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNclVKdXMxeUthM19uVGpBWTNQejlKbHJOUGJjdWxpV2VaUHI5TDJVMzFVaENfUGI5UVg5T195dG9NSjhkTkU5b3FRajRfUHpxRVVreTJIajR0TnBJcXFwZXVIWmVNcUJzU25feWxmSGNOZms5bkpqYzlicDkycXh3eXY1RVpBdXNmU3F5TFd1MFQzRWNiSTRBZ1U5ekJGT2VlQ3VhTkoxYndCdk44VlJIbEtDNmVSVUk?oc=5",
-       "p": "finanzen.ch",
-       "d": "2026-12-21"
+       "t": "Anthropic Tokenized bStocks - Schweizer Franken",
+       "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU0dVSmY4R0QtVG9XYmRmOGdFbEtiQ25nOWtNRmtRdFdEUXgyNXJKbWhNVHYzUWpWNGFNc2YxWWFkcy00ejFuLWl3dmY5OEN3WTRMX3h3MjNBZlZsVDB4Und3eEpIN0EwX3pJOXFnb1BEbmd4ZFhSb1R5T2o5Mk5SSlB6SQ?oc=5",
+       "p": "Finanzen.net",
+       "d": "2026-12-23"
       }
      ]
     }
@@ -1779,22 +1774,20 @@
   },
   {
    "name": "Finanzen",
-   "comment": "Finanzen: Tagesstimmung freundlich (Ø +0.8 %, 7 von 8 im Plus). Stärkster: Deutsche Bank (+2.1 %), schwächster: Goldman Sachs (-0.3 %). Auf Monatssicht Ø -2.0 %. Tagesplus gegen den Monatstrend - Erholung oder Fehlsignal.",
+   "comment": "Finanzen: Tagesstimmung freundlich (Ø +0.8 %, 8 von 8 im Plus). Stärkster: Allianz (+1.6 %), schwächster: Versicherer (US, ETF) (+0.5 %). Auf Monatssicht Ø -1.2 %. Tagesplus gegen den Monatstrend - Erholung oder Fehlsignal.",
    "items": [
     {
      "symbol": "XLF",
      "name": "Financials (US, ETF)",
-     "price": 54.95,
-     "d1": 0.46,
-     "d5": 2.8,
-     "m1": -0.75,
-     "rsi": 47.6,
-     "vs_sma50": -1.82,
-     "vs_sma200": 1.85,
-     "from_high": -6.82,
+     "price": 55.52,
+     "d1": 0.49,
+     "d5": 4.83,
+     "m1": 0.15,
+     "rsi": 51.6,
+     "vs_sma50": -0.85,
+     "vs_sma200": 2.79,
+     "from_high": -5.85,
      "spark": [
-      57.77,
-      58.06,
       58.4,
       57.98,
       58.45,
@@ -1822,11 +1815,13 @@
       52.96,
       54.04,
       54.7,
-      54.95
+      54.95,
+      55.25,
+      55.52
      ],
-     "vol_ratio": 0.59,
-     "rs5": -1.4,
-     "rs20": -4.65,
+     "vol_ratio": 0.53,
+     "rs5": -0.11,
+     "rs20": -3.06,
      "rs_state": "schwach",
      "signals": [],
      "score": 0,
@@ -1835,39 +1830,37 @@
      "forecast": "down",
      "news": [
       {
-       "t": "ISHARES MSCI EUROPE FINANCIALS SECTOR ETF Kurs | A2QBZ4 | IE00BMW42306",
-       "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVmlva1dMbkpuWEJ6RjZIUEYtQjRVMThSeHZpcnhOdHFvZEJXTkxEZmI0WmVVdFR4bEpKSm5DMDBpVzFKSXg3a3dCSmYwSzZCNV9HZVFKX2d1a256OGQ0NmMtbGxqZ3pjbmhxbmVtd2pnREpvWFd0TVhlR2pZSVNiSzFJWGc2WlVvT1Q0?oc=5",
+       "t": "ISHARES S&P 500 FINANCIALS SECTOR ETF Kurs | A142NY | IE00B4JNQZ49",
+       "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMzVkdm84bDlQYlJQVDNaZjBaNm56dXBCajhZR2Zna2YxendJREY4Tlo1MDFTRXZtTXNyaHdvSWJLV2QzRE9raWFKMHc0b2VGcFNfc0FSbFd4RUxtUU9TdUExWkI2LTdtN0x1YXVxMVJBZkpsMmtjd01kN0dhTWVtTExra0M?oc=5",
        "p": "Finanzen.net",
        "d": "2026-12-17"
       },
       {
-       "t": "ISHARES MSCI WORLD FINANCIALS SECTOR ADVANCED ETF Kurs | A2PHCE | IE00BJ5JP097",
-       "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMm9VUnBZcVRYc2c4NkFCY3FaOWNORnR0VnE1My1NU3ZhZ0gybVp0VXZRRzFjaFpHS1MzRDNwUlMxQ3BoczBJZFFnazRDRXdoT1dHanFlOFNXdjNtYWRrZHRqX29KZ2wtaS1DYm81Rkl4OXl6cHdUbHFwY3U1R19mNkRnM0xnVVQ3ZFFVNUlVbTJqTmZjYVE?oc=5",
+       "t": "XTRACKERS MSCI USA FINANCIALS ETF 1D Kurs | A1W3F9 | IE00BCHWNT26",
+       "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQm1KbDhaUTUwd2JJaGFidzFyQXVCX20ta05OQUlGMUZRNkZ2STRWWjFMV3JIQ3Q2cWtCNmxmalE3OXFOZTFDanBlcEYyOWdHekhjNFRUTUdzVnYwTEU3Zm92aWloNDc5VENvSkZ4NHl2Y1lfb2hvZ2NmTzZ5RUxBdHBLVmE?oc=5",
        "p": "Finanzen.net",
-       "d": "2026-12-17"
+       "d": "2026-12-20"
       },
       {
-       "t": "ETF der Evangelischen Bank jetzt an der Börse",
-       "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTVdST0U1ZllBWW1jS1RES2V0aHdjZUg1TlNpTFE1azVXM0Z5NE9fM1ppc2ZtUVlNV2lLUmRobjRjekg4SzJBOHlnQldEOHRDT2F1aUdldS1OWVlXVnZLU1BObm5qU1U4RGliTmY1ZGxCQmFiMWc0V0doZV84Qy1YbW5wYzRqa3ZndEVaLVJDaw?oc=5",
-       "p": "ECOreporter.de",
-       "d": "2026-12-17"
+       "t": "Charttechnik | Indikatoren | GDs Franklin S&P 500 Financials UCITS ETF Acc",
+       "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNHZ0YU5QVGRwYm5xUkZFV0poQjJPTEpjZmEzZFdybkVtQXlFSDFPMTJGd3VtWmFDVk41YUxLQWl1TkQxVXd6bTZwNXIxa1FRWTluRHNmMU42aFRmdWpvTF9jT0FFTkdQVndMTF93WEItcG9vT0JnVHNVemgwQTFZZlFuQmFjOFF4N2Exenh2NmphT28?oc=5",
+       "p": "boerse.de",
+       "d": "2026-12-24"
       }
      ]
     },
     {
      "symbol": "KBE",
      "name": "Banken (US, ETF)",
-     "price": 56.66,
-     "d1": 0.03,
-     "d5": 0.28,
-     "m1": -9.78,
-     "rsi": 28.0,
-     "vs_sma50": -9.85,
-     "vs_sma200": -11.45,
-     "from_high": -19.92,
+     "price": 57.02,
+     "d1": 0.56,
+     "d5": 2.3,
+     "m1": -9.64,
+     "rsi": 31.3,
+     "vs_sma50": -8.94,
+     "vs_sma200": -10.88,
+     "from_high": -19.42,
      "spark": [
-      66.65,
-      66.31,
       66.19,
       65.75,
       65.98,
@@ -1895,24 +1888,25 @@
       55.74,
       56.54,
       56.64,
-      56.66
+      56.66,
+      56.7,
+      57.02
      ],
-     "vol_ratio": 1.25,
-     "rs5": -3.82,
-     "rs20": -13.64,
+     "vol_ratio": 0.44,
+     "rs5": -2.52,
+     "rs20": -12.25,
      "rs_state": "schwach",
-     "signals": [
-      "RSI 28: überverkauft - mögliche Gegenbewegung"
-     ],
-     "score": 42.0,
+     "signals": [],
+     "score": 0,
      "trend": "ab",
      "group": "Finanzen",
+     "forecast": "down",
      "news": [
       {
-       "t": "MULTI UNITS LUXEMBOURG - AMUNDI STOXX EUROPE 600 BANKS ETF Kurs | LYX01W | LU1834983477",
-       "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNalJnSFQyamJlUFV2Q2Ewb1VlTTVITWVBbGVFSlh3MFJIYUFIQ1Y2cVQyX0dSSW0zcUlRYU5uVnJnaTI1eVhxNFJXVUxuTU9MT3JwQkRNRmlGR05Id0FyT3VsMU1weG9rZkVmbGNCYV9vNERQTFc1M2o4S09XcmRNcGlvYXpaa2RxdkNWYWRLcWJyTldObmhKbUVqVEwyZlk?oc=5",
+       "t": "AMUNDI EURO STOXX BANKS ETF Kurs | LYX0Z5 | LU1829219390",
+       "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QWmp2M05WT0pIZW1od29LTzhIak5ueTlSd2xFY1ViRkpTaUZlSzNuVzlFQVRPMzQtWl9LdFpnb0F1SEpVUDdvSjBQU2dWeWJ2ZzQtck10T0prQm1rTV85bC02SzljMkdrOHdIVnhxaFVDdlBVb0RkTg?oc=5",
        "p": "Finanzen.net",
-       "d": "2026-12-17"
+       "d": "2026-12-20"
       },
       {
        "t": "Geld parken 2027: 3 Anleihen-ETFs mit Gold-Rating",
@@ -1921,27 +1915,25 @@
        "d": "2026-12-22"
       },
       {
-       "t": "ETF-Depot im Plus? Dann will das Finanzamt jetzt seinen Anteil",
-       "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSzFHSDVsc2VOdWZqWU94bE9udXZyVFBKNVFVbTZvZ3hZanZtYWZOZ1VGcjU4QklaNzFMRENZd2hIYzVKazY5cTRSM0EtbHYybnlvWC1OU3gtWWtIRHQzUmFnc2N2QUpDZjY4VUFNSmt2QUQzRmxUZ0ctX25RclE0WmtjNlhYYk5YWDZGSXJlNDFCZ19hcUFiLXZTeG9WOWxjYWNyUWtMTE9WUEJjb3NWdlVTSEpFMUh5?oc=5",
-       "p": "Capital.de",
-       "d": "2026-12-23"
+       "t": "Consorsbank Tagesgeld: Was Neukunden vom Zinsangebot haben",
+       "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NREdWX3pESU5zd1pOaU83RVlEdElWLWNUajFYY2pRYTdsV3dQUndoNmFmdy1kSnZITFVhVDdDSDZWUDB5WGZCN2FoMF9iTE1scWtQVExVcGxkbEpxY1daZV9lb0I0YTdjTWJmR3E5dnpzLUtabDM3U2ZQWVprd1E?oc=5",
+       "p": "Handelsblatt",
+       "d": "2026-12-22"
       }
      ]
     },
     {
      "symbol": "KIE",
      "name": "Versicherer (US, ETF)",
-     "price": 60.86,
-     "d1": 0.77,
-     "d5": 1.44,
-     "m1": -4.65,
-     "rsi": 40.3,
-     "vs_sma50": -3.69,
-     "vs_sma200": 1.24,
-     "from_high": -7.71,
+     "price": 61.39,
+     "d1": 0.47,
+     "d5": 3.64,
+     "m1": -4.45,
+     "rsi": 44.3,
+     "vs_sma50": -2.91,
+     "vs_sma200": 2.03,
+     "from_high": -6.91,
      "spark": [
-      64.51,
-      65.49,
       65.36,
       64.94,
       65.32,
@@ -1969,11 +1961,13 @@
       59.23,
       59.97,
       60.4,
-      60.86
+      60.86,
+      61.1,
+      61.39
      ],
-     "vol_ratio": 1.18,
-     "rs5": -2.71,
-     "rs20": -9.93,
+     "vol_ratio": 0.78,
+     "rs5": -1.24,
+     "rs20": -7.89,
      "rs_state": "schwach",
      "signals": [],
      "score": 0,
@@ -1982,39 +1976,37 @@
      "forecast": "down",
      "news": [
       {
-       "t": "Nach dem Comeback: Drei Dividenden-ETFs im Check fürs Jahr 2027",
-       "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLUU2VGNITXFtR0pHZnAxcDhXbFZOZjZET3dIYjliSXVaRXZtRTdjMFNVRURBM0VTSEZpVllPSHd0bDI5S2JBbnZJbGlQQmtMS2UzOFFBZ1FlQ1drRDJ3RGF5WXRmREJPWU9MWUgzUHRpb2FtWVUyb2RYM25ma09QOHB3ME1iOUkzejFFSFFhcE1RQUVhN29VQk5pcmplNXh1amFXR0dnOC14UlVmMGVKb0M1dUl5WEs4?oc=5",
-       "p": "Finanzen.net",
-       "d": "2026-12-17"
-      },
-      {
-       "t": "ETF-Depot im Plus? Dann will das Finanzamt jetzt seinen Anteil",
-       "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSzFHSDVsc2VOdWZqWU94bE9udXZyVFBKNVFVbTZvZ3hZanZtYWZOZ1VGcjU4QklaNzFMRENZd2hIYzVKazY5cTRSM0EtbHYybnlvWC1OU3gtWWtIRHQzUmFnc2N2QUpDZjY4VUFNSmt2QUQzRmxUZ0ctX25RclE0WmtjNlhYYk5YWDZGSXJlNDFCZ19hcUFiLXZTeG9WOWxjYWNyUWtMTE9WUEJjb3NWdlVTSEpFMUh5?oc=5",
-       "p": "Capital.de",
-       "d": "2026-12-23"
-      },
-      {
        "t": "Altersvorsorgedepot 2027: Das Marktgeschehen im Überblick",
        "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbFFKTUFaOWFZbURwMXJDQWo0cUhtejhrcVUyRktSLTBheXEyODBKSzdKd3hLcHRqZWUtcVdpakxjWVdKdlN5UnpjNlJkUkpmeVgxc2I5ckhCOXFVb05ObzJ5ajVSU2tWZHprVWttcnhOemRfazlCbE44R0RvRmhMRWFOajVGbDlOV1pJLU5PSTF4a2dPRXBRSVUyOHM0S3V3dHoxbU9BYzdRNVZXNkpBOXF3?oc=5",
        "p": "procontra",
        "d": "2026-12-18"
+      },
+      {
+       "t": "Geldanlage: Wann sich das Altersvorsorgedepot gegenüber einem ETF-Sparplan lohnt",
+       "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONFhfX01WcjBmbGFxSUdXTzF4M1lXeWlCa0FYQmJTU1JkUnBmVWQ1MW9DbkJUaHZkQ3IwWjcwM3BEeUFyNkNDT1RkT2hwQlc4WUVoOFpDbnVCYmZ1ZUlKWmR4SjlDTU5WR3Z5UktQY0lZZlFVTFdVRS1CWTA4bnNxMlprRS1TNHh2S1VpaWJvTGhQQklXRmNoSmRsekJxZWJqU09NOFR3dVBwWlJHaGtZaUNmYU1jUjhxa3NNZ2NfWk1MM2dtM0liLXI1Smlfd3E4NE1EZDdKOUZiWjRMZDNQN3BTb01CUkhDcTlJ?oc=5",
+       "p": "Handelsblatt",
+       "d": "2026-12-18"
+      },
+      {
+       "t": "Der Staat schenkt Ihnen Geld für ETFs – was Sie darüber wissen müssen",
+       "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX2tvN1A1VzUyUUo5aE5BbHR6VnZvU0NvUDFSRURWN3ZucE11dnFyTWhQVUYwWUJiUDR4QVQxMURCbF9jajFuNFZDTzNBcHV6Zzg2WDVRRjdEYWNxdlI2eUFyM0RrZDBfaG1QWHk3SW9zOFZfNkYtLXRqZUlSbjRiczR3ZUVVdE9NQVZYVVpmMGQwZHBOU3BjTGZ3aTR1cHVnRzY1Wi1Ubzg5V2ZDNW4wVll3elRQOHpneFNPeWNVS0V5R0g0SDlLWkJQNA?oc=5",
+       "p": "Capital.de",
+       "d": "2026-12-20"
       }
      ]
     },
     {
      "symbol": "EUFN",
      "name": "Finanzen Europa (ETF)",
-     "price": 35.84,
-     "d1": 1.64,
-     "d5": 1.69,
-     "m1": -2.7,
-     "rsi": 44.0,
-     "vs_sma50": -3.81,
-     "vs_sma200": -4.89,
-     "from_high": -15.33,
+     "price": 36.55,
+     "d1": 0.63,
+     "d5": 5.64,
+     "m1": -0.67,
+     "rsi": 50.7,
+     "vs_sma50": -1.75,
+     "vs_sma200": -3.07,
+     "from_high": -13.65,
      "spark": [
-      39.22,
-      39.33,
       39.17,
       38.88,
       38.96,
@@ -2042,11 +2034,13 @@
       34.6,
       35.13,
       35.26,
-      35.84
+      35.84,
+      36.32,
+      36.55
      ],
-     "vol_ratio": 0.33,
-     "rs5": -2.46,
-     "rs20": -5.94,
+     "vol_ratio": 0.44,
+     "rs5": 0.66,
+     "rs20": -3.26,
      "rs_state": "schwach",
      "signals": [],
      "score": 0,
@@ -2055,39 +2049,37 @@
      "forecast": "down",
      "news": [
       {
-       "t": "ISHARES MSCI EUROPE FINANCIALS SECTOR ETF Kurs | A2QBZ4 | IE00BMW42306",
-       "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVmlva1dMbkpuWEJ6RjZIUEYtQjRVMThSeHZpcnhOdHFvZEJXTkxEZmI0WmVVdFR4bEpKSm5DMDBpVzFKSXg3a3dCSmYwSzZCNV9HZVFKX2d1a256OGQ0NmMtbGxqZ3pjbmhxbmVtd2pnREpvWFd0TVhlR2pZSVNiSzFJWGc2WlVvT1Q0?oc=5",
-       "p": "Finanzen.net",
-       "d": "2026-12-17"
-      },
-      {
        "t": "UBS CORE MSCI EUROPE ETF HEUR Kurs | A2DQDG | LU1600334798",
        "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfUmhxR1BwV0JVdXpqYXk5c084b284XzQ3aUlMLVN2Y08yR1AtN1hzcnh6M3FLZW5JcmE1LW9uN1FEeXBtLTh1Wm5yclBQakN6anhBbzZQT0Z2SlJVajVUN1FDWUFYTnNPaUFVTERRQ05zYllHZnpOR093dw?oc=5",
        "p": "Finanzen.net",
        "d": "2026-12-17"
       },
       {
-       "t": "VANGUARD FTSE DEVELOPED EUROPE ETF Kurs | A1T8FS | IE00B945VV12",
-       "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONTZsWlhxekFlMjRMNGthalJMVmNQWG5HbnJ5VWJDS1BPQllOdmZzSjRsbFBVa1lBaTVrVzM0Q0RhSDh5Q2QwRVowcWJXN1V2RmFTbGNhbVJtQy1NVWRGTW1nTE9zb3gtdTZLRzQxSFBla1NqV3I0aF9CTDd1Ry1PMkpB?oc=5",
+       "t": "DEKA MSCI EUROPE ETF Kurs | ETFL28 | DE000ETFL284",
+       "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHZWphaEFMUFd2UWo0Qkw3ZXF4MEJ5dXcwV1YzYnZhTERONy1rc01FMXRzX3FKT01SWUpmOHZoaTJrbWpfUHR4SkhPeFdlVXpnbjhJRGtwRzRJOUF3TUtPSk4tUER0U3pteHZ3cWZ0NA?oc=5",
        "p": "Finanzen.net",
-       "d": "2026-12-17"
+       "d": "2026-12-20"
+      },
+      {
+       "t": "AMUNDI INDEX SOLUTIONS - AMUNDI CORE MSCI EUROPE ETF DR Kurs | A2H9QZ | LU1737652310",
+       "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUWxSa0J6OGxROUlOY2lZbjQtaVZzQkxNWjhuSDJ0cmwyWHFadGY5a3BGcnRFdWFSaTJiZ0lOS0g5V3d3TkxRQXN0cGdHY2d0VlIwN1JFYWJOWldiZm9DZkpVdC1jSmRLVjdNMUgwWmFsVWdrTmYzR2F2WmNYX2xwaVM5Qm9lUlFyRFU4SFFLZDhJQjJBejV3RU50dw?oc=5",
+       "p": "Finanzen.net",
+       "d": "2026-12-20"
       }
      ]
     },
     {
      "symbol": "JPM",
      "name": "JPMorgan",
-     "price": 305.93,
-     "d1": 0.56,
-     "d5": 4.03,
-     "m1": -4.46,
-     "rsi": 42.6,
-     "vs_sma50": -6.14,
-     "vs_sma200": -5.55,
-     "from_high": -15.81,
+     "price": 308.99,
+     "d1": 0.48,
+     "d5": 5.81,
+     "m1": -2.42,
+     "rsi": 45.9,
+     "vs_sma50": -4.91,
+     "vs_sma200": -4.67,
+     "from_high": -14.96,
      "spark": [
-      342.08,
-      342.07,
       343.39,
       342.82,
       346.19,
@@ -2115,11 +2107,13 @@
       292.01,
       300.9,
       304.23,
-      305.93
+      305.93,
+      307.5,
+      308.99
      ],
-     "vol_ratio": 1.24,
-     "rs5": -0.23,
-     "rs20": -7.07,
+     "vol_ratio": 0.83,
+     "rs5": 0.83,
+     "rs20": -4.9,
      "rs_state": "schwach",
      "signals": [],
      "score": 0,
@@ -2128,39 +2122,37 @@
      "forecast": "down",
      "news": [
       {
+       "t": "Ist das alles nur ein großer KI-Trade?",
+       "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMFdyY3gzU2VJUVFWNmVLR0JhS1Y2RVp0R0NIcW9jU3d3LUl2VGF4TTMyV2R0Y2lIbTJhcDhBTTVTZmhISkpnbWs4LU9zclJ4LVlkcFQ4LUhzdk9qbVpIa2NvbDVIUkE2Q1V3M1djVDZMaEtCY3NUN0NwS0l3VTE5ekg3UVdvZThocU4yNVE1b0JCdVhaZURtSTBVLU9CMDlYckRj?oc=5",
+       "p": "J.P. Morgan Private Bank",
+       "d": "2026-12-21"
+      },
+      {
        "t": "JPMORGAN LIQUIDITY FUNDS - LIQUIDITY LVNAV FUND A FONDS aktueller Kurs | A2N8DB | LU1873130741",
        "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVRHYUI4U05xZHZyTG0xajI1RThQRDg3RFJfOFkxVUZKZzRLU0k2NVVKWnMzWVU3UUdUWWpWVVZBT2FxckUwYWVacWhYc0JXdF81aFF1Xzd1ODMyVTJhOUxtVktuN2M3azkwbFFjUmZSZ29UcVhIWUhFWWhEN1ZtZW9HOVUxczdnRDlYWWNubk1KQjRXWGc?oc=5",
        "p": "Finanzen.net",
-       "d": "2026-12-16"
+       "d": "2026-12-20"
       },
       {
-       "t": "JPMorgan EUR 1-5 yr IG Corporate Bond Active UCITS ETF (Acc) | IE00BF59RW70 | A2N76E",
-       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmRTI2Smt5MGplb2ZGUU5BWXdLTS15UVNJYU1KUmVHbC1UQ1g1NTE0TEdseUg1UDBJZnhxUWFSNHpUZ3RrbngxZlJKWVFXRmhYQ01yNThuY1AzRVB1?oc=5",
+       "t": "JPMorgan Global High Yield Corporate Bond Multi-Factor Active UCITS ETF (Dist) | IE000SB9GY21 | A3DV5E",
+       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fZUJhS3hTRjlabXhNRkVHYXNsY2JSTkN6VkhhY01oTng4S1o5OEJleGVWRVZKcDZwTlR1aXdvY09CLUdzRDBFcU03TnFmRXVSaGVjRWMyUEhXeHFr?oc=5",
        "p": "extraETF",
-       "d": "2026-12-18"
-      },
-      {
-       "t": "Neuer JPMorgan-Bericht: Short-Interesse bei BlackRocks Bitcoin-ETF erreicht Rekordniveau",
-       "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOanhXN3FsSUFnVUMxNDFGWlpsY0pyRjhPR3VxbFlPdnZaTWVPa0N2OW1aeTlMVWpPUXFKVlEzS2d1aXR5RXIxeTZvQUVVeXg0cWszQ3ZJYk9pVjFQOXliTlJMa2duVGRhZ0hsWUo4RGpuMmxlS0kzNUt3ZHZmZTdYUDVPVHh2UW5iR05kbFdINGx1ZFY4dlNUOE1KclNlbTRLbzZVMnBrX1c2ZkktUzNVM2dvUjdpWW5YZlpV?oc=5",
-       "p": "Blocktrainer",
-       "d": "2026-12-18"
+       "d": "2026-12-21"
       }
      ]
     },
     {
      "symbol": "GS",
      "name": "Goldman Sachs",
-     "price": 820.7,
-     "d1": -0.27,
-     "d5": 5.45,
-     "m1": -2.59,
-     "rsi": 48.5,
-     "vs_sma50": -4.1,
-     "vs_sma200": -12.31,
-     "from_high": -27.99,
+     "price": 815.61,
+     "d1": 0.51,
+     "d5": 2.86,
+     "m1": -0.39,
+     "rsi": 47.4,
+     "vs_sma50": -4.36,
+     "vs_sma200": -12.85,
+     "from_high": -28.44,
      "spark": [
-      900.88,
-      904.83,
       921.35,
       908.22,
       911.16,
@@ -2188,11 +2180,13 @@
       792.94,
       814.51,
       822.92,
-      820.7
+      820.7,
+      811.48,
+      815.61
      ],
-     "vol_ratio": 0.57,
-     "rs5": 1.14,
-     "rs20": -1.51,
+     "vol_ratio": 0.48,
+     "rs5": -1.99,
+     "rs20": -0.66,
      "rs_state": "neutral",
      "signals": [],
      "score": 0,
@@ -2200,20 +2194,20 @@
      "group": "Finanzen",
      "news": [
       {
-       "t": "Goldman Sachs Global Future Economic Security Equity Portfolio I Fonds",
-       "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMWk1NnNMQlpGTHJpV1JkTG1kd3cwUTlBNzVYTEQwbVd1OTRFd1FsSFpxTjNwVmFpNXZheGRxQjBMUkY5TUkteWVvZlJ0bC1YLTZxX0FseXdiQnNrM21yc2dRcDFweXE4amJ0R1lxRWxnb2U1QUFqQmRYOXNrYS12MF9FdnJHdl9ieE1XcWhLMmFiX0VpeUg3V1RJajBmNzhRNWVzV2I0SWw3dm1r?oc=5",
+       "t": "Goldman Sachs sieht Rezessionsgefahr steigen: Droht Anlegern ein böses Erwachen?",
+       "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSk5lWlJNT1paX01EOWllWktUWE9zTTVPV1gwODAwbVQxR1FpVVloSElRRWpqXzFVV3Y5d04wYlFSU1l3M2MtbUtIN2gxS0tkNTRSREVHRWdVTEFnZ09FV1hwMXZMWWdxMGVQaFc4RGpSMTZ2a1JEMjlNV0dDQjFQVXNGeUdfODUyR2oxTDhTSmV4S3hQa1l2Snk3bjh2TzFicVJQVWlraTdZMXpZOWpabHlfUjdfbTB2Z2JERHh3MDVVbTR5aHFKV3hYdGstT2I4R1VWNFVSWHl5REE?oc=5",
        "p": "Finanzen.net",
-       "d": "2026-12-17"
+       "d": "2026-12-23"
+      },
+      {
+       "t": "„Der KI-Wachstumseffekt wird 2027 nachlassen“",
+       "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNazhrMXlOWm1kZjFpbno2LXZ5X0RobERKbGllNkZack1pYWdSVVJlTUNxTDFZLUp0Zk11Wm1zVy1xdDF1NDhOWGxEY0d0c0V6WUtMX3c3djRjNlV1dXp1QUVJREJ4cFNsMEg0QWIyTTVPNnNpR09fSkhPSTZlZzJRcXFoMEVhSnQyWmY4d1laOERuUmoxQUZFM0lRSHAtOHEzeXNIcEFXaEdNV2M?oc=5",
+       "p": "Capital.de",
+       "d": "2026-12-19"
       },
       {
        "t": "Goldman Sachs Global CORE Equity Portfolio E EURClose Fonds",
        "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUndia2Q5U3luNzNDc2szbF9mMzBnQkhBUXhsYnBva1F5TjZmOUM4aUZ5dEtfZ0x4LWRuV3hsOHhxLWZwc0dUSXRJTTg3ZXpRbnF4UENCMHV3Zk1lU044T2FlRmVTcUg5UDFPSVRFdzY2cFdqTXBjZkhrZ2JFODNEQWNpTmdIRDNMeEVqUmhxc2FKdl9yTWNzUWpyZjRIdw?oc=5",
-       "p": "Finanzen.net",
-       "d": "2026-12-17"
-      },
-      {
-       "t": "GOLDMAN SACHS COMMODITY ENHANCED - I FONDS aktueller Kurs | A1JHZX | LU0518135297",
-       "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQalhyVnBmTnZzTURlWFJGZFhocFIyZ0RuVGhoUDhjaVFqU0hDcVFFM2pSWm1Mc09acGk0NlM4bFNMWlBOZUd4RWUxcVVRdGVaTktkZnRRaURsdkEydVV4dDZ3VS1MNmJOd1hzN1Mya0RqSm1MMFI2eGpVSXNXZWs1NmI2dkc?oc=5",
        "p": "Finanzen.net",
        "d": "2026-12-17"
       }
@@ -2222,13 +2216,13 @@
     {
      "symbol": "ALV.DE",
      "name": "Allianz",
-     "price": 482.0,
-     "d1": 1.45,
-     "d5": 7.09,
-     "m1": 5.86,
-     "rsi": 66.0,
-     "vs_sma50": 5.95,
-     "vs_sma200": 15.93,
+     "price": 482.6,
+     "d1": 1.58,
+     "d5": 7.22,
+     "m1": 6.0,
+     "rsi": 66.3,
+     "vs_sma50": 6.08,
+     "vs_sma200": 16.07,
      "from_high": 0.0,
      "spark": [
       472.4,
@@ -2260,11 +2254,11 @@
       463.1,
       467.3,
       475.1,
-      482.0
+      482.6
      ],
-     "vol_ratio": 0.2,
-     "rs5": 2.47,
-     "rs20": 4.06,
+     "vol_ratio": 0.87,
+     "rs5": 2.17,
+     "rs20": 3.76,
      "rs_state": "fuehrend",
      "signals": [
       "Nahe/auf 52-Wochen-Hoch - Ausbruch/Trendstärke"
@@ -2275,10 +2269,10 @@
      "forecast": "up",
      "news": [
       {
-       "t": "Allianz Smart Global Equity Active UCITS ETF | IE000NZURBQ4 | A42DEC",
-       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ZjY3N2pzX0VIaUZHalE2aTBjODcxV3hKR0pZLURUWjVLQkdRY3p0QUoyUFZtNk44TTRlUkpIc0pka0tiTmFnc3BQN3hLUGxERkNXVmNlQ1ljUlZ3?oc=5",
-       "p": "extraETF",
-       "d": "2026-12-18"
+       "t": "Allianz: Eigenartige Fondsstrategie – Fluch oder Segen?",
+       "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWFDdllBYTZ2cnEwckw4cEhwdnlDOTNacklsLUdhY0lWdGg3OW9tUDNKMmFoazBlWkVIa0JzZGJSRC1wREFkNGZnV29ua0ZHazlrWkQ3QXhlcnlvZllwVkttV1AxRy04U0tBWHVWQ3RKRm9SRzMtOExodUxkY2JPMjI2MzJpTlg2VG5tYnJIUDlNSU5MREZJaXFCaTkyOGRLSjl0YmNsMGVuZWZ0?oc=5",
+       "p": "Der Aktionär",
+       "d": "2026-12-23"
       },
       {
        "t": "DVV und Allianz verlängern Partnerschaft: Gemeinsam Zukunft bewegen",
@@ -2287,24 +2281,24 @@
        "d": "2026-12-18"
       },
       {
-       "t": "Allianz Global Investors Fund - Allianz Dynamic Allocation Plus Equity Fonds",
-       "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT2RqakY1dGhKaC1kQWRpczRuUDJWa1V0amNGalBNbXdUQlhUR1FoOU9zQWJ3cXRQYjVhSUk2akxteVNOS2NxQzEzbmwyTjJrLTAwMU9hZlcwcExyZVpBT0pta25pWUpQbG8zeVZSTzVoUzd1VXBndTdOOVV0b1BiOVJiZWFTdGRDM3B6WWpuRW5tT213bUdiMUdoMHNoX0Rud0RXN0Z1UG5qTHJNSmNiNUtR?oc=5",
-       "p": "Finanzen.net",
-       "d": "2026-12-17"
+       "t": "Allianz Smart EUR Corporate Bond 1-10Y Active UCITS ETF (Acc) | IE000XNGQNH4 | A42DEL",
+       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50LVFtOWJCZDZjZ3J2alpHc1lOQTRValU5dFNKSGxNZTF5X1Y2Ym82WEVNc3pNSHlmTjVVLS1qdUNnZWlYRVdORzJhcFZ4Mm9PVTliOGFqQjhUaGls?oc=5",
+       "p": "extraETF",
+       "d": "2026-12-23"
       }
      ]
     },
     {
      "symbol": "DBK.DE",
      "name": "Deutsche Bank",
-     "price": 30.74,
-     "d1": 2.14,
-     "d5": 9.38,
-     "m1": 2.81,
-     "rsi": 54.5,
-     "vs_sma50": 1.43,
-     "vs_sma200": 3.02,
-     "from_high": -14.01,
+     "price": 30.52,
+     "d1": 1.41,
+     "d5": 8.59,
+     "m1": 2.07,
+     "rsi": 53.2,
+     "vs_sma50": 0.72,
+     "vs_sma200": 2.29,
+     "from_high": -14.63,
      "spark": [
       33.38,
       33.19,
@@ -2335,23 +2329,18 @@
       29.26,
       29.76,
       30.09,
-      30.74
+      30.52
      ],
-     "vol_ratio": 0.17,
-     "rs5": 4.65,
-     "rs20": 3.53,
-     "rs_state": "fuehrend",
+     "vol_ratio": 0.61,
+     "rs5": 3.48,
+     "rs20": 2.37,
+     "rs_state": "neutral",
      "signals": [],
      "score": 0,
      "trend": "auf",
      "group": "Finanzen",
+     "forecast": "up",
      "news": [
-      {
-       "t": "Reibungslose Bearbeitung / Registrierung gemäß §34k übermitteln",
-       "u": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPREllZXBES0kyXzdFeF9EX29LWnRWZ3cxMEVsWl90UVBGVDV3MXQ0bzRuMDRXdUtlR0ZlYjlsc2M5T3NRdzJHam1OUzExMUxJSk9uQnk1MHZPYmY1Q3hwam9BbE56d3FzVUlTRTZmN1NNakowNmR2ME5heWdDa25KVHZteEkxU3lOWlNsQVpYbUQwVmhvMmo3MFhBeHpkd1Rwdm5VMWotM2dsQ3I5aWVJcjgzTVRzTE9ZYmdUc3I4MGUxZDNiSDR6eWFGZkhCdk5HV3BVMGlEZjhiWGhoT3AtbExSZlh3amVIOWhsVFA5TTFUWG9Ib3o3YnJQNUhwdVNSbDhOVmI0Qm9iSUJyRWdwRWNmRHlDeHdWM0kySU1YSkt6a0xyRmlTd3pNRkg3elZacXladVBUVkh6U0k?oc=5",
-       "p": "Deutsche Bank",
-       "d": "2026-12-18"
-      },
       {
        "t": "Deutsche Bank Datenleck: Wie gelangten die Daten nach außen?",
        "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlpWQTJZbHJBa0ZEYnJETloteVBCM3dCN1o2X1dRYWRvdjFDeDQ2RDRES3d5N2VqdmJZeGF5akFZYkpSb2RlNEx0VE1zb0x0cHFFdmIyMVVyd1pCaFZMVGdDa3FXVkx4SjNfaW5EdEkyNUVndnlCLUROZmpHYnFvWjFGeGNsbnY5eEJfUURvSVUwRHVkZW5zLTUxWklWb2RXdEhId3NFVl9vaXVReTd4VmRvaw?oc=5",
@@ -2359,10 +2348,16 @@
        "d": "2026-12-18"
       },
       {
-       "t": "Deutsche Bank Aktie News: Deutsche Bank am Freitagvormittag nahe Nulllinie",
-       "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMExwNWtJai1ndm4xcm1UdUM2Y19wRVRRcGx1ZWI1U29DRGVhejJHSmtmV1Nzem9JRTVSNVg0SUpVenpPVEo5UVJHalZ3MUxYc2FvdWJ4alRaN1hZcE41TVBRS0EzRzhKSlJPbXcxVjU1dk5xZjNIcWlCS1JMVHBNb3ViZ2ZDa09mZjZidmVVMnBBV3lrTXg1YTNB?oc=5",
+       "t": "Deutsche Bank Aktie News: Deutsche Bank zeigt sich am Nachmittag freundlich",
+       "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGdBVlpxS3lpSGptck9wMng2V0ZqYkU4R2d1MmlNbElkLXE0VzljNE5oaXhYeUlEcjZKN0x6NmZFOGJCX2ZUT2dqeHpkeVBFSDR5b0dOamktejNqMFNneWtEVUh2a1JzWnJqMHJNd3QxX2VDaE9DUHBqTkJwSFctSGhzenFLTVcwXzJoUktLQzk2a015QWRiYk5B?oc=5",
        "p": "Finanzen.net",
-       "d": "2026-12-18"
+       "d": "2026-12-23"
+      },
+      {
+       "t": "(m+) Deutsche Bank: Was wirklich hinter dem Vorstandsumbau steckt",
+       "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaUw5Ri0xb0tEdjE1bkJKMDFrdXh3UWRBMVZoTlR0VC1NWm5ReXZseXJRRDhSc19VUE1sMy1nUFlCd2lHdG5YRm1IMkt4YlJfcGVkQmdxbmJQb3VzWWlwSUlLNTFFUTltSWwxTWhkZHZTTWc5U2g1MENQcXlJSHp1aHZKQmstdHZhdmZraHQtaDE0eTEzbDI5SXR2SDZpZWFaN19LOHhGWGtNN0ZGRjctNEg2WUM3RTRLeGQ2Q3ktVGxYV2ZiLThlWGxpSzRoVHpGVmRUMVNfazd6bm5kMGc?oc=5",
+       "p": "Manager Magazin",
+       "d": "2026-12-23"
       }
      ]
     }
@@ -2370,22 +2365,20 @@
   },
   {
    "name": "Industrie",
-   "comment": "Industrie: Tagesstimmung freundlich (Ø +1.5 %, 5 von 5 im Plus). Stärkster: GE Aerospace (+2.9 %), schwächster: Transport (ETF) (+0.6 %). Auf Monatssicht Ø +4.5 %.",
+   "comment": "Industrie: Tagesstimmung freundlich (Ø +1.7 %, 5 von 5 im Plus). Stärkster: GE Aerospace (+2.4 %), schwächster: Industrials (US, ETF) (+1.3 %). Auf Monatssicht Ø +5.1 %.",
    "items": [
     {
      "symbol": "XLI",
      "name": "Industrials (US, ETF)",
-     "price": 166.75,
-     "d1": 0.79,
-     "d5": 3.18,
-     "m1": 3.68,
-     "rsi": 53.3,
-     "vs_sma50": 0.54,
-     "vs_sma200": -2.67,
-     "from_high": -10.06,
+     "price": 168.57,
+     "d1": 1.28,
+     "d5": 5.62,
+     "m1": 4.1,
+     "rsi": 56.2,
+     "vs_sma50": 1.66,
+     "vs_sma200": -1.6,
+     "from_high": -9.08,
      "spark": [
-      168.34,
-      168.18,
       170.41,
       168.88,
       168.23,
@@ -2413,22 +2406,29 @@
       159.59,
       163.1,
       165.43,
-      166.75
+      166.75,
+      166.44,
+      168.57
      ],
-     "vol_ratio": 0.64,
-     "rs5": -1.04,
-     "rs20": 0.92,
-     "rs_state": "frueh_raus",
-     "signals": [
-      "Frühwarnung: relative Stärke lässt nach (-1.0 % in 5 Tagen), Kurs hält noch"
-     ],
-     "score": 10,
+     "vol_ratio": 0.66,
+     "rs5": 0.65,
+     "rs20": 2.13,
+     "rs_state": "neutral",
+     "signals": [],
+     "score": 0,
      "trend": "seitwärts",
      "group": "Industrie",
+     "forecast": "up",
      "news": [
       {
        "t": "XTRACKERS MSCI WORLD INDUSTRIALS ETF 1C Kurs | A113FN | IE00BM67HV82",
        "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQWFjWVJiMnM0TWcyMFY3WjRtMVVVaHJxZWZhQUc0NVFXdWVRNGdmT1MySlhfNUY4WXFnZTFMazczMVNTd0UxdWZITkFNX2wzZldSZC1NbGgtb2dvRTlxUGtycHNrOGZLdkhKd0xsYmY1MmRoNWNFbXhUZU5ZeGFWQ3VQUFgyRUJF?oc=5",
+       "p": "Finanzen.net",
+       "d": "2026-12-21"
+      },
+      {
+       "t": "ISHARES MSCI EUROPE INDUSTRIALS SECTOR ETF Kurs | A2QBZ6 | IE00BMW42520",
+       "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM003WDZCNWpxcUw5SWxSZlFYYzlGMGxLN0syRmRUQWFHV2Fib0EwWXZMakRBU1pZZDRIRTR4bHIxQ0dOVWtHallhaVdpMHJHZ1FZVWVvb00ydXRuTHRiMGNXWk1ZaGp5eEprUTZYU1NQOUZMeWs5aTdlb0Nlcjd0OFlOcmhjVzhvcHJkZw?oc=5",
        "p": "Finanzen.net",
        "d": "2026-12-20"
       },
@@ -2437,29 +2437,21 @@
        "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTldKT0xiLXk0dk9BdHB6cEZTbTEwRTFuamxVOWJrOGp0Z2M5YzQxcTcwT0JUei1oRUt3UWItclJOV3Rsc05Jb0tqT2tOSDh4MkhNdFlGeENFVU5KY1hhUl9JVXFsbFlYWFNiS1FERUZ6NUxjZ2dYWmhaR09MQ2dHZlAtVWdjdmdKZVB3U0Z5ZllLXzlCM1gxN3pTZHVTMXkwdWgwbw?oc=5",
        "p": "boerse.de",
        "d": "2026-12-21"
-      },
-      {
-       "t": "State Street SPDR Dow Jones Industrial Average ETF Trust legt Ergebnisse für das am 31. Oktober 2026 beendete Geschäftsjahr vor",
-       "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUXE5eVJacGVCMy1zU1BQUUpJN21WNHNLY2NlZXRsLXVIYURNMEt2RHVqR3V1Ry0tWF9aLTdBUnljTXp1RGdXdl9LYlVpNXF1Ym1UeDYzX2twUFJZSDZxM3VxemZqOUdCTjJIV29qS1N5blpNb3NFZUY4ZU9aci03ZWRBVVV1WXFsd1pCLXpYZmNnLWhSQ3FhNzlOSi15Ql96VEttdm9FN0FhbndpdlFfVmd5SENxclV0d2pNMTRsWEU5ZjQ1TU1EVG53ZUh0THpabzcxVHV3c2YxUUlSTnFyN3ZpZlJoZEg4ZUVtdnZPVDgyRWx5d05KU2ZR?oc=5",
-       "p": "MarketScreener Schweiz",
-       "d": "2026-12-22"
       }
      ]
     },
     {
      "symbol": "IYT",
      "name": "Transport (ETF)",
-     "price": 78.81,
-     "d1": 0.55,
-     "d5": 0.54,
-     "m1": -2.29,
-     "rsi": 44.6,
-     "vs_sma50": -2.81,
-     "vs_sma200": -3.5,
-     "from_high": -12.04,
+     "price": 80.12,
+     "d1": 1.34,
+     "d5": 4.97,
+     "m1": -0.02,
+     "rsi": 49.9,
+     "vs_sma50": -1.19,
+     "vs_sma200": -1.95,
+     "from_high": -10.57,
      "spark": [
-      83.51,
-      83.62,
       84.29,
       83.32,
       83.51,
@@ -2487,17 +2479,18 @@
       76.33,
       77.56,
       78.38,
-      78.81
+      78.81,
+      79.06,
+      80.12
      ],
-     "vol_ratio": 0.5,
-     "rs5": -3.56,
-     "rs20": -5.22,
-     "rs_state": "schwach",
+     "vol_ratio": 0.71,
+     "rs5": 0.02,
+     "rs20": -2.62,
+     "rs_state": "neutral",
      "signals": [],
      "score": 0,
      "trend": "ab",
      "group": "Industrie",
-     "forecast": "down",
      "news": [
       {
        "t": "L&G ECOMMERCE LOGISTICS ETF Kurs | A2H5GL | IE00BF0M6N54",
@@ -2512,27 +2505,25 @@
        "d": "2026-12-18"
       },
       {
-       "t": "Krinsky von BTIG: S&P 500 erreicht noch keinen Boden, Ziel bei 6.600",
-       "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNHRGTGtXZkZTSFpvOWh2MmdLUmU2WUUxOUp4ZVRoRHlUb1hITzhFRjZTZ3ljb20tRjBRemJBS3ZiVmp1bnZiR3VBYTJ3cXJHTjlZdWdwdlhjNnhIVFRrZUxYRG9IUUN3c0VYYkFoNVlGOG1aWVBWcjhtMWJIUDI5ck1n?oc=5",
-       "p": "Yahoo! Finanzen Deutschland",
-       "d": "2026-12-17"
+       "t": "E-Auto-Prämie: Rund jedes vierte geförderte Auto aus China",
+       "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPak1pMElrMFFSWHZmczBGbHhDRmo3c3BNY2Zlc04yM1VJRHNzYXdVT2JFSld3aHNCRGlBTF94V1dnOWdYYXE5eDNvbUlvUkdqSXNSekF2cGhQNDRDcjFDVUtTZVVfX1JnZWE5SE1xaXFCTmt6UlotdmF4Z0ZkRTYxamdtTTg2T3ZZWHFNanphUjZYQkd5THFKbjFMcTU1cl84dWx0d2dJOFBMWVdWZWg4UlBiUkV0VVU1VWdjUHo1T0lXUQ?oc=5",
+       "p": "T-Online",
+       "d": "2026-12-18"
       }
      ]
     },
     {
      "symbol": "CAT",
      "name": "Caterpillar",
-     "price": 581.44,
-     "d1": 1.81,
-     "d5": 9.25,
-     "m1": 8.2,
-     "rsi": 51.8,
-     "vs_sma50": -5.1,
-     "vs_sma200": -25.74,
-     "from_high": -45.17,
+     "price": 586.4,
+     "d1": 2.1,
+     "d5": 7.67,
+     "m1": 7.2,
+     "rsi": 53.1,
+     "vs_sma50": -3.0,
+     "vs_sma200": -24.98,
+     "from_high": -44.7,
      "spark": [
-      598.88,
-      584.57,
       601.61,
       605.28,
       600.2,
@@ -2560,25 +2551,21 @@
       544.63,
       569.64,
       571.11,
-      581.44
+      581.44,
+      574.32,
+      586.4
      ],
-     "vol_ratio": 0.71,
-     "rs5": 4.79,
-     "rs20": 7.44,
+     "vol_ratio": 0.59,
+     "rs5": 2.6,
+     "rs20": 5.86,
      "rs_state": "frueh_rein",
      "signals": [
-      "Frühsignal: relative Stärke dreht nach oben (+4.8 % in 5 Tagen), Kurs noch nicht bestätigt"
+      "Frühsignal: relative Stärke dreht nach oben (+2.6 % in 5 Tagen), Kurs noch nicht bestätigt"
      ],
      "score": 10,
      "trend": "ab",
      "group": "Industrie",
      "news": [
-      {
-       "t": "Caterpillar-Aktie: Lohnt sich der Einstieg im Monat Dezember?",
-       "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR3VzOGtoV0dlSWFSTUlHM1o5LXk3ZVdKcGk2eDR2T3Z0akVMbDMxaHBVRGVPQkNacWRiUklxX0dFckpjMFlBSllNdFk2UTUxcG9DcDFVS2hIaFpSeGladGZrczBKQnhjbjVBMEVaN3ZQdzYwTEZMMlpTeVQzZWJZU0hlcFNSa3VScEpwS1hkWTQ0N2hQbElNVUdKYXY4V1pvQkRJddIBqgFBVV95cUxQNjFKWkV1bk4yX2YxeVNfMm81ZU0xbzk0aUE2aVktWnktRjRxdkVhZExWSWJobGd2TV8wZlpfMzNOclRkcHlSX3ladVBaT2NuOVBucTRMX3g2T2RNNFlld3NKbWVFSERuOEE5aW9lV2twRWZxNVpDVHJJaWhlSVR4Wk9fT3puSjhub3lza3RuMDdJQ25NUDA3QXh6eGxBSGkzanBGQnBKR1A1UQ?oc=5",
-       "p": "boerse.de",
-       "d": "2026-12-18"
-      },
       {
        "t": "Caterpillar Inc. (CAT1.DE) Aktienkurs, Nachrichten, Kurs und Verlauf",
        "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PS0pjamdURldPMldacm02WXB5Z0Zza2IxM21RU1VveGpqTWRHQVI2X1FKZ1Etdm0zSVd2UXhUOVpQNmNzVDRLbkp1MnZWLW1lLWE0cnhR?oc=5",
@@ -2586,27 +2573,31 @@
        "d": "2026-12-18"
       },
       {
-       "t": "Caterpillar Aktie: Barclays hebt Rating an, senkt Kursziel auf 625 Dollar",
-       "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMWNmU2g1dXVENldjNVhKaEsxemNiTnZWekdGbGNFMmg1QXFOWW01Z1pJRkxDc3lsbHBTSmtET1FrQjN4WFFwa3g5UUhHemRSalFvMW5JbjhRZHBnSXdpUnFsN01xTnVVSDQ4VjR5SlAtMkJPc2JiLTJKbWxHOU1BbW1uR2Z1aHpieGYxRnlfRkNlSlB3LWpMUjhaTE0yMmVUS0FCbDVR?oc=5",
-       "p": "Goldesel.de",
-       "d": "2026-12-16"
+       "t": "Caterpillar-Aktie: Lohnt sich der Einstieg im Monat Dezember?",
+       "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR3VzOGtoV0dlSWFSTUlHM1o5LXk3ZVdKcGk2eDR2T3Z0akVMbDMxaHBVRGVPQkNacWRiUklxX0dFckpjMFlBSllNdFk2UTUxcG9DcDFVS2hIaFpSeGladGZrczBKQnhjbjVBMEVaN3ZQdzYwTEZMMlpTeVQzZWJZU0hlcFNSa3VScEpwS1hkWTQ0N2hQbElNVUdKYXY4V1pvQkRJddIBqgFBVV95cUxQNjFKWkV1bk4yX2YxeVNfMm81ZU0xbzk0aUE2aVktWnktRjRxdkVhZExWSWJobGd2TV8wZlpfMzNOclRkcHlSX3ladVBaT2NuOVBucTRMX3g2T2RNNFlld3NKbWVFSERuOEE5aW9lV2twRWZxNVpDVHJJaWhlSVR4Wk9fT3puSjhub3lza3RuMDdJQ25NUDA3QXh6eGxBSGkzanBGQnBKR1A1UQ?oc=5",
+       "p": "boerse.de",
+       "d": "2026-12-18"
+      },
+      {
+       "t": "Caterpillar Aktie: Sammelklage wegen KI-Nachfrage eingereicht",
+       "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSVJSMFFDZlJDaUtuUl9qeUszaHBNcFVZdFFhbW1sdmVwOWpsaVFmc2pxb01QZEtBZ08tRFRUdWMtdjZQSkJnTEhPM1Nmd3ZDLUZmUUw5dUl6TWx0S3lmZGVqcnQ2WHI1QW9GS2hUSnVYYWUxanN5ZGtYLWhxekVpb0wybXdqU2pHdW5jZEVDc190U0hGaHc?oc=5",
+       "p": "AktienCheck.de",
+       "d": "2026-12-23"
       }
      ]
     },
     {
      "symbol": "GE",
      "name": "GE Aerospace",
-     "price": 349.22,
-     "d1": 2.88,
-     "d5": 3.2,
-     "m1": 9.51,
-     "rsi": 59.3,
-     "vs_sma50": 8.49,
-     "vs_sma200": 7.79,
-     "from_high": -8.25,
+     "price": 356.07,
+     "d1": 2.35,
+     "d5": 11.2,
+     "m1": 10.84,
+     "rsi": 61.9,
+     "vs_sma50": 10.02,
+     "vs_sma200": 9.8,
+     "from_high": -6.46,
      "spark": [
-      335.54,
-      337.91,
       342.75,
       330.86,
       331.81,
@@ -2634,16 +2625,16 @@
       320.2,
       331.85,
       339.44,
-      349.22
+      349.22,
+      347.91,
+      356.07
      ],
-     "vol_ratio": 0.58,
-     "rs5": -1.02,
-     "rs20": 6.39,
+     "vol_ratio": 0.63,
+     "rs5": 5.97,
+     "rs20": 9.27,
      "rs_state": "fuehrend",
-     "signals": [
-      "Starke Tagesbewegung +2.9 %"
-     ],
-     "score": 2.9,
+     "signals": [],
+     "score": 0,
      "trend": "auf",
      "group": "Industrie",
      "forecast": "up",
@@ -2671,14 +2662,14 @@
     {
      "symbol": "SIE.DE",
      "name": "Siemens",
-     "price": 263.6,
-     "d1": 1.5,
-     "d5": 7.35,
-     "m1": 3.51,
-     "rsi": 52.7,
-     "vs_sma50": -0.13,
-     "vs_sma200": 0.18,
-     "from_high": -9.06,
+     "price": 263.55,
+     "d1": 1.48,
+     "d5": 7.33,
+     "m1": 3.49,
+     "rsi": 52.6,
+     "vs_sma50": -0.15,
+     "vs_sma200": 0.16,
+     "from_high": -9.07,
      "spark": [
       281.7,
       279.4,
@@ -2709,14 +2700,14 @@
       255.75,
       257.95,
       259.7,
-      263.6
+      263.55
      ],
-     "vol_ratio": 0.16,
-     "rs5": 2.72,
-     "rs20": 5.12,
+     "vol_ratio": 0.88,
+     "rs5": 2.28,
+     "rs20": 4.67,
      "rs_state": "frueh_rein",
      "signals": [
-      "Frühsignal: relative Stärke dreht nach oben (+2.7 % in 5 Tagen), Kurs noch nicht bestätigt"
+      "Frühsignal: relative Stärke dreht nach oben (+2.3 % in 5 Tagen), Kurs noch nicht bestätigt"
      ],
      "score": 10,
      "trend": "seitwärts",
@@ -2729,16 +2720,16 @@
        "d": "2026-12-18"
       },
       {
-       "t": "Siemens Energy-Aktie im Blick: Kurs legt nach Milliarden-Wartungsauftrag für Omterra in Ägypten zu",
-       "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVTFHSVZXemZXMVhWMXJTeXF5ZzNtLWJVSEI5WXk1TUlSRXprNXRSbjlBSnEwb083S1lmNEVtZTVwR3VPZjRVVFp0X1JsNERwbnJoUXdlR0EtazNwSGpYNm9LTnBITFE3OS1uMkoxb2xpR2pWNlMxOFlPSlBqTU5QREFYZm9wc3BSdWFFbTFUVERPVENIYVRBdnY4YnFvMWZLMWhiZmVFZ0hFTEdGZUZucUhTUXZFR3JKRlhSbV9zb183NTVldnlNNlBUTXhreWg3OU9USWFlY01qNzJTa29Ua19mV0otcEpqcldjVjBCTW53clJHRVNTWQ?oc=5",
-       "p": "Finanzen.net",
-       "d": "2026-12-18"
-      },
-      {
-       "t": "Jochen Siemens: Bewegender Nachruf auf Stern-Reporter",
+       "t": "Bewegender Nachruf: Hannes Roß verabschiedet sich von Stern-Reporterlegende Jochen Siemens",
        "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU1pMdWdUQlVGSFhvXzJzYW5ZNkxOREJpX19PWDUyZ0UtcHA0VnFkOFVnOTl4R21EeG5lWG5UYjdka1FHX05nUk95RlptaXlQakg3YWM1djl0emdtSFJoSUJ1SGl6MzhJd0V3WFV5RkpTUXZHV3ptNUpkbW1QSEE2eG1CYWtuY1NSWVY0WkVvcGl6T20xbVZIczdoTjFMNDNEZUgzVU5CTGJLdFdieGMxX19ab0N4LU1tZjExYTVEY05sRlE0ZVdwdHJwZV8?oc=5",
        "p": "kress.de",
        "d": "2026-12-22"
+      },
+      {
+       "t": "Siemens Energy-Aktie: Omterra-Titel klettern auf Mehrmonatshoch",
+       "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQekFLa3luWGlSclg3Vi1Ua0xlU3BpOEZuTWxrOVpBUi1nd1pDai1QLUVjZHYtbWZMLUJGUmdXNzRFX1NWNGpGbnFmRVVoUEhuLVNKc3didndlcnZWMkJfRUR0RHJ3RkhzQWVHSE9kNGdVUDd0Z05vQjYwZ25HS3RVajE2UUxINUFDbUxCTUVXb0NBQ0MwNFc0MF9td1c1cFBHUUZmTGpMalE0Y2w4d0xpbnpJTW0zbDNseHRJMXE4eGgxWjVyLUJLVy1vVXNEVE9SY1ZnX2lVR05SX2Ew?oc=5",
+       "p": "Finanzen.net",
+       "d": "2026-12-23"
       }
      ]
     }
@@ -2746,22 +2737,20 @@
   },
   {
    "name": "Rüstung",
-   "comment": "Rüstung: Tagesstimmung freundlich (Ø +1.6 %, 5 von 6 im Plus). Stärkster: Rüstung Europa (ETF) (+4.3 %), schwächster: BAE Systems (+0.3 %). Auf Monatssicht Ø +12.5 %.",
+   "comment": "Rüstung: Tagesstimmung freundlich (Ø +1.3 %, 6 von 6 im Plus). Stärkster: Rheinmetall (+3.6 %), schwächster: BAE Systems (+0.1 %). Auf Monatssicht Ø +14.0 %.",
    "items": [
     {
      "symbol": "ITA",
      "name": "Luft/Rüstung US (ETF)",
-     "price": 74.67,
-     "d1": 1.94,
-     "d5": 2.78,
-     "m1": 9.64,
-     "rsi": 60.3,
-     "vs_sma50": 6.03,
-     "vs_sma200": -0.06,
-     "from_high": -11.31,
+     "price": 75.31,
+     "d1": 1.32,
+     "d5": 7.4,
+     "m1": 10.13,
+     "rsi": 61.6,
+     "vs_sma50": 6.54,
+     "vs_sma200": 0.87,
+     "from_high": -10.55,
      "spark": [
-      71.57,
-      72.25,
       73.14,
       71.63,
       71.41,
@@ -2789,15 +2778,17 @@
       70.12,
       71.5,
       73.25,
-      74.67
+      74.67,
+      74.33,
+      75.31
      ],
-     "vol_ratio": 0.87,
-     "rs5": -1.42,
-     "rs20": 6.59,
+     "vol_ratio": 0.69,
+     "rs5": 2.34,
+     "rs20": 8.04,
      "rs_state": "fuehrend",
      "signals": [],
      "score": 0,
-     "trend": "seitwärts",
+     "trend": "auf",
      "group": "Rüstung",
      "forecast": "up",
      "news": [
@@ -2812,17 +2803,15 @@
     {
      "symbol": "EUAD",
      "name": "Rüstung Europa (ETF)",
-     "price": 41.56,
-     "d1": 4.29,
-     "d5": 2.64,
-     "m1": 9.25,
-     "rsi": 59.8,
-     "vs_sma50": 4.5,
-     "vs_sma200": -0.81,
-     "from_high": -13.92,
+     "price": 42.08,
+     "d1": 0.77,
+     "d5": 6.1,
+     "m1": 10.45,
+     "rsi": 62.4,
+     "vs_sma50": 5.59,
+     "vs_sma200": 0.5,
+     "from_high": -12.84,
      "spark": [
-      40.83,
-      41.29,
       40.69,
       39.77,
       39.73,
@@ -2850,51 +2839,51 @@
       39.66,
       39.81,
       39.85,
-      41.56
+      41.56,
+      41.76,
+      42.08
      ],
-     "vol_ratio": 0.55,
-     "rs5": -1.55,
-     "rs20": 6.44,
+     "vol_ratio": 0.77,
+     "rs5": 1.11,
+     "rs20": 7.34,
      "rs_state": "fuehrend",
-     "signals": [
-      "Starke Tagesbewegung +4.3 %"
-     ],
-     "score": 4.3,
-     "trend": "seitwärts",
+     "signals": [],
+     "score": 0,
+     "trend": "auf",
      "group": "Rüstung",
      "forecast": "up",
      "news": [
       {
-       "t": "Die besten Rüstungs-ETF 2026: VanEck & Co. im Vergleich",
-       "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03RlZIT0lZVFh4QUdsUmV1Q21JcU9ZS3dFZTJYcUxVQWlqUHQwUFhzeXdLdmJRQmhBcENjSXBGdzFIYXJZYlZmV01JbDVNYXQ5SFpvdld6dw?oc=5",
-       "p": "Finanzwissen",
-       "d": "2026-12-16"
-      },
-      {
        "t": "DEKA EUROPE DEFENSE ETF Kurs | ETFL66 | DE000ETFL664",
        "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oS01wRXQ2SUxKd2JkYjVma3NPMG90TlhSLUU5OTdZVVRqQXRqWlk1N0lIWmw4eHFLY3VvcDJzb3BkQm5yTGw1cF9sb1UwWnktOXVSdFNmd0w5SmQyTHd3dHp3QUFVd3BMN3RLZ2c2QUQ4Qms?oc=5",
        "p": "Finanzen.net",
-       "d": "2026-12-17"
+       "d": "2026-12-20"
       },
       {
        "t": "Hanwha startet zwei Korea-ETFs für Rüstung und Industrie",
        "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50b0JWbDFTalZZWE5nblRnQm5pNWtyS09WZ29HMXpSMGRabjcyeXlYREk3TFlwWS1FbzVocU1oVE9CRXpxVUJTMEVoNndTVWpvY2pfWVdMT2hTc3p5bXk2X0ljdFViUGFrLTh4MHJJekxlZkpVWFBGUXlCMWg?oc=5",
        "p": "das investment",
        "d": "2026-12-17"
+      },
+      {
+       "t": "ESG-ETFs mit Rüstungsaktien: Warum Fonds Kriterien lockern",
+       "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MME1vNlg1Y0hBMlNfX0c3TUhlLTBhQUQtdkxlTkdsa213UVlVQ0FrQjJEMExNZkoxRnVXTnNaaXM2aWF3b3plVEtKWm41R0l1QjJJSlJqanN4S3hvOXhJM01WUm0?oc=5",
+       "p": "AktienCheck.de",
+       "d": "2026-12-21"
       }
      ]
     },
     {
      "symbol": "RHM.DE",
      "name": "Rheinmetall",
-     "price": 808.1,
-     "d1": 1.52,
-     "d5": 2.19,
-     "m1": 10.02,
-     "rsi": 50.9,
-     "vs_sma50": -5.61,
-     "vs_sma200": -26.46,
-     "from_high": -57.49,
+     "price": 824.3,
+     "d1": 3.56,
+     "d5": 4.24,
+     "m1": 12.23,
+     "rsi": 54.0,
+     "vs_sma50": -3.75,
+     "vs_sma200": -24.99,
+     "from_high": -56.64,
      "spark": [
       772.6,
       765.5,
@@ -2925,17 +2914,18 @@
       776.4,
       791.5,
       796.0,
-      808.1
+      824.3
      ],
-     "vol_ratio": 0.19,
-     "rs5": -2.22,
-     "rs20": 7.52,
+     "vol_ratio": 0.87,
+     "rs5": -0.67,
+     "rs20": 9.23,
      "rs_state": "fuehrend",
-     "signals": [],
-     "score": 0,
+     "signals": [
+      "Starke Tagesbewegung +3.6 %"
+     ],
+     "score": 3.6,
      "trend": "ab",
      "group": "Rüstung",
-     "forecast": "down",
      "news": [
       {
        "t": "Rheinmetall will Alstom-Flächen in Kassel und 450 Beschäftigte übernehmen",
@@ -2950,24 +2940,24 @@
        "d": "2026-12-21"
       },
       {
-       "t": "Rheinmetall: TK-Elevator-CFO Philipp E. Müller folgt auf Klaus Neumann",
-       "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWlQ4djRpSWJSMm1yczJ3aThxckFNdVpvVk85WnBPSzB6YUloT0J6aG5vU0FVZDFwM21Fa0FNcE5Cc1lKM0o2ZTFGcG1CYnRTYkk4b3IyUUxwUUF1ekNnVFU1bGVncWZtSXBoTVAzQnh0RjZBV0RGX203MU5NOFoyZm5PR3c0QWxJU0dGMlhjc3MzWTF5NG5RMnVmVmZMbFlIU21HMjdtNmFYNC11THRtSA?oc=5",
-       "p": "Finance Magazin",
-       "d": "2026-12-21"
+       "t": "Explosion in Serbien, Sorge in Niedersachsen: Wie sicher ist Rüstungsfabrik von Rheinmetall?",
+       "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUTRLT2piLWJnbUJ6ZTUxeTdTRkxGSUtaTHlJZXdQUm5rTENhTWhOVV9lMFdNc2xEbHZJYV9nekxXVVVNYVlNZTJiX0kxVTdEM292NWw2dHhCZURWZlF6QThPLW16M3RINDloNDBwTnpRMWVVSzVOVEtnTmxrVFVVMlNhWkE1bENPTlc0WUZvWXVCbGVwN2FMeWJ0NkEwdUo1b0RRdzNaeVR0VGRIa1AtV3gtUWhLY1FVU25QekUwcUhSdFZxT0NiQU5tS2ZQWGtjOExUSEJXck1ycy1lYkxxZjdOdXQtQUdXSUM2MXlYQm9mcElQaUlUb083WklBTWplYmNvRmYzSQ?oc=5",
+       "p": "NDR.de",
+       "d": "2026-12-22"
       }
      ]
     },
     {
      "symbol": "HAG.DE",
      "name": "Hensoldt",
-     "price": 95.2,
-     "d1": 0.0,
-     "d5": 4.07,
-     "m1": 23.0,
-     "rsi": 65.0,
-     "vs_sma50": 11.26,
-     "vs_sma200": 17.85,
-     "from_high": -0.92,
+     "price": 96.2,
+     "d1": 1.05,
+     "d5": 5.16,
+     "m1": 24.29,
+     "rsi": 66.5,
+     "vs_sma50": 12.4,
+     "vs_sma200": 19.08,
+     "from_high": 0.0,
      "spark": [
       79.46,
       80.42,
@@ -2998,51 +2988,52 @@
       90.16,
       94.16,
       95.2,
-      95.2
+      96.2
      ],
-     "vol_ratio": 0.11,
-     "rs5": -0.43,
-     "rs20": 20.7,
+     "vol_ratio": 0.74,
+     "rs5": 0.21,
+     "rs20": 21.47,
      "rs_state": "fuehrend",
-     "signals": [],
-     "score": 0,
+     "signals": [
+      "Nahe/auf 52-Wochen-Hoch - Ausbruch/Trendstärke"
+     ],
+     "score": 8,
      "trend": "auf",
      "group": "Rüstung",
      "forecast": "up",
      "news": [
       {
-       "t": "Hensoldt-Aktie Prognose: Sollten Sie jetzt kaufen?",
-       "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CYWU5dU4tR0JHUFBnWHR0LVdBUHNiZldOUzdEWGoyV2lEbmJic3FfRUxHc05taTE2azYwcldUUnRYUk90UXJIcGZuQm50c0MxX0g0VzRCQWVVOWkxUGRJYWZPaDBRbmtxN0NrZ1lR?oc=5",
-       "p": "Finanztrends",
-       "d": "2026-12-17"
-      },
-      {
-       "t": "HENSOLDT: Citigroup hebt Kursziel auf 108 Euro – was hinter dem 10-Milliarden-Plan des Radar-Spezialisten steckt",
-       "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRHRJZDBBNFpSczhUSnlycHU5U3V6aHlpV0JSelA5TE9iQjdzSjFrWnlmOGk3Znp3eFJ0bnctWmdaRjB5T0VlX3VXc3M5c0ZpLUN2UUtzRkFXcUxRR2c4ZGtMX1NwMWNNaUVxd0s5b3BjUWFYNnF6YjNRQTdRZVNOR05vWm9rNTNCYktkcE10TTNWbFNKTm9VTy1IaVc3ckpuTTdGS3NmQjREZHJsem5xRU1BSnJCcVRhRm05Z3RpYjQwc2ozdFJNU2QzRV91UUFTa2NrSkZNMjl0cEZuS0s0UHVvWG81WGdmMUdiSkFWUi1XWVVuLUlVa2F5Q0ZvX1VGYm45ZmtSSVE5WUxP?oc=5",
-       "p": "Finanzen.net",
-       "d": "2026-12-16"
-      },
-      {
        "t": "Hensoldt-Aktie: Ausbruch oder erneuter Rücksetzer?",
        "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQU56NUlxVmJNMF84YU1Yck9Lb3dvdmtjMTViTV9lX0VKekxQRG9uZUlNQVptZThzLWI4c1NIMkRUUERVUmNacDVZSlVocU0xUlpXRVM2NXBJdWRfeDdiOGxWNS1pMFlRblJNWVVOc0oydHZiZTk1NlJUeXkwbkxPRVlR?oc=5",
        "p": "sharedeals.de",
        "d": "2026-12-22"
+      },
+      {
+       "t": "Achtung, Kursexplosion möglich! Hensoldt – Aktie könnte noch vor dem Jahresende Rallye starten",
+       "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWmhPQ0Rza0FKZUtTdTEyM0x0YlRiVnk2Q0N6Wmg3R21uWDgwNmV3SWgwS1JRa0g5eGtFSkJaQzhxNnRzYlg3aUMwNUdMWnVxblQ4alA3Und2YlBNTllLSnNFWDFETHpFRWp4OUVSTUppZ3htSEhUc1VBaGJ4Z3FaVmNhMFoxYXIxSWt2SFhXeWY3dEdzVnE5c0pVVUJQbjBjM0EwVXVCSlVPR3paMWlPYTBILV95RG1xa2JKYWo5eW5VSmhpTENYNllqWi1FekphNDhWVWVKc09uUmhnN0VFWDl3dncxS1hGSGFkUURFMDhoQQ?oc=5",
+       "p": "BörsenNEWS.de",
+       "d": "2026-12-23"
+      },
+      {
+       "t": "Rheinmetall vs. Hensoldt: Das neue Rüstungs-Duell – welcher Verteidigungswert geht stärker ins Jahr 2027?",
+       "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnlKZ2tBVkFtVkUtNjduTDhvUnZQQ09mLUpnYnNISnpnd20zNFQwbjJiR2E1alMzSkF2T0xUMUhJVDR0VlcycExmSldxdnV1aUpGcXBjY2dwb3YtZTMyQlVGTTdxNU5iSjQxdFBtYkxLb0N6TlI1cThlS2dNX012VmVzSG1lSzJvWGd1V1dJaUlJTW9MYjRMRC1tQjJrY1pRNlM4VmtEWU5tVHRpLXNN?oc=5",
+       "p": "AktienCheck.de",
+       "d": "2026-12-19"
       }
      ]
     },
     {
      "symbol": "BA.L",
      "name": "BAE Systems",
-     "price": 2143.0,
-     "d1": 0.33,
-     "d5": 5.41,
-     "m1": 15.53,
-     "rsi": 63.2,
-     "vs_sma50": 8.0,
-     "vs_sma200": 6.46,
-     "from_high": -8.05,
+     "price": 2160.0,
+     "d1": 0.05,
+     "d5": 6.25,
+     "m1": 17.46,
+     "rsi": 64.7,
+     "vs_sma50": 8.59,
+     "vs_sma200": 7.34,
+     "from_high": -7.32,
      "spark": [
-      1896.0,
       1886.0,
       1909.0,
       1860.5,
@@ -3071,11 +3062,12 @@
       2040.0,
       2147.0,
       2136.0,
-      2143.0
+      2159.0,
+      2160.0
      ],
-     "vol_ratio": 0.17,
-     "rs5": 0.86,
-     "rs20": 14.09,
+     "vol_ratio": 0.04,
+     "rs5": 3.98,
+     "rs20": 11.08,
      "rs_state": "fuehrend",
      "signals": [],
      "score": 0,
@@ -3084,39 +3076,37 @@
      "forecast": "up",
      "news": [
       {
+       "t": "FTSE 100-Papier BAE Systems-Aktie: So viel hätten Anleger mit einem Investment in BAE Systems von vor einem Jahr verdient",
+       "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWWVkWlZfV1dHWkZhbkh5a0pGeXlrUmtGSUdDT0Nwem9rc1pGS0xodllKTXhGSkROa0JQZXl4bGVOTVA2UXhma05uUkJOM1M0NWVEMVRqQjVTN1pGY3VEbG50V2FuWjdMZ0tkVlkxamEzNk1VSXp3RXRlMzZRcDctQmpkR0pWSGxEX284eEtQZF9lVVFHRDEwS3M0aG5jTzZmT2x4bW1qS3ZKcmpOS2VRcFBlLU5OOFo4VHByd2RqMzNyazZnSmppLXlYMmVUNnp6M21TbXhYY0xzWG1kTm5vSEx1eThUYUozWjc0a2RaUmdKandmdnpEOGZpWjdqd2F1Umc?oc=5",
+       "p": "Finanzen.net",
+       "d": "2026-12-23"
+      },
+      {
        "t": "BAE Systems PLC Future (BAFF) - EUX/202801 aktuell mit Kurs, Chart & News",
        "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS1NNREkwTWFETVhYZkJzalFDSUF1S2g1RkFmNlh1MFN3elRNY0JpcGdFQnVMQzNfdDczWHJ3OGVaNDMyVUN2VkVsOWJOS0o0SnRZVDgxY0Q4bDhMOHJTX3ZwMml5Zm00VkRFMjVMOXVxanJnbU1zZXRCa2IwdGhXMkUzb3FGOXpqMEVieDdzUkg?oc=5",
        "p": "Onvista",
        "d": "2026-12-22"
       },
       {
-       "t": "BAE Systems-Aktie unter 20-Tage-Linie",
-       "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUFY1VG1tTGlkaTNmSEU5ZkNNYk5ZMVVNc1NxalJhYjNKc1NSWjFUY1JQVFVhaXhFTEpvOVVuZ3NjWF80cWR2UG9kVkZqbXpVLVRHdDljZmpma2RVLWVzYXFzOHIzekVkb1Axb3BCTGV1VURwZXFXT2VEZXZBNXNwSjV6VUcxeEE?oc=5",
+       "t": "BAE Systems-Aktie über 20-Tage-Linie",
+       "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTl9rOEVrVHI4US1Xa1JyVEVscFl0eE9QakU3WWFmbll4YVctX0llTmZsSWxMS1lkUmZBMUw1eTZpaUhVVDVZTlFCZk9HY2VFenA2cDVPdHZ4WTFZYnNmOC14dzVqb3NTX2JLRVBDMFdEUGlqTzN3aFM0aHlwaDk4SjUzTzdSODg?oc=5",
        "p": "boerse.de",
-       "d": "2026-12-19"
-      },
-      {
-       "t": "BAE Systems erhält Auftrag für Schiffsgeschützsysteme für Schwedens neue Fregatten der Luleå-Klasse",
-       "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcTVxV0xqNkViMzBFc2o3YzlISnNzandNX2hXb3hMNzhyTDlTWkNST1NQVmJFekpvNnBab0tyNlU4bHVvMkNZX3h2ckEyalAtQWpCQWt0bjhEdHhVZ1otNXRSM0VmNDN0d081ckdELVdGTFc3enBhYjFTOE9wdHZyRHRqTjBwcG0tbnBmWk9RNnNqMkRxb1lJLUlZbzdzU1RROVA4cFVrR19ScWV5ZlhWZTl5LWxmQkFxNzZIZDhZSGFiNW8wcGZDMkVhSnM1YlN4OVg4cmpqRnNKclB4?oc=5",
-       "p": "Nordic Defence Sector",
-       "d": "2026-12-17"
+       "d": "2026-12-22"
       }
      ]
     },
     {
      "symbol": "LMT",
      "name": "Lockheed Martin",
-     "price": 609.81,
-     "d1": 1.44,
-     "d5": -0.08,
-     "m1": 7.27,
-     "rsi": 54.9,
-     "vs_sma50": 3.31,
-     "vs_sma200": 9.5,
-     "from_high": -8.19,
+     "price": 620.56,
+     "d1": 0.95,
+     "d5": 7.31,
+     "m1": 9.2,
+     "rsi": 58.8,
+     "vs_sma50": 4.33,
+     "vs_sma200": 11.48,
+     "from_high": -6.57,
      "spark": [
-      584.72,
-      599.56,
       606.45,
       600.53,
       592.53,
@@ -3144,18 +3134,19 @@
       578.3,
       582.65,
       601.16,
-      609.81
+      609.81,
+      614.74,
+      620.56
      ],
-     "vol_ratio": 0.55,
-     "rs5": -4.17,
-     "rs20": 2.32,
-     "rs_state": "frueh_raus",
-     "signals": [
-      "Frühwarnung: relative Stärke lässt nach (-4.2 % in 5 Tagen), Kurs hält noch"
-     ],
-     "score": 10,
+     "vol_ratio": 0.52,
+     "rs5": 2.25,
+     "rs20": 3.85,
+     "rs_state": "fuehrend",
+     "signals": [],
+     "score": 0,
      "trend": "auf",
      "group": "Rüstung",
+     "forecast": "up",
      "news": [
       {
        "t": "Lockheed Martin Aktie News: Lockheed Martin am Dienstagnachmittag mit grünen Vorzeichen",
@@ -3164,10 +3155,10 @@
        "d": "2026-12-22"
       },
       {
-       "t": "Lockheed Martin Corporation: Konsensus der Analysten und Kursziel | 894648 | US5398301094",
-       "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdllrS2xiUEZ2cjMtam9nRGx3NDNpbU81Z0x4czN6ZHhSV0paVW1nOWpnTFNKRnNSVER2ZTdPT0JBanVRX3pKa2NSN3B0ZVYzTHM5NUpKeThmRWhIVDRoeVh4bHlaX3o3UVJ4ZXBUeDJ1MXBxSE1aaEJ5X250dzh6SDJFRzloZGJPMHpMSnl5bUFkRjFJTWFVdkFn?oc=5",
-       "p": "MarketScreener Deutschland",
-       "d": "2026-12-18"
+       "t": "Rüstungskonzerne an Kölner Ford-Gelände interessiert",
+       "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Xdi11SDVjQm5QZGNpT1VZRkVqUVpiOHA3N1AyYjRpVkFOejNkXzJmdi1LUlJFY201MG5ndWVtRklnMTdRQ2RyLUpBM1g4MHdEbV9JVS1qWWNIdC1GWllsMmpqUWROcnVTQkVkODM3UEV5MTg?oc=5",
+       "p": "WDR",
+       "d": "2026-12-24"
       },
       {
        "t": "Singapurs erster Lockheed Martin F-35B ist fertig - doch er bleibt vorerst in den USA",
@@ -3181,21 +3172,20 @@
   },
   {
    "name": "Energie & Versorger",
-   "comment": "Energie & Versorger: Tagesstimmung schwach (Ø -2.5 %, 4 von 7 im Plus). Stärkster: Energie (US, ETF) (+1.5 %), schwächster: Erdgas (US) (-11.2 %). Auf Monatssicht Ø +1.4 %. Tagesminus im intakten Monatstrend - womöglich Gewinnmitnahmen.",
+   "comment": "Energie & Versorger: Tagesstimmung schwach (Ø -1.7 %, 4 von 7 im Plus). Stärkster: RWE (+1.0 %), schwächster: Erdgas (US) (-12.1 %). Auf Monatssicht Ø +0.5 %. Tagesminus im intakten Monatstrend - womöglich Gewinnmitnahmen.",
    "items": [
     {
      "symbol": "CL=F",
      "name": "WTI Öl",
-     "price": 81.6,
-     "d1": -3.25,
-     "d5": 4.16,
-     "m1": 1.78,
-     "rsi": 46.4,
-     "vs_sma50": -7.92,
-     "vs_sma200": -8.91,
-     "from_high": -27.76,
+     "price": 81.16,
+     "d1": -0.16,
+     "d5": -0.43,
+     "m1": -1.08,
+     "rsi": 45.6,
+     "vs_sma50": -8.13,
+     "vs_sma200": -9.37,
+     "from_high": -28.15,
      "spark": [
-      86.53,
       88.74,
       88.56,
       85.72,
@@ -3224,22 +3214,15 @@
       81.25,
       81.94,
       84.34,
-      81.6
+      81.29,
+      81.16
      ],
-     "vol_ratio": 0.23,
-     "signals": [
-      "Starke Tagesbewegung -3.2 %"
-     ],
-     "score": 3.2,
+     "vol_ratio": 0.14,
+     "signals": [],
+     "score": 0,
      "trend": "ab",
      "group": "Energie & Versorger",
      "news": [
-      {
-       "t": "WTI-Ölpreis erholt sich: 200-Tage-Linie bleibt wichtige Hürde",
-       "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOVFpWlJVS1VRcWsyN2RVLXZmSUNSWGlNSmozRGczQm5wTmVGZ0oycEZCQTV6TGdFN0FSSlRtVk41OXhYZnEyeHJZNU4tVVpYTHhndHZFRlhFRXZQMm1aN1VfNGRNaTc0RUJXRDhsM2FmWGhmOExkaHA2ZlRWaTdPSUt1RUVzZ21XSWpSaV9rNS1SYUE3ZzR3Q3FsODlJR1htRWdUellQNHNrX0dNSVpIaEw5ZkxLbVZEbWtSVjNyN01qS1puUlE?oc=5",
-       "p": "wallstreetONLINE",
-       "d": "2026-12-21"
-      },
       {
        "t": "So entwickeln sich Ölpreis, Goldpreis & Co. am Abend am Rohstoffmarkt",
        "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTURIVnBaS3phZDhXWDF4azBuYXhGd2Y3QklaX2dzTlJydmZmUFFNT25UZFVHRTFJWkc2b2YxdVBhNGpfQ19KR3hFZ3lrWkdCdW5RWTlJWDIxSGdzakJGZEpKcVVqT01tMmFGb1c2ek4yU1czanhFdUNwT3A4MTNsRWRyUXhmZ2c4dEQ4MHVNWTRvV0thc281Wk5yYWZ2NmUzMEEtcU1VM2EwZDFFVVNWcUxHVEU0MXZvdVZrQw?oc=5",
@@ -3247,26 +3230,31 @@
        "d": "2026-12-22"
       },
       {
-       "t": "Ölpreis auf Tiefstand seit August: Wer von billiger Energie profitiert",
-       "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSTZZWEtrN21kNmczOHg1MnU1bndLc1l6al9VYzNfT3hlUkxISW5zOHIzTWdZbmlSZFZxVHJPNjdIdFRTemF3aGFmY29NWTdJZFVRNGxFSE53eHJlem5LT3FLRWtqNnJqVzZidUpfNERDUjVyc2Nhang2ZTJHTnNCS1NqRHhMRFRWNUU4WTdMYWlONUV5cnE2WnFYckpMdWVkdjZB?oc=5",
+       "t": "WTI-Ölpreis erholt sich: 200-Tage-Linie bleibt wichtige Hürde",
+       "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOVFpWlJVS1VRcWsyN2RVLXZmSUNSWGlNSmozRGczQm5wTmVGZ0oycEZCQTV6TGdFN0FSSlRtVk41OXhYZnEyeHJZNU4tVVpYTHhndHZFRlhFRXZQMm1aN1VfNGRNaTc0RUJXRDhsM2FmWGhmOExkaHA2ZlRWaTdPSUt1RUVzZ21XSWpSaV9rNS1SYUE3ZzR3Q3FsODlJR1htRWdUellQNHNrX0dNSVpIaEw5ZkxLbVZEbWtSVjNyN01qS1puUlE?oc=5",
+       "p": "wallstreetONLINE",
+       "d": "2026-12-21"
+      },
+      {
+       "t": "Ölpreis: Brent-WTI-Spread steigt auf über 9 Dollar – Was kostet das Transportrisiko im Golf?",
+       "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeGJseXFRT2VtSFpHRnVsd29XN0YyckhoMkFwcUJ3RUtIbW51V3dPb0l0U0Z1ekRNSWlSbjN5b2I3T3RpU01iUjBDUWlVeGFNMHQ3eFpSYXZPQ054OXVGSW1CZ0tudGlUWnVvTk1FYUZ6cUFaV2U2ZGNsT1Uyd2pCMFVqdEJGYkk1NVRvT3RIRDZYcEFId1M0?oc=5",
        "p": "AktienCheck.de",
-       "d": "2026-12-16"
+       "d": "2026-12-21"
       }
      ]
     },
     {
      "symbol": "BZ=F",
      "name": "Brent Öl",
-     "price": 88.42,
-     "d1": -5.84,
-     "d5": 2.6,
-     "m1": -1.06,
-     "rsi": 44.0,
-     "vs_sma50": -9.4,
-     "vs_sma200": -8.18,
-     "from_high": -25.29,
+     "price": 88.4,
+     "d1": -2.48,
+     "d5": -1.41,
+     "m1": -3.28,
+     "rsi": 43.7,
+     "vs_sma50": -9.13,
+     "vs_sma200": -8.19,
+     "from_high": -25.31,
      "spark": [
-      92.76,
       95.82,
       95.84,
       92.44,
@@ -3295,20 +3283,19 @@
       90.02,
       90.61,
       93.9,
-      88.42
+      90.65,
+      88.4
      ],
-     "vol_ratio": 0.35,
-     "signals": [
-      "Starke Tagesbewegung -5.8 %"
-     ],
-     "score": 5.8,
+     "vol_ratio": 0.34,
+     "signals": [],
+     "score": 0,
      "trend": "ab",
      "group": "Energie & Versorger",
      "news": [
       {
-       "t": "Brent-Ölpreis heute: Starkes Plus, Kurs bei 90,55 USD",
-       "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkdhSm5FTTRUeVBDV1FpYmZkQXlxN1pYQU1NN2x3MzBCQ3d2Y2taUERHdHlMU2JMYzNONDlCQ0NnLXpzdG5wODI3c3pzdkhVendWbzhibElFOS1yNl9zWkxGdERFVm9ic01qOWdDZHA4bGNqeWxnOHQyeEQ5TllNRlFfdzhVclRSbDV5X0o4a0UzOTlTaHRQdGZoUEFVbXFkMkJPd0xzZVlmc0FlWnc?oc=5",
-       "p": "wallstreetONLINE",
+       "t": "Brent Crude Ölpreis News",
+       "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnd2dyOHlTMVdpVlgtZldNcldmRkVvbGFXbFE1ZzUtOGY0ZXdFbkFBTDRmTXkxekxTOFRpRy1pRmFtQzJReHdRWWM3dUxmQlBpeWdsMkxYNWhlWlk0NlZBRThTVTVlZjA?oc=5",
+       "p": "Ariva",
        "d": "2026-12-18"
       },
       {
@@ -3328,16 +3315,15 @@
     {
      "symbol": "NG=F",
      "name": "Erdgas (US)",
-     "price": 3.18,
-     "d1": -11.18,
-     "d5": -18.42,
-     "m1": -0.16,
-     "rsi": 39.8,
-     "vs_sma50": -2.98,
-     "vs_sma200": 5.13,
-     "from_high": -57.39,
+     "price": 3.12,
+     "d1": -12.08,
+     "d5": -13.64,
+     "m1": -6.26,
+     "rsi": 37.7,
+     "vs_sma50": -5.09,
+     "vs_sma200": 2.97,
+     "from_high": -58.24,
      "spark": [
-      3.21,
       3.34,
       3.23,
       3.12,
@@ -3366,13 +3352,14 @@
       3.57,
       3.5,
       3.58,
-      3.18
+      3.54,
+      3.12
      ],
-     "vol_ratio": 0.07,
+     "vol_ratio": 0.1,
      "signals": [
-      "Starke Tagesbewegung -11.2 %"
+      "Starke Tagesbewegung -12.1 %"
      ],
-     "score": 11.2,
+     "score": 12.1,
      "trend": "seitwärts",
      "group": "Energie & Versorger",
      "news": [
@@ -3399,17 +3386,15 @@
     {
      "symbol": "XLE",
      "name": "Energie (US, ETF)",
-     "price": 60.55,
-     "d1": 1.51,
-     "d5": 4.59,
-     "m1": 0.11,
-     "rsi": 48.6,
-     "vs_sma50": -4.37,
-     "vs_sma200": 1.73,
-     "from_high": -12.95,
+     "price": 61.54,
+     "d1": 0.15,
+     "d5": 8.32,
+     "m1": 3.48,
+     "rsi": 52.7,
+     "vs_sma50": -2.52,
+     "vs_sma200": 3.27,
+     "from_high": -11.52,
      "spark": [
-      61.53,
-      61.8,
       62.95,
       63.9,
       64.53,
@@ -3437,23 +3422,24 @@
       56.81,
       58.3,
       59.65,
-      60.55
+      60.55,
+      61.45,
+      61.54
      ],
-     "vol_ratio": 1.06,
-     "rs5": 0.31,
-     "rs20": -4.98,
-     "rs_state": "schwach",
+     "vol_ratio": 0.7,
+     "rs5": 3.22,
+     "rs20": 0.02,
+     "rs_state": "neutral",
      "signals": [],
      "score": 0,
      "trend": "seitwärts",
      "group": "Energie & Versorger",
-     "forecast": "down",
      "news": [
       {
-       "t": "XTRACKERS MSCI USA ENERGY ETF 1D Kurs | A1W3F8 | IE00BCHWNS19",
-       "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HZmJYemNGOV8xNFpqQk1XSEo2SG5HbF9ndUdMdE9FWHp6Zi1ubVFqMlRBNXMtLURSR1B5dUJWUVFrVnAwRXJzRGdVaDJqZ2hVRm1HOGl1Yjhxa25hQjNMb1lKT2tDSWlPcmhycW03dGZWa095a3dCa0RzSnl6ZkU?oc=5",
+       "t": "XTRACKERS MSCI WORLD ENERGY ETF 1C Kurs | A113FF | IE00BM67HM91",
+       "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQndwYVY5X1g2eVVGN0hpSnJuM25NT1VYQURpWktWeUhKYjBxYlRWNFRpeFdUbXlZUGRhaVY2WF94eFROc0kzOTRUbDNZOTlVdE4tdlJJSVU4TXI4bVhDN0tZRU1QMXZobUxMbWhOdHJpMWRMS3NOVHBmbmtqTzBPMDl3?oc=5",
        "p": "Finanzen.net",
-       "d": "2026-12-16"
+       "d": "2026-12-20"
       },
       {
        "t": "HANetf Alerian Midstream Energy Dividend UCITS ETF | IE00BKPTXQ89 | A2P4PH",
@@ -3472,17 +3458,15 @@
     {
      "symbol": "XLU",
      "name": "Versorger (US, ETF)",
-     "price": 42.84,
-     "d1": 0.52,
-     "d5": 2.47,
-     "m1": 0.42,
-     "rsi": 51.2,
-     "vs_sma50": 0.28,
-     "vs_sma200": -1.19,
-     "from_high": -7.62,
+     "price": 43.35,
+     "d1": 0.6,
+     "d5": 4.16,
+     "m1": 0.89,
+     "rsi": 56.3,
+     "vs_sma50": 1.3,
+     "vs_sma200": 0.04,
+     "from_high": -6.52,
      "spark": [
-      43.43,
-      43.37,
       43.46,
       43.45,
       43.68,
@@ -3510,25 +3494,21 @@
       41.62,
       42.37,
       42.62,
-      42.84
+      42.84,
+      43.09,
+      43.35
      ],
-     "vol_ratio": 0.63,
-     "rs5": -1.72,
-     "rs20": -4.57,
+     "vol_ratio": 0.57,
+     "rs5": -0.74,
+     "rs20": -1.72,
      "rs_state": "frueh_raus",
      "signals": [
-      "Frühwarnung: relative Stärke lässt nach (-1.7 % in 5 Tagen), Kurs hält noch"
+      "Frühwarnung: relative Stärke lässt nach (-0.7 % in 5 Tagen), Kurs hält noch"
      ],
      "score": 10,
-     "trend": "seitwärts",
+     "trend": "auf",
      "group": "Energie & Versorger",
      "news": [
-      {
-       "t": "XTRACKERS MSCI WORLD UTILITIES ETF 1C Kurs | A113FJ | IE00BM67HQ30",
-       "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVzJBc29KcVFVZ1ctVGprUWNHLXZxME5VNlJYbHBCZG5SRjF0aWVaR0R5RjBSUFJYLVVOLTdRYk1TZ3JRZ003ZTN6VEdWeFhUSmZ3MzE4MEZ2Z25QRDNPQlNiWkRjRWhWU0cweUljRlQ1ZnNqdDlVUVFoY0dWVlpCZThMX01wUQ?oc=5",
-       "p": "Finanzen.net",
-       "d": "2026-12-17"
-      },
       {
        "t": "State Street SPDR S&P U.S. Utilities Select Sector UCITS ETF | IE00BWBXMB69 | A14QB6",
        "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JQm1JX05Jcklma2tWSlE2cmctTVdrY212bXlMS0JqX2VfeDBRV2VOYjlSMjJ6R3Y4QTFaamdYaUFKRVlJd2x6d05MVnNEQ1JzRElaZF92aUxfaDdG?oc=5",
@@ -3536,9 +3516,15 @@
        "d": "2026-12-18"
       },
       {
-       "t": "Xtrackers MSCI World Utilities UCITS ETF (Acc) | IE00BM67HQ30 | A113FJ",
-       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3N3FkTnVCdW5SMmVQUlJFOEFVWkJfV1UwT2pySk0xQkpFTlctNnYzOU85blRfZG5adzlweUxsZWV3M2lRd2FkdGtaRWpydUpDR1JsWVU3LU9GbklF?oc=5",
-       "p": "extraETF",
+       "t": "XTRACKERS MSCI WORLD UTILITIES ETF 1C Kurs | A113FJ | IE00BM67HQ30",
+       "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVzJBc29KcVFVZ1ctVGprUWNHLXZxME5VNlJYbHBCZG5SRjF0aWVaR0R5RjBSUFJYLVVOLTdRYk1TZ3JRZ003ZTN6VEdWeFhUSmZ3MzE4MEZ2Z25QRDNPQlNiWkRjRWhWU0cweUljRlQ1ZnNqdDlVUVFoY0dWVlpCZThMX01wUQ?oc=5",
+       "p": "Finanzen.net",
+       "d": "2026-12-20"
+      },
+      {
+       "t": "AMUNDI ETF ICAV - AMUNDI S&P WORLD UTILITIES SCREENED ETF Kurs | A3DSTL | IE000PMX0MW6",
+       "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVU1yckFVOGV5XzFkREk3WUQ4QlpqX3BpOE5aZ0pRbmpjT1BGOHI3bnVsaTdvYkV4WTN5aFFxak1xZ2JNRkdBNVhIVlhvM0ZtRHhTTE5PUGVTODBhYU9wUkhoV0lXQklhamRhaW9KX0cyaGJPNkpubzUwa1dhNXZxSEJEeVdrN1ZPa3p6WUNNTmdsT2xCQ3JPZzhYMWM?oc=5",
+       "p": "Finanzen.net",
        "d": "2026-12-17"
       }
      ]
@@ -3546,14 +3532,14 @@
     {
      "symbol": "RWE.DE",
      "name": "RWE",
-     "price": 59.92,
-     "d1": 0.03,
-     "d5": 3.49,
-     "m1": 5.2,
-     "rsi": 57.0,
-     "vs_sma50": 2.93,
-     "vs_sma200": 4.05,
-     "from_high": -1.71,
+     "price": 60.5,
+     "d1": 1.0,
+     "d5": 4.49,
+     "m1": 6.21,
+     "rsi": 59.9,
+     "vs_sma50": 3.91,
+     "vs_sma200": 5.05,
+     "from_high": -0.75,
      "spark": [
       59.24,
       59.58,
@@ -3584,11 +3570,11 @@
       59.04,
       59.3,
       59.9,
-      59.92
+      60.5
      ],
-     "vol_ratio": 0.11,
-     "rs5": -0.98,
-     "rs20": 5.82,
+     "vol_ratio": 0.72,
+     "rs5": -0.43,
+     "rs20": 6.4,
      "rs_state": "fuehrend",
      "signals": [],
      "score": 0,
@@ -3597,36 +3583,36 @@
      "forecast": "up",
      "news": [
       {
-       "t": "Klimaschutz: Peruaner reichen Klimaklage gegen RWE ein",
-       "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVcwalhvelBrUDJQS3h0b3ItTmt5Z0xkeFRTOHo1ZHVXX2Ezem5oMHBRZnRDd1RuaWF3TGthT3kxNFBTNk55dnBPckhGSWZtM3BiVjhiSmc1a3lxSVdBMG5BaEFleXl0aDVUOWFYM2Qxam5hMF9HT2FibVUwQTI3QXQ2QTJaaGN1NV8xUGU5emRvemQ4ZlJB?oc=5",
-       "p": "DIE ZEIT",
-       "d": "2026-12-17"
-      },
-      {
        "t": "Pressekonferenz nach Düsseldorf | #immeRWEiter #nurderrwe",
        "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcmlNM2pmSlI4WmdJbEF4dTEzbW5hWklCZHlHYkF1SmFYYVdqX0Y0UkVwQXZQaFVMTzE3dnM0Q2JsTGJ5Rk1mb1d1a3hieVJ3ZTdsc0hkM0tWdFY1RjRNcmdkSmpFb29TWk1SRGlnWm1YSXRFanBodTZpUUM3NjNLbQ?oc=5",
        "p": "Rot-Weiss Essen",
        "d": "2026-12-20"
       },
       {
-       "t": "Klimawandel: Peruanische Kläger fordern Schutzmaßnahmen von RWE vor Gericht",
-       "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaUNUbVZ0UXVuLXhSZ0pVS2o2UF9Fdkp0Qm1STmVpN2xrOXRlbC1mNk9UcUZWcHFWcFQyb1FTWFZtc0RJNzNWbDVuaURIeHBMWVY4aWYxc2kxcE5NcVk1aVRSR01jN1FPTTJMWnpBeGpRU2xXR2pQRjVUVkdycDZKZmhIMHBMT1N5M0xUb3ZuV2VnUmVra3h5cmk4R1FqeGtoNW9LdF9qUFhHcUd2UlVkN1RwS1NfbXRob1k1N1RFc3lUbGptcEZSelVZVk5VTU03bkw5UVhrN2s5T1BQUWxyRGFyWQ?oc=5",
-       "p": "Spiegel",
-       "d": "2026-12-17"
+       "t": "RWE erfolgreich in italienischer Auktion für Erneuerbare Energien (englische Version)",
+       "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbGJkbEF3VzNBZUlCZ2lfbmFEUEt2ZEJxQ28xM1IyMGhGb3dUZ0k0eVgxVFZfSEt2MWhpTEFuZHJ1RmlPZ0d3TnNQR1ZLRFdlUUF3TG42ZDRVcEU3b1ZhX2o3bkZMVFhnRkUwWVpXUEg0SW1pU3RhZjVCdmc2eDd6VVRjcFBjUWcyV0J1MUY5clZ5V3Q4WFVqdU1TUjljS0M0cC1Xa2QyVW83SmFTTnlUdFlwN00yQ1FVdjdta0xqcjN2T1VzSjBVRGVieEl1MHZlWnFn?oc=5",
+       "p": "RWE",
+       "d": "2026-12-22"
+      },
+      {
+       "t": "Rot-Weiss Essen: Applaus für RWE-Hinrunde – Pyro-Wahnsinn - eigener Fan mit Brandverletzung",
+       "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYzJqcGZ0R1loNUdJNGpPbmxDMWh0SzRoNkpOZmNUUWtKbzA3SndoRkh1cWFBaE9VZnFmSm1lZFJJOU56X1hHNTREdmpnWG5BYzNzUS1TZHBoNGR1cjRxWE9SRjVPTzVMMXNGVEs5YWhnZktlM3Y4UWlsOWZ5SElVM2FPQllFV2ctT3B6T24xZEVNSWhGY0ZYWTBDbkdZUjlPNzNyQzdNTWYzUmdQV3NxcFNxbmRjc0Q2d2dVWWRhcWUyMGxDOHI5NGZsekJjNVpZOXRTb1ljMA?oc=5",
+       "p": "RevierSport online",
+       "d": "2026-12-21"
       }
      ]
     },
     {
      "symbol": "EOAN.DE",
      "name": "E.ON",
-     "price": 19.19,
-     "d1": 0.68,
-     "d5": 2.07,
-     "m1": 3.23,
-     "rsi": 55.6,
-     "vs_sma50": 1.93,
-     "vs_sma200": 4.46,
-     "from_high": -2.6,
+     "price": 19.21,
+     "d1": 0.79,
+     "d5": 2.18,
+     "m1": 3.34,
+     "rsi": 56.0,
+     "vs_sma50": 2.03,
+     "vs_sma200": 4.57,
+     "from_high": -2.5,
      "spark": [
       19.15,
       19.47,
@@ -3657,29 +3643,29 @@
       18.83,
       18.8,
       19.06,
-      19.19
+      19.21
      ],
-     "vol_ratio": 0.08,
-     "rs5": -2.33,
-     "rs20": 0.96,
+     "vol_ratio": 0.55,
+     "rs5": -2.63,
+     "rs20": 0.65,
      "rs_state": "frueh_raus",
      "signals": [
-      "Frühwarnung: relative Stärke lässt nach (-2.3 % in 5 Tagen), Kurs hält noch"
+      "Frühwarnung: relative Stärke lässt nach (-2.6 % in 5 Tagen), Kurs hält noch"
      ],
      "score": 10,
      "trend": "auf",
      "group": "Energie & Versorger",
      "news": [
       {
-       "t": "E.ON SE Euro-Anleihe bis 19.11.2037, XS3573909234",
-       "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zUEMwWVFhaW5qVkViZ1B6MWNKUlVXaFBQSHp2b1EtM25kRldoT3dTXzRLcUg3U2hQalNaRUNseHNHM0wxdlZBSm94SVI0NjFWNDdidTlUUmlxbVcwODVn?oc=5",
-       "p": "Comdirect",
-       "d": "2026-12-16"
-      },
-      {
        "t": "Stromsteuer-Senkung beschlossen: Was heißt das für E.ON Aktie – 5 Milliarden Entlastung?",
        "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVXRCZzJRcnpzanJfd2FTTmNScThBYUxhODRNVlhpcXhaanN2ZEVyZnJkX29CN24taThOTjR2cC1Sek9lNlJRd1AwY1M3TDEzeGpWTlhNYWhDXzduZ2diX0lTdTI3TmIzQ1NWdWxqdXU0STFqT21UMEl4b1lBazZjaWVxNA?oc=5",
        "p": "AktienCheck.de",
+       "d": "2026-12-18"
+      },
+      {
+       "t": "E.ON AKTIE Fundamentalanalyse | Risikoanalyse | ENAG99",
+       "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MSG9JTGsza04yWE9pbUlwSmZ6ZUExUTF1NmJNRnhTWXpHbE1pcC01Vy0yNXpBbUgxNkxpX2t2eWQ3V1Z4RHNBWk9mcTNmenhYSXI2aGRKQzNuUUE?oc=5",
+       "p": "Finanzen.net",
        "d": "2026-12-18"
       },
       {
@@ -3694,22 +3680,20 @@
   },
   {
    "name": "Gesundheit & Pharma",
-   "comment": "Gesundheit & Pharma: Tagesstimmung unentschlossen (Ø +0.3 %, 4 von 6 im Plus). Stärkster: Roche (ADR) (+1.4 %), schwächster: Novo Nordisk (-0.9 %). Auf Monatssicht Ø +1.8 %.",
+   "comment": "Gesundheit & Pharma: Tagesstimmung freundlich (Ø +0.8 %, 6 von 6 im Plus). Stärkster: Novo Nordisk (+1.3 %), schwächster: Eli Lilly (+0.6 %). Auf Monatssicht Ø +2.0 %.",
    "items": [
     {
      "symbol": "XLV",
      "name": "Gesundheit (US, ETF)",
-     "price": 178.06,
-     "d1": 0.41,
-     "d5": 0.21,
-     "m1": 0.74,
-     "rsi": 45.1,
-     "vs_sma50": -1.53,
-     "vs_sma200": 9.92,
-     "from_high": -5.74,
+     "price": 179.76,
+     "d1": 0.68,
+     "d5": 2.35,
+     "m1": 0.59,
+     "rsi": 49.7,
+     "vs_sma50": -0.79,
+     "vs_sma200": 10.78,
+     "from_high": -4.84,
      "spark": [
-      187.57,
-      188.12,
       188.19,
       187.08,
       188.09,
@@ -3737,11 +3721,13 @@
       175.63,
       177.09,
       177.33,
-      178.06
+      178.06,
+      178.54,
+      179.76
      ],
-     "vol_ratio": 0.74,
-     "rs5": -3.88,
-     "rs20": -4.86,
+     "vol_ratio": 0.59,
+     "rs5": -2.47,
+     "rs20": -4.64,
      "rs_state": "schwach",
      "signals": [],
      "score": 0,
@@ -3753,7 +3739,7 @@
        "t": "XTRACKERS MSCI USA HEALTH CARE ETF 1D Kurs | A1W3GB | IE00BCHWNW54",
        "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaVBCWFM1ZjdXcjM5Y0J5N3ROY1ZFNkVseEtkVWNLb0tDNmtxd0I0RTF4NUxvMzVXdXpaMHNFeU41RFFfMzVqaGJ6LWZfU2tWLTdGV2VGdzZvZXJoc1RvR0cwVXF5S1NlMEgxNHNVSlV0cVBHc1g4UDliZzVSclFldVhIV3JrQQ?oc=5",
        "p": "Finanzen.net",
-       "d": "2026-12-17"
+       "d": "2026-12-20"
       },
       {
        "t": "Smart oder Plus: Welches Depot der 1822direkt zu Ihnen passt",
@@ -3772,17 +3758,15 @@
     {
      "symbol": "IBB",
      "name": "Biotech (US, ETF)",
-     "price": 220.98,
-     "d1": 0.11,
-     "d5": 1.7,
-     "m1": 8.54,
-     "rsi": 54.3,
-     "vs_sma50": 3.07,
-     "vs_sma200": 14.96,
-     "from_high": -3.15,
+     "price": 221.47,
+     "d1": 0.91,
+     "d5": 1.69,
+     "m1": 6.19,
+     "rsi": 54.7,
+     "vs_sma50": 2.94,
+     "vs_sma200": 14.92,
+     "from_high": -2.94,
      "spark": [
-      219.43,
-      217.04,
       218.0,
       213.29,
       212.36,
@@ -3810,35 +3794,37 @@
       217.78,
       221.78,
       220.73,
-      220.98
+      220.98,
+      219.48,
+      221.47
      ],
-     "vol_ratio": 0.55,
-     "rs5": -2.46,
-     "rs20": 4.53,
+     "vol_ratio": 0.8,
+     "rs5": -3.09,
+     "rs20": -1.46,
      "rs_state": "frueh_raus",
      "signals": [
-      "Frühwarnung: relative Stärke lässt nach (-2.5 % in 5 Tagen), Kurs hält noch"
+      "Frühwarnung: relative Stärke lässt nach (-3.1 % in 5 Tagen), Kurs hält noch"
      ],
      "score": 10,
      "trend": "auf",
      "group": "Gesundheit & Pharma",
      "news": [
       {
-       "t": "ISHARES NASDAQ US BIOTECHNOLOGY ETF Kurs | A2DWAW | IE00BYXG2H39",
-       "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUzBjbTByWEhsUVRzMEdoeUZjX0s5ajNaNlJLRDdBdmdYWXU2Y2h6UWd1OEpLNG5VaUEtT0txMUNIQ1BrdEp0dWxoQVpHYlhZTnlTRXNNc1dlVDZVWTNhZmVuTXNTcUFEZUVHOUZLSzIzVkVpYTI0Y2dud0d5elRzcEtMNA?oc=5",
-       "p": "Finanzen.net",
-       "d": "2026-12-17"
-      },
-      {
        "t": "INVESCO NASDAQ BIOTECH ETF Kurs | A12CCJ | IE00BQ70R696",
        "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmT20zQnREa1JTYlhYbk5ZRm1OYU1VNkpCZjZQNW5iV0FYZGdZUWpqZ1NGRGg0SFNSaDl2MGRtNzhfT0QySXJFWHpTaGk3UDNNQmNnd2lCbVlMV2FnRVV4U1BFaVNNaUtNdWl1T3VJR2c3UlR2TGdj?oc=5",
        "p": "Finanzen.net",
-       "d": "2026-12-17"
+       "d": "2026-12-20"
       },
       {
        "t": "Weniger USA, mehr Europa: Diese drei Nebenwerte ziehen in den Frankfurter Modern Value ETF ein",
        "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPYUR1OVNNU0F2V0pfSTJQR1E1cm53c180V2c0UE5FdWwteUl2NHVTZTJ1SzBtTzhpSTNNTG5SZW9HUWtpUUpiQjRxTjlaUEtFY0Z6S09fWEJyY3h6TXFVV2h6aUpaMFhsT3BrRmtKZTNmWjJsUUNFQVo0ZWVvRUtqZ2J1VjVwVUtoNTJvVlNET1NfUV91bWtHYWJaYmhnSzRVcnZJZG1Hc1puWEVjckYzcW9jSWRISzJDQUppTVRNWVVZbzBUNjNTVHg4dXFKSGtsWG5IOGNwQ0lOX2xCSWZGSVo2NmtKM3pGUDR4UDd6bWZwQTdrcHZZWHVVdXRuVm9YVko3NDZoOEs3c3d4?oc=5",
        "p": "e-fundresearch.com",
+       "d": "2026-12-21"
+      },
+      {
+       "t": "Biotech-Aktien mit Servaas Michielssens von Candriam",
+       "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ0U5TTBIblUzRFQ1SHZKSnY1V0I0aHYtVkgxN2JwaDFTSGxiUk1fQzF1N1ZSZm93SnJrTDIzMlNyb1RNZHY3UHFwcjJrRmV4ZmtYOHI2TGI1ZVFDYjZ5cGhCejExNzFfTktGR3hlLTNFWFl1WmtsR3htNl93eU4wVg?oc=5",
+       "p": "das investment",
        "d": "2026-12-21"
       }
      ]
@@ -3846,17 +3832,15 @@
     {
      "symbol": "LLY",
      "name": "Eli Lilly",
-     "price": 1314.47,
-     "d1": -0.04,
-     "d5": -3.59,
-     "m1": -2.71,
-     "rsi": 38.0,
-     "vs_sma50": -2.83,
-     "vs_sma200": 14.23,
-     "from_high": -8.94,
+     "price": 1329.23,
+     "d1": 0.57,
+     "d5": -0.14,
+     "m1": -2.59,
+     "rsi": 42.4,
+     "vs_sma50": -2.18,
+     "vs_sma200": 15.19,
+     "from_high": -7.92,
      "spark": [
-      1410.24,
-      1430.55,
       1435.55,
       1425.55,
       1443.5,
@@ -3884,11 +3868,13 @@
       1331.11,
       1325.0,
       1315.0,
-      1314.47
+      1314.47,
+      1321.72,
+      1329.23
      ],
-     "vol_ratio": 0.69,
-     "rs5": -7.53,
-     "rs20": -7.96,
+     "vol_ratio": 0.57,
+     "rs5": -4.84,
+     "rs20": -7.84,
      "rs_state": "schwach",
      "signals": [],
      "score": 0,
@@ -3897,10 +3883,10 @@
      "forecast": "down",
      "news": [
       {
-       "t": "Eli Lilly-Aktie: Champions-Check im Monat Dezember",
-       "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSlpVYXJlbWdVMU9IRExGTUJnWl9PNUlwUjB3QnBYZnRXVF9kaFpEaTRkWm5yWnluVERrSmJHQmN0YmxrbW91OHNVa2JXZ3o1UWl4TDFaZnZQbDV5cElVU1pNamdZZkQ1T1loZzRVTnNwdnVpR0dsTTVRdXBPUnI4aHF6ZjhGLVdXV2FDWmFpeG1pdFhpdy1Z0gGcAUFVX3lxTFAyVUJRLTNTU0h0eFVaQ0cxNHFwTmxEU2JKY3FZVnhMT2w5UVNMbllGS2xyajk5X1BmOEwtRHlqYnZJM3dVYUUtQnpTQVJRd0JrckphQ0RfeWNXal91OHhpLVBLbUhFN05LUWkwVVU3SWN3MkxDQkFmcFUyNy1UQTZMQXh2bXI4SjRUWVhvdUVIN0dKTzJENlVEY0FwVw?oc=5",
-       "p": "boerse.de",
-       "d": "2026-12-18"
+       "t": "Pharma: 1.800 Menschen arbeiten am Bau von Eli-Lilly-Werk in Alzey",
+       "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd0pnYkFFOE5ZWGZXS3RzcDVKb091OXVrNEhxaVdDN2NMSkpEWEtVQThEWVpqdW1MMjZDSGJFQUotUVZMaVUtYkxOZlJxSlhTbEJwVFdsN0VHcjVtSi0tbWlVYWJ6bkVHVG9sZmhNMzdoeXdPSmxYdU9pWTRYRU5RdHljaEFCb3U2LWktY2lqQ3ExUWpLX05zMVZB?oc=5",
+       "p": "DIE ZEIT",
+       "d": "2026-12-24"
       },
       {
        "t": "Eli Lilly Aktie News: Eli Lilly am Freitagnachmittag mit Kursabschlägen",
@@ -3909,27 +3895,25 @@
        "d": "2026-12-18"
       },
       {
-       "t": "Eli Lilly: Die Aktie könnte auf 1.615 Dollar steigen",
-       "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWEtHWUdMVy1HM0g3RndVZjU3NDExZHlTNEhLanhtTF9ZdHd4MDFYbWJSMGpiWWZpZk1aLVQ3RU03ZlNDeThSSW84UWFLdmpEVjZ3VEc1WWt4RHJYaTUyZERSTW9QLU9vZ1M5dVh3aDFhMkJqdUxSUUlJY0w4a3dvMjNFcV8tQkMtbFN4LVRUS19TbGZQUWYycDBQeWJNUi1jamstenF5RFl0UElMTFE1SVpR?oc=5",
-       "p": "Onvista",
-       "d": "2026-12-21"
+       "t": "Eli Lilly-Aktie: Champions-Check im Monat Dezember",
+       "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSlpVYXJlbWdVMU9IRExGTUJnWl9PNUlwUjB3QnBYZnRXVF9kaFpEaTRkWm5yWnluVERrSmJHQmN0YmxrbW91OHNVa2JXZ3o1UWl4TDFaZnZQbDV5cElVU1pNamdZZkQ1T1loZzRVTnNwdnVpR0dsTTVRdXBPUnI4aHF6ZjhGLVdXV2FDWmFpeG1pdFhpdy1Z0gGcAUFVX3lxTFAyVUJRLTNTU0h0eFVaQ0cxNHFwTmxEU2JKY3FZVnhMT2w5UVNMbllGS2xyajk5X1BmOEwtRHlqYnZJM3dVYUUtQnpTQVJRd0JrckphQ0RfeWNXal91OHhpLVBLbUhFN05LUWkwVVU3SWN3MkxDQkFmcFUyNy1UQTZMQXh2bXI4SjRUWVhvdUVIN0dKTzJENlVEY0FwVw?oc=5",
+       "p": "boerse.de",
+       "d": "2026-12-18"
       }
      ]
     },
     {
      "symbol": "NVO",
      "name": "Novo Nordisk",
-     "price": 38.14,
-     "d1": -0.91,
-     "d5": -3.47,
-     "m1": -1.88,
-     "rsi": 38.0,
-     "vs_sma50": -4.57,
-     "vs_sma200": -9.54,
-     "from_high": -37.41,
+     "price": 39.28,
+     "d1": 1.32,
+     "d5": -0.83,
+     "m1": 0.36,
+     "rsi": 45.8,
+     "vs_sma50": -1.79,
+     "vs_sma200": -6.87,
+     "from_high": -35.54,
      "spark": [
-      41.38,
-      40.7,
       41.09,
       40.65,
       41.63,
@@ -3957,11 +3941,13 @@
       39.61,
       40.21,
       38.49,
-      38.14
+      38.14,
+      38.77,
+      39.28
      ],
-     "vol_ratio": 1.01,
-     "rs5": -7.41,
-     "rs20": -4.88,
+     "vol_ratio": 0.65,
+     "rs5": -5.5,
+     "rs20": -4.9,
      "rs_state": "schwach",
      "signals": [],
      "score": 0,
@@ -3982,27 +3968,25 @@
        "d": "2026-12-18"
       },
       {
-       "t": "Novo Nordisk A/S: Konsensus der Analysten und Kursziel | A3EU6F | DK0062498333",
-       "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbjh6UDNJVTR1VjJ3RWlTbU9mVHlURTBucnVoenBaUXV5WUhDTmROM3pnZi1kQnNjcXE5TTR2LWlwQjJER1ZlX0dBZ2VqNDYxWm1hUlhDQmFrN2NUdEs5Yy1lUUJscmI3UmdsRVJNUDc3Z3R1YnllMHlqYVR6SXZ5dGdTXzU1VC1wZWRIY1k5c3Q?oc=5",
-       "p": "MarketScreener Schweiz",
-       "d": "2026-12-18"
+       "t": "Novo Nordisk Aktie Prognose: Kursziele von 223 bis 448 Kronen – wem glauben Anleger nach der Glemway-Zulassung?",
+       "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV2FlRVhWR0FlTTRNaE5iRGNZVEtKTE9vcGE2cG42STdlZk85RnJDczduTU1hNXBER1ROSm1Hd2Nkb2xLN2JLWDluVUJuUjQ0WUdTTjdFdm5xd2JtX1Y2Z1Vjb3pvQkRFWVlmRXlMQlYyOGZseFJtZGl2c0xPUGxBMUdFRVJjTy1keXVVN1VPWXgwVzhqMVd3N3h4X2pCWm8xb3g2Q2k1aDFvZS04Z2dqbg?oc=5",
+       "p": "AktienCheck.de",
+       "d": "2026-12-22"
       }
      ]
     },
     {
      "symbol": "RHHBY",
      "name": "Roche (ADR)",
-     "price": 58.26,
-     "d1": 1.37,
-     "d5": 4.84,
-     "m1": -1.25,
-     "rsi": 50.2,
-     "vs_sma50": -1.22,
-     "vs_sma200": 7.85,
-     "from_high": -4.99,
+     "price": 59.2,
+     "d1": 0.78,
+     "d5": 6.65,
+     "m1": 0.2,
+     "rsi": 55.0,
+     "vs_sma50": 0.03,
+     "vs_sma200": 9.46,
+     "from_high": -3.46,
      "spark": [
-      61.32,
-      61.08,
       60.57,
       60.5,
       60.3,
@@ -4030,17 +4014,19 @@
       55.51,
       56.94,
       57.47,
-      58.26
+      58.26,
+      58.74,
+      59.2
      ],
-     "vol_ratio": 1.68,
-     "rs5": 0.56,
-     "rs20": -6.0,
+     "vol_ratio": 0.54,
+     "rs5": 1.62,
+     "rs20": -5.52,
      "rs_state": "schwach",
      "signals": [],
      "score": 0,
-     "trend": "seitwärts",
+     "trend": "auf",
      "group": "Gesundheit & Pharma",
-     "forecast": "down",
+     "forecast": "up",
      "news": [
       {
        "t": "Roche: Pharmakonzern investiert doch wieder in Deutschland",
@@ -4049,15 +4035,15 @@
        "d": "2026-12-21"
       },
       {
-       "t": "200 Millionen Euro fließen: Pharmariese Roche beendet Investitionsstopp in Deutschland",
-       "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdXBwNFl0VjJMdEdnTXNXY0daQ0Fsc0c3XzQ3NGdwc0pMNlFTalVNVmt3WDh2WWl1VVRmWjBBNXFJSkpwdTU2STllbE9QY1IwMU1MRDJkcEVlRzJrY0FfRWJId0NLMlhFTWZGcmQwaEFvX0w1Q253QW1DUklHNkw4SzRzWnhucTlla2w1TWdaQkg1RTVEYTdQclNqaHYtbmVlSDBvd1RlSW0?oc=5",
-       "p": "n-tv.de",
-       "d": "2026-12-21"
-      },
-      {
        "t": "Roche investiert 200 Millionen Euro in Penzberg",
        "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSGNGSmczN3Y2WkROT1RuY3VtVkljZTRkamNNUTg2TlpoM09YRUNnMDI2anFXa0UwTUtFZFFuQkNJeE0xem9RQkdMbnNfOFB1b0N3NGFuQTdfaE1YUFlVRzNXWlNrR0xvRkZPTXp0NUwzcmhkOWVVY2c3OURTYXBtQmNvajhWQ1REUndfQzNxVHRWSzJuaExCbmluUjZEM1pmQThvenBOaFFyY1R5cEpzZ2h3?oc=5",
        "p": "Deutsche Apotheker Zeitung, DAZ",
+       "d": "2026-12-21"
+      },
+      {
+       "t": "Nach Kabinettbeschluss zur Standortklausel: Roche kündigt Millioneninvest an",
+       "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRHByNXNRMkU4YkxaN1U3Nm96cTUxUGczNEd4UEFVdDdXdUJ0TDRFUUo1TDhjQndTVkJKZHM3Z2syMGNhVVU0RG5NdWlING9JLV9oMFFHOUlmeF9UcnFnSWJ0QVhpNXBjSkZ2OTFDeGJmRVpMNTdrM1pobXRyRnJ5NEhNWnItcmliYkdvcHowa1NSbGZLa253NC1idUZKQndPdlVybEZvTUUzeGtJc1ZRVkRn?oc=5",
+       "p": "transkript.de",
        "d": "2026-12-21"
       }
      ]
@@ -4065,14 +4051,14 @@
     {
      "symbol": "BAYN.DE",
      "name": "Bayer",
-     "price": 55.96,
-     "d1": 0.94,
-     "d5": 1.63,
-     "m1": 7.53,
-     "rsi": 58.7,
-     "vs_sma50": 6.82,
-     "vs_sma200": 22.37,
-     "from_high": -1.96,
+     "price": 55.84,
+     "d1": 0.72,
+     "d5": 1.42,
+     "m1": 7.3,
+     "rsi": 58.3,
+     "vs_sma50": 6.6,
+     "vs_sma200": 22.11,
+     "from_high": -2.17,
      "spark": [
       56.56,
       56.52,
@@ -4103,11 +4089,11 @@
       54.4,
       54.6,
       55.44,
-      55.96
+      55.84
      ],
-     "vol_ratio": 0.11,
-     "rs5": -2.75,
-     "rs20": 8.1,
+     "vol_ratio": 0.54,
+     "rs5": -3.36,
+     "rs20": 7.43,
      "rs_state": "fuehrend",
      "signals": [],
      "score": 0,
@@ -4116,22 +4102,22 @@
      "forecast": "up",
      "news": [
       {
-       "t": "Bayer (XTRA:BAYN) Stock Looks Discounted Against Its Sales Base",
-       "u": "https://finance.yahoo.com/markets/stocks/articles/bayer-xtra-bayn-stock-looks-181456592.html",
-       "p": "Simply Wall St.",
-       "d": "2026-12-16"
+       "t": "Neuer Anspruch: Bayer 04 wartet nicht mehr auf schwache Bayern",
+       "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcEhFQ191VnNvUHpER2dxOW5aamxTTlJ4SFpJSVRpSFFQdVpvWHJwaEtvcnlTcURUSkpHbHF2T01NcHVROTJuQUFqWFFYQU9vX2VyNW5pMDlPdUNSZk82ZERYX3BVRC1mbDdjZmZzWlp6MmFwdDZWV09GRFQ4VkF0ZlVQY0lpd3l1aE94eHlPblo1Rk54TmM1QzZ5OA?oc=5",
+       "p": "sportschau.de",
+       "d": "2026-12-21"
       },
       {
-       "t": "Bayer (XTRA:BAYN), Why Is Its Latest Update Drawing Fresh Attention?",
-       "u": "https://finance.yahoo.com/healthcare/articles/bayer-xtra-bayn-why-latest-171247010.html",
-       "p": "Simply Wall St.",
-       "d": "2026-12-16"
+       "t": "Bayer 04 Leverkusen – Eintracht Frankfurt 4:1: Fanfotos (19.12.2026)",
+       "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeDVWSEpCRW11WnU2Z0l5Y0NULW5FZnBKSG13MzVkN0dQMGdNQlgxa002dUFEbXZKa2hCcGh3NjF4RjRvVTdndXJLaFdYYkdJR3BsYWZVaUdwMklrQWVtU1dUVXlXckl0aFFzbDZRTjd1dlBPd25uaUVQckZIOXNJYldTNml0ZlJaNGs1cTB5S3c?oc=5",
+       "p": "Faszination Fankurve",
+       "d": "2026-12-22"
       },
       {
-       "t": "Bayer backs cardiovascular pipeline through €1bn Ribo deal",
-       "u": "https://www.pharmaceutical-technology.com/news/bayer-ribo-1bn-cardiovascular-partnership-sirna/",
-       "p": "Pharmaceutical Technology",
-       "d": "2026-12-16"
+       "t": "Highlights: Bayer 04 Leverkusen - Eintracht Frankfurt",
+       "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQWMteWozT3pXRjF4TlVXWHVMU1RCZjdkZzhIb0xQVkQxRHdHQ3lUNlQ2d01IdjJzejc5OUZNREVCU1hyQlVzT18weG9aVnpJVjBCQUM1VUUyNHd1RVJhZzhGMndiekRMaHc4OUpGMEhrR1VyVWVyS2E3cjJRVWxjeFVkb0J3ci0wek9xZFZzeERqZGI1UTV3NFdhRU5Ic29QdXJPY0doT0U0VVI4eUpaWkZDUFlfeVlQWnNEQkMtU1hvNjlmZDkyaXQ1YUNyUUJkTjlVYndVazljTGVkenpnbDBTWlZlazZwd0ZR?oc=5",
+       "p": "hessenschau.de",
+       "d": "2026-12-20"
       }
      ]
     }
@@ -4139,21 +4125,20 @@
   },
   {
    "name": "Edelmetalle",
-   "comment": "Edelmetalle: Tagesstimmung freundlich (Ø +1.5 %, 4 von 4 im Plus). Stärkster: Palladium (+2.7 %), schwächster: Gold (+0.3 %). Auf Monatssicht Ø -0.7 %. Tagesplus gegen den Monatstrend - Erholung oder Fehlsignal.",
+   "comment": "Edelmetalle: Tagesstimmung freundlich (Ø +2.4 %, 4 von 4 im Plus). Stärkster: Platin (+3.1 %), schwächster: Gold (+1.1 %). Auf Monatssicht Ø +6.5 %.",
    "items": [
     {
      "symbol": "GC=F",
      "name": "Gold",
-     "price": 3617.3,
-     "d1": 0.28,
-     "d5": -0.59,
-     "m1": -0.93,
-     "rsi": 40.2,
-     "vs_sma50": -6.26,
-     "vs_sma200": -15.65,
-     "from_high": -31.99,
+     "price": 3660.2,
+     "d1": 1.15,
+     "d5": -1.99,
+     "m1": 2.76,
+     "rsi": 44.0,
+     "vs_sma50": -4.93,
+     "vs_sma200": -14.5,
+     "from_high": -31.18,
      "spark": [
-      4000.5,
       3885.3,
       3886.3,
       3853.0,
@@ -4182,9 +4167,10 @@
       3677.9,
       3635.9,
       3607.3,
-      3617.3
+      3618.6,
+      3660.2
      ],
-     "vol_ratio": 0.22,
+     "vol_ratio": 0.26,
      "signals": [],
      "score": 0,
      "trend": "ab",
@@ -4204,26 +4190,25 @@
        "d": "2026-12-18"
       },
       {
-       "t": "Rohstoffe im Fokus: So bewegen sich Goldpreis & Co. am Montagabend",
-       "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbUNscW8tSXdYcHg5ZGNYNUdLSTVSLVhESi1FQmh6T1l4WUJzLVI0RXBsS0szTjZFd0syMFpsNGFHNGt1S3JveDF5cll1dDg3ZnNvSkdzRVh4TEVNbWZOdGZxdXhzUF9jS1lqcFdOcXB5QXAwZDQ0NUpBT3lYMGliWlE4RWhPeU8wRmcxbW5FYzMxb3FoMXdJeFpPMTF0emItbDhIYWVwTGlRamNObDZ0MVlxUWhPdk0?oc=5",
-       "p": "Finanzen.net",
-       "d": "2026-12-21"
+       "t": "Goldpreis, Silberpreis, Ölpreis aktuell – Rohstoffe am 23.12.2026",
+       "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORmlyeW1xWTc3UHpyd19VQWlMOWpqdHRGTVdraHdQV2ZRZGZ6ZUhoMG1qMzhQSkhMWDZuUGpfdDZ5VkxnTmtRSnE0dHhZaVVrNHowNEFzVkFBdVZlSG5aaGFHTVFEeFFQMkltV2V4MWh6NjJzaFRyTkZWYTNBazRmLVpZamZtMDh4TlVtaGxXQkhPbzNSam9jdVUyd0dzV0pEZXhkV01VN1BMMzdnRVJScnFYZVFwN0JpLXdrX0hyM3NycEdMQ2QyMldVWmUwa1Jla21Z?oc=5",
+       "p": "wallstreetONLINE",
+       "d": "2026-12-23"
       }
      ]
     },
     {
      "symbol": "SI=F",
      "name": "Silber",
-     "price": 41.5,
-     "d1": 1.28,
-     "d5": 0.29,
-     "m1": -3.82,
-     "rsi": 39.8,
-     "vs_sma50": -13.4,
-     "vs_sma200": -34.26,
-     "from_high": -63.94,
+     "price": 42.62,
+     "d1": 2.8,
+     "d5": -1.62,
+     "m1": 4.56,
+     "rsi": 44.1,
+     "vs_sma50": -10.57,
+     "vs_sma200": -32.26,
+     "from_high": -62.96,
      "spark": [
-      51.88,
       49.97,
       49.03,
       46.78,
@@ -4252,14 +4237,17 @@
       42.75,
       41.92,
       40.98,
-      41.5
+      41.46,
+      42.62
      ],
-     "vol_ratio": 3.42,
-     "signals": [],
-     "score": 0,
+     "vol_ratio": 4.13,
+     "signals": [
+      "Volumen 4.1x über Schnitt bei +2.8 % - Bewegung mit Überzeugung",
+      "Starke Tagesbewegung +2.8 %"
+     ],
+     "score": 13.9,
      "trend": "ab",
      "group": "Edelmetalle",
-     "forecast": "down",
      "news": [
       {
        "t": "So entwickeln sich Silberpreis, Erdgaspreis & Co. am Montagvormittag am Rohstoffmarkt",
@@ -4268,32 +4256,31 @@
        "d": "2026-12-21"
       },
       {
-       "t": "Silberpreis: Sechstes Defizit in Folge, Kurs minus 43 % – warum bleibt der Knappheitsbonus aus?",
-       "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM0dqQ19Sa21EQnlzRlh2Yl9SaWR5cjg5RkJZajl1QVdnZHA0bllPRWFWZS1SNkFNdTNhMW9saVJFMVRtSFRhLTdabWVOTzFnT1JyRWJvUWlxRzVyS2VsTFBORWo2QzFBMG43Unp6U3BhakNmejg4Z2tkUTVkTGJ1WDFUUWZpSEFfZ09PSWotTm1nUzNhbEhhUUd0cThybmI5TXpSeUlR?oc=5",
-       "p": "AktienCheck.de",
-       "d": "2026-12-22"
+       "t": "Goldpreis, Silberpreis, Ölpreis aktuell – Rohstoffe am 23.12.2026",
+       "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORmlyeW1xWTc3UHpyd19VQWlMOWpqdHRGTVdraHdQV2ZRZGZ6ZUhoMG1qMzhQSkhMWDZuUGpfdDZ5VkxnTmtRSnE0dHhZaVVrNHowNEFzVkFBdVZlSG5aaGFHTVFEeFFQMkltV2V4MWh6NjJzaFRyTkZWYTNBazRmLVpZamZtMDh4TlVtaGxXQkhPbzNSam9jdVUyd0dzV0pEZXhkV01VN1BMMzdnRVJScnFYZVFwN0JpLXdrX0hyM3NycEdMQ2QyMldVWmUwa1Jla21Z?oc=5",
+       "p": "wallstreetONLINE",
+       "d": "2026-12-23"
       },
       {
-       "t": "Goldpreis, Silberpreis, Ölpreis aktuell – Rohstoffe am 18.12.2026",
-       "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdDd1ZXpMRWNBaWt1cVhMWF9aRUwxSEtFaHBkVTBGb1pJU1RBSm1JdldpVW1DMXgwdHZBY1h1clhiV2N4dnRPZUxLdEhUY2NMeW50X1o2R0ZzdVlla2RXMWZ3UDZwcEl2RmJ0RDdHcFlIUFVhdVd5QTltelBPeVJyeWhDcEVtTWlkQVZzdTJOWEpjQTZrYjZSYzBIVHVWVC1EcVFzZWZaakQ5YXVEZ005WEUxVDl6MndNTkpBMGdERFRPLXhCNGoxeG1hQ28zU1JxZ2s0?oc=5",
-       "p": "wallstreetONLINE",
-       "d": "2026-12-18"
+       "t": "Silberpreis: 87 Unzen Silber für eine Unze Gold, vor einem Jahr waren es 66 – was sagt das Verhältnis?",
+       "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbDFPVHBOOURWa1BQcFRIZGJmMzJPN0RPVTc5cDNqdXZ3Tzl0OEczam1WNmJrMk10bmVvWkxSeEZxaG5HblRzRFNHTEtTWE04N0pmOEZ3WFozdVYyV0xEMWtBOXdRUmJGRGN1bEg0bWp6Qmh4eEpUaUNaVVNKd09sOHBaSE5pMDg?oc=5",
+       "p": "AktienCheck.de",
+       "d": "2026-12-23"
       }
      ]
     },
     {
      "symbol": "PL=F",
      "name": "Platin",
-     "price": 1325.5,
-     "d1": 1.65,
-     "d5": 5.3,
-     "m1": 0.17,
-     "rsi": 46.7,
-     "vs_sma50": -6.9,
-     "vs_sma200": -23.21,
-     "from_high": -53.53,
+     "price": 1385.7,
+     "d1": 3.11,
+     "d5": 4.99,
+     "m1": 10.09,
+     "rsi": 54.6,
+     "vs_sma50": -2.41,
+     "vs_sma200": -19.53,
+     "from_high": -51.42,
      "spark": [
-      1539.0,
       1518.1,
       1488.5,
       1448.0,
@@ -4322,13 +4309,15 @@
       1321.1,
       1316.2,
       1304.0,
-      1325.5
+      1343.9,
+      1385.7
      ],
-     "signals": [],
-     "score": 0,
+     "signals": [
+      "Starke Tagesbewegung +3.1 %"
+     ],
+     "score": 3.1,
      "trend": "ab",
      "group": "Edelmetalle",
-     "forecast": "down",
      "news": [
       {
        "t": "Rohstoffe KW 51: Die größten Gewinner und Verlierer bei Gold, Öl & Co.",
@@ -4343,26 +4332,25 @@
        "d": "2026-12-18"
       },
       {
-       "t": "Rohstoffe im Fokus: So bewegen sich Goldpreis & Co. am Montagabend",
-       "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbUNscW8tSXdYcHg5ZGNYNUdLSTVSLVhESi1FQmh6T1l4WUJzLVI0RXBsS0szTjZFd0syMFpsNGFHNGt1S3JveDF5cll1dDg3ZnNvSkdzRVh4TEVNbWZOdGZxdXhzUF9jS1lqcFdOcXB5QXAwZDQ0NUpBT3lYMGliWlE4RWhPeU8wRmcxbW5FYzMxb3FoMXdJeFpPMTF0emItbDhIYWVwTGlRamNObDZ0MVlxUWhPdk0?oc=5",
+       "t": "Silberpreis, Goldpreis & Co. aktuell: So steht es am Mittwochmittag um die Kurse der Rohstoffe",
+       "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ2MyWFA3MDF6ZjZzdV9fY2trdmRFZ01ZUmhOV3pLa3NwYmpsLXdaRXF5WnZ2cVNXMXpKVWF3LVRhQXVrcXZJYWNkVnNZS3ZhWmJ2MDJSdENNTzFZSldGaUJFelNiWTdoWXVRenFDeXRoSTMzbVVSU0lLaW9nLS1leGhDTWtjUTI3TjFWQ0dCZ1hSLUdRczVjRzJiQlY0YWFaTWY5cXdvRjZaMVNBczhWRHZnSG5aNVdMaGtJRl9xc3Y2Y1FIcGxhUUFySXZKMEFuRmtuc0NxRnVDSUU?oc=5",
        "p": "Finanzen.net",
-       "d": "2026-12-21"
+       "d": "2026-12-23"
       }
      ]
     },
     {
      "symbol": "PA=F",
      "name": "Palladium",
-     "price": 910.0,
-     "d1": 2.71,
-     "d5": 6.35,
-     "m1": 1.65,
-     "rsi": 47.5,
-     "vs_sma50": -5.84,
-     "vs_sma200": -27.66,
-     "from_high": -58.06,
+     "price": 932.0,
+     "d1": 2.69,
+     "d5": 2.06,
+     "m1": 8.62,
+     "rsi": 51.3,
+     "vs_sma50": -3.25,
+     "vs_sma200": -25.71,
+     "from_high": -57.05,
      "spark": [
-      1043.7,
       989.7,
       1006.0,
       971.8,
@@ -4391,17 +4379,17 @@
       908.1,
       903.9,
       886.0,
-      910.0
+      907.6,
+      932.0
      ],
-     "vol_ratio": 6.04,
+     "vol_ratio": 5.82,
      "signals": [
-      "Volumen 6.0x über Schnitt bei +2.7 % - Bewegung mit Überzeugung",
+      "Volumen 5.8x über Schnitt bei +2.7 % - Bewegung mit Überzeugung",
       "Starke Tagesbewegung +2.7 %"
      ],
-     "score": 15.7,
+     "score": 15.5,
      "trend": "ab",
      "group": "Edelmetalle",
-     "forecast": "down",
      "news": [
       {
        "t": "Palladiumpreis: 927 Dollar, minus 44 % seit Jahresbeginn – warum fällt das Katalysatormetall härter als Platin?",
@@ -4410,16 +4398,16 @@
        "d": "2026-12-21"
       },
       {
-       "t": "So entwickeln sich Silberpreis, Erdgaspreis & Co. am Montagvormittag am Rohstoffmarkt",
-       "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd0pzQ1Nkbk13dXhOWmo2V2I3YXNCWHIxNzR6dml5TnRxaktHN0FPaVV1X0pyc3BWdG9tcnBlSlNQSlpRck9UckdmVEIwenpLQ2dZbXBuamlPZmdtdmItZThPQ3Y4eWljTlpYeUtyYlNaUEpqaFN3WXd3VFNoU3BXQ2VBRWtWUmJjNnktYllna2sxZThnUlVNLUxIOFU1eDdwNHJkSVhDUjU1Sl9xMGQzam9GczA4ZUZiYjAzbmdWNXNPd1R6NURVRkdyY3UyTnJr?oc=5",
+       "t": "Rohstoffe im Fokus: So bewegen sich Goldpreis & Co. am Freitagmittag",
+       "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeGtWSFBmSmdGRVdRUnh4clltYXJsTzVzLUc0ckR2WE5YbmdQS2pQQVVzS3Q1NGwtNy1EdnlqTXBSN3BuR0FXaTQ1NWh5MjM1bzc1RFJqYzltel84SjhxalFFdk1mN2FkVy1nX0FaT0FPajdydVB5MW1PWEdoWFZQMndtMkUyazBxSTJZSzREb3NZR290QWhlaGZWU09KQ2RTVnZsVGQ5N19FWnNxR1l6a1lGT1FxNGk4TVE?oc=5",
        "p": "Finanzen.net",
-       "d": "2026-12-21"
+       "d": "2026-12-18"
       },
       {
-       "t": "Goldpreis, Silberpreis, Ölpreis aktuell – Rohstoffe am 18.12.2026",
-       "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdDd1ZXpMRWNBaWt1cVhMWF9aRUwxSEtFaHBkVTBGb1pJU1RBSm1JdldpVW1DMXgwdHZBY1h1clhiV2N4dnRPZUxLdEhUY2NMeW50X1o2R0ZzdVlla2RXMWZ3UDZwcEl2RmJ0RDdHcFlIUFVhdVd5QTltelBPeVJyeWhDcEVtTWlkQVZzdTJOWEpjQTZrYjZSYzBIVHVWVC1EcVFzZWZaakQ5YXVEZ005WEUxVDl6MndNTkpBMGdERFRPLXhCNGoxeG1hQ28zU1JxZ2s0?oc=5",
+       "t": "Goldpreis, Silberpreis, Ölpreis aktuell – Rohstoffe am 23.12.2026",
+       "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORmlyeW1xWTc3UHpyd19VQWlMOWpqdHRGTVdraHdQV2ZRZGZ6ZUhoMG1qMzhQSkhMWDZuUGpfdDZ5VkxnTmtRSnE0dHhZaVVrNHowNEFzVkFBdVZlSG5aaGFHTVFEeFFQMkltV2V4MWh6NjJzaFRyTkZWYTNBazRmLVpZamZtMDh4TlVtaGxXQkhPbzNSam9jdVUyd0dzV0pEZXhkV01VN1BMMzdnRVJScnFYZVFwN0JpLXdrX0hyM3NycEdMQ2QyMldVWmUwa1Jla21Z?oc=5",
        "p": "wallstreetONLINE",
-       "d": "2026-12-18"
+       "d": "2026-12-23"
       }
      ]
     }
@@ -4427,21 +4415,20 @@
   },
   {
    "name": "Industriemetalle",
-   "comment": "Industriemetalle: Tagesstimmung schwach (Ø -0.8 %, 2 von 4 im Plus). Stärkster: Kupfer (+1.3 %), schwächster: Aluminium (-4.8 %). Auf Monatssicht Ø -1.7 %.",
+   "comment": "Industriemetalle: Tagesstimmung unentschlossen (Ø +0.4 %, 3 von 4 im Plus). Stärkster: Kupfer (+1.9 %), schwächster: Aluminium (-2.8 %). Auf Monatssicht Ø -0.6 %. Tagesplus gegen den Monatstrend - Erholung oder Fehlsignal.",
    "items": [
     {
      "symbol": "HG=F",
      "name": "Kupfer",
-     "price": 5.46,
-     "d1": 1.27,
-     "d5": 4.49,
-     "m1": -3.02,
-     "rsi": 44.2,
-     "vs_sma50": -7.92,
-     "vs_sma200": -11.7,
-     "from_high": -19.79,
+     "price": 5.51,
+     "d1": 1.89,
+     "d5": 1.88,
+     "m1": 2.81,
+     "rsi": 47.4,
+     "vs_sma50": -6.62,
+     "vs_sma200": -10.76,
+     "from_high": -18.97,
      "spark": [
-      6.27,
       6.18,
       6.08,
       6.0,
@@ -4470,14 +4457,23 @@
       5.38,
       5.42,
       5.39,
-      5.46
+      5.41,
+      5.51
      ],
-     "vol_ratio": 3.4,
-     "signals": [],
-     "score": 0,
+     "vol_ratio": 3.57,
+     "signals": [
+      "Volumen 3.6x über Schnitt bei +1.9 % - Bewegung mit Überzeugung"
+     ],
+     "score": 10.6,
      "trend": "ab",
      "group": "Industriemetalle",
      "news": [
+      {
+       "t": "Kupferpreis aktuell: Vergleich zwischen Euro und US-Dollar",
+       "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ24tQVJrWWVJR0lTMHVWSlZiOWczMUVEQUNxenhhMGhBMGJ2VkxTZ2N4d2hpN3dIUFZaOFVNaXYzdFRxZl80bUt4TmxJSkxTOUE5a01DTmZ2Q1A0UVFrYk5IUDJTVmUwQVZ5TllwcTBBUnZsY0lodVNjMmFVZUtJcGVtM1lFNTJaaVJuZGhLak9UdDFKeUlTdG90Ym5iRlhtMTFKcHZuZ0pzU2s?oc=5",
+       "p": "Produktion Online",
+       "d": "2026-12-21"
+      },
       {
        "t": "Kupferpreis und Ölpreis: Beide steigen bis zu 3,7 % – Risikoappetit oder Angstprämie?",
        "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ3RZblZza1lFaVdvY3FqWEx4b2VINEE3UGs3SmJXZEQ4QlVDSTdLWVhZRzRwcUpsdEZpVVNXSGRwOVJuYXdVVk1OTmJiS1lxdGY1TWJrcVh6Z0JDZV9KQUdUVmMta1dZc2tOaTFfcFhxRE1HUzd5WmduR3dzZGd2X0o3QWRndW04SUtnaXJHUmlGT05Nbi1OcVZXVG5pWnZRRUQ3dlF3?oc=5",
@@ -4489,28 +4485,21 @@
        "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVklndDh3OXVwWkFGbkxUYkpWdGZPNmwyNmtjcTBHR2ZsYTJreXBKNUNCRWpjOXMzX3pyVkxEUlBaZTFMb1VvejJJb0o0NWZXZExkTnc5dkNHUXJoQ0ZpSUZfWl9JQ2ZlU2QyeHJWcmlKTzhTaE8zeXJURm1TMHZFWWlVMzRYc3dXNUptc2drODhzVlBiYnJF?oc=5",
        "p": "LYNX Online Broker",
        "d": "2026-12-18"
-      },
-      {
-       "t": "Kupferpreis: Erwartungen und Chancen für 2027",
-       "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wWXp3TDB1MWdpN1AwdmplVE9TMGFVOTE3OFRUcVhHS1pLSWtDY2hUc0k0UWo4ZG5WNmllUTlqeWxVemg3Vmx5TjdOdnpiMEoxWExsaG9zeU9EcEVqNEJkM205NWYtQQ?oc=5",
-       "p": "TradingView",
-       "d": "2026-12-22"
       }
      ]
     },
     {
      "symbol": "ALI=F",
      "name": "Aluminium",
-     "price": 2714.75,
-     "d1": -4.84,
-     "d5": -6.37,
-     "m1": -6.31,
-     "rsi": 27.4,
-     "vs_sma50": -10.59,
-     "vs_sma200": -19.83,
-     "from_high": -35.29,
+     "price": 2678.0,
+     "d1": -2.84,
+     "d5": -8.37,
+     "m1": -6.77,
+     "rsi": 25.3,
+     "vs_sma50": -11.58,
+     "vs_sma200": -20.84,
+     "from_high": -36.16,
      "spark": [
-      3228.0,
       3160.25,
       3133.25,
       3124.5,
@@ -4539,16 +4528,16 @@
       2929.0,
       2892.75,
       2852.75,
-      2714.75
+      2756.25,
+      2678.0
      ],
      "signals": [
-      "RSI 27: überverkauft - mögliche Gegenbewegung",
-      "Starke Tagesbewegung -4.8 %"
+      "RSI 25: überverkauft - mögliche Gegenbewegung",
+      "Starke Tagesbewegung -2.8 %"
      ],
-     "score": 47.4,
+     "score": 47.6,
      "trend": "ab",
      "group": "Industriemetalle",
-     "forecast": "down",
      "news": [
       {
        "t": "Aluminiumpreis: LME-Lager nahe Tiefstand seit 1990 – reicht das dünne Polster?",
@@ -4557,10 +4546,10 @@
        "d": "2026-12-21"
       },
       {
-       "t": "Rohstoffe im Fokus: So bewegen sich Goldpreis & Co. am Montagabend",
-       "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbUNscW8tSXdYcHg5ZGNYNUdLSTVSLVhESi1FQmh6T1l4WUJzLVI0RXBsS0szTjZFd0syMFpsNGFHNGt1S3JveDF5cll1dDg3ZnNvSkdzRVh4TEVNbWZOdGZxdXhzUF9jS1lqcFdOcXB5QXAwZDQ0NUpBT3lYMGliWlE4RWhPeU8wRmcxbW5FYzMxb3FoMXdJeFpPMTF0emItbDhIYWVwTGlRamNObDZ0MVlxUWhPdk0?oc=5",
+       "t": "Rohstoffe KW 51: Die größten Gewinner und Verlierer bei Gold, Öl & Co.",
+       "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZTJYdldRcUFQOXA3ZnRJTGxXZHB2VjNDcFBQcEtEZF90ME1tRDRPYXVjUmlqMVhkdmF6N3NQWU90NnJUdl9NM3JrRkluZGQ3NFpacUd2dzdMMHE0YzlJMWtwYzh5MHFIWnAxME00Tk5OeFBmclFiaEx5YkRVbDFxMGQ5LUpvbm0yam95QXlDTkJuWUkyam5hdWZwMnhQZm9VLTJrQzZRNzAwY1p1MDNvalJWbFVtWjFWTjhtUkZ0cFZoMGk2TDA2TVhSVTVEZGtRS19EQkh6QWFha2l1Q0hhWjBYdkViaTQ?oc=5",
        "p": "Finanzen.net",
-       "d": "2026-12-21"
+       "d": "2026-12-20"
       },
       {
        "t": "Pressemitteilung zum Rohstoffpreisindex für November 2026",
@@ -4573,17 +4562,15 @@
     {
      "symbol": "COPX",
      "name": "Kupferminen (ETF)",
-     "price": 60.88,
-     "d1": -0.18,
-     "d5": 3.89,
-     "m1": 2.7,
-     "rsi": 42.6,
-     "vs_sma50": -11.16,
-     "vs_sma200": -23.23,
-     "from_high": -36.88,
+     "price": 61.19,
+     "d1": 1.54,
+     "d5": 4.06,
+     "m1": 1.73,
+     "rsi": 44.2,
+     "vs_sma50": -9.43,
+     "vs_sma200": -22.62,
+     "from_high": -36.56,
      "spark": [
-      75.25,
-      72.87,
       73.42,
       71.01,
       69.23,
@@ -4611,23 +4598,19 @@
       58.8,
       61.39,
       60.99,
-      60.88
+      60.88,
+      60.26,
+      61.19
      ],
-     "vol_ratio": 0.44,
-     "rs5": -0.36,
-     "rs20": 1.94,
+     "vol_ratio": 0.62,
+     "rs5": -0.84,
+     "rs20": 3.71,
      "rs_state": "neutral",
      "signals": [],
      "score": 0,
      "trend": "ab",
      "group": "Industriemetalle",
      "news": [
-      {
-       "t": "ISHARES COPPER MINERS ETF Kurs | A3ECC3 | IE00063FT9K6",
-       "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55eV9PS3ZicTFNSmtwc0JaaXBKRFNIbWpBZDY2S25nVXdsV3VOdXJPM3Vtb0Z6OFBtSjN6R0NFcWplaDZwVkhlRHZ1dHgzZEZ5OGpHaWxTSmd5SHRPVXNQUHIwQzQ1TmFjX2tyNFhYbnY4TDhYNXc?oc=5",
-       "p": "Finanzen.net",
-       "d": "2026-12-17"
-      },
       {
        "t": "Investieren in Kupfer-Aktien 2027",
        "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVklndDh3OXVwWkFGbkxUYkpWdGZPNmwyNmtjcTBHR2ZsYTJreXBKNUNCRWpjOXMzX3pyVkxEUlBaZTFMb1VvejJJb0o0NWZXZExkTnc5dkNHUXJoQ0ZpSUZfWl9JQ2ZlU2QyeHJWcmlKTzhTaE8zeXJURm1TMHZFWWlVMzRYc3dXNUptc2drODhzVlBiYnJF?oc=5",
@@ -4639,17 +4622,15 @@
     {
      "symbol": "XLB",
      "name": "Materialien (US, ETF)",
-     "price": 48.85,
-     "d1": 0.6,
-     "d5": 0.31,
-     "m1": -0.34,
-     "rsi": 43.3,
-     "vs_sma50": -3.6,
-     "vs_sma200": -3.02,
-     "from_high": -8.62,
+     "price": 49.31,
+     "d1": 0.86,
+     "d5": 3.71,
+     "m1": -0.37,
+     "rsi": 46.7,
+     "vs_sma50": -2.69,
+     "vs_sma200": -2.11,
+     "from_high": -7.76,
      "spark": [
-      52.51,
-      52.42,
       52.59,
       51.91,
       51.8,
@@ -4677,11 +4658,13 @@
       47.55,
       48.07,
       48.56,
-      48.85
+      48.85,
+      48.89,
+      49.31
      ],
-     "vol_ratio": 0.82,
-     "rs5": -3.79,
-     "rs20": -3.89,
+     "vol_ratio": 0.54,
+     "rs5": -1.18,
+     "rs20": -3.29,
      "rs_state": "schwach",
      "signals": [],
      "score": 0,
@@ -4701,22 +4684,20 @@
   },
   {
    "name": "Halbleiter",
-   "comment": "Halbleiter: Tagesstimmung unentschlossen (Ø -0.2 %, 3 von 8 im Plus). Stärkster: Broadcom (+2.4 %), schwächster: ASML (-1.8 %). Auf Monatssicht Ø +8.1 %. Tagesminus im intakten Monatstrend - womöglich Gewinnmitnahmen.",
+   "comment": "Halbleiter: Tagesstimmung freundlich (Ø +1.4 %, 7 von 8 im Plus). Stärkster: Broadcom (+2.8 %), schwächster: Micron (-0.4 %). Auf Monatssicht Ø +6.6 %.",
    "items": [
     {
      "symbol": "SMH",
      "name": "Halbleiter (ETF)",
-     "price": 465.93,
-     "d1": -0.73,
-     "d5": 12.6,
-     "m1": 4.4,
-     "rsi": 53.0,
-     "vs_sma50": -3.68,
-     "vs_sma200": -11.62,
-     "from_high": -30.16,
+     "price": 451.68,
+     "d1": 1.76,
+     "d5": 4.76,
+     "m1": -1.59,
+     "rsi": 49.7,
+     "vs_sma50": -5.53,
+     "vs_sma200": -14.41,
+     "from_high": -32.3,
      "spark": [
-      486.12,
-      482.35,
       505.62,
       500.41,
       485.47,
@@ -4744,30 +4725,30 @@
       431.15,
       467.04,
       469.37,
-      465.93
+      465.93,
+      443.85,
+      451.68
      ],
-     "vol_ratio": 0.89,
-     "rs5": 8.0,
-     "rs20": 10.15,
-     "rs_state": "frueh_rein",
-     "signals": [
-      "Frühsignal: relative Stärke dreht nach oben (+8.0 % in 5 Tagen), Kurs noch nicht bestätigt"
-     ],
-     "score": 10,
+     "vol_ratio": 0.66,
+     "rs5": -0.17,
+     "rs20": 3.57,
+     "rs_state": "fuehrend",
+     "signals": [],
+     "score": 0,
      "trend": "ab",
      "group": "Halbleiter",
      "news": [
       {
-       "t": "VANECK SEMICONDUCTOR ETF Kurs | A2QC5J | IE00BMC38736",
-       "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hNHduOTBfVzF4akhTU19yM0lQS0xLUUZOMjF0Y2xuajF6TDFiUTdMQlBWcHF3VDMwV1RIUW8xQ005VW5QNHg1cXR3VTBiRXVFdG9KNUxZdW9VSHBMdW1XV0tBbGNJQWs3VHg0aHNnTndVQ0Vw?oc=5",
-       "p": "Finanzen.net",
-       "d": "2026-12-17"
+       "t": "VanEck Semiconductor UCITS ETF | IE00BMC38736 | A2QC5J",
+       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hd0hVQlRmWmRIRkFzYTNGWFZEREhYV1BodUFDWDgzLW9Pd3Vud1dHQldrbktqNkRFampWMXRnUEtHZUtZUllLbHJRU3k0dlNvcVROb2NCSjU3dTls?oc=5",
+       "p": "extraETF",
+       "d": "2026-12-21"
       },
       {
-       "t": "VanEck China Semiconductor UCITS ETF | IE000TS4B6Y3 | A42PRR",
-       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LUkIyQXctMDFCVl92bk0zeXRxLVZpUHhxOGF6LUNObkMzTXl0WlVrWVhXSVRRTEd6T3JVbG1SLWV0QjBvNDhDbU9TQTFlSE1Pd0VNcnJZVERUMllS?oc=5",
-       "p": "extraETF",
-       "d": "2026-12-18"
+       "t": "AMUNDI MSCI SEMICONDUCTORS ETF Kurs | LYX018 | LU1900066033",
+       "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlYXV5LUg5dGh0MGFqd3dDQV9mM1diYk1XNF9oa19yaEdWaGhiT3ZiRVc4TFlrNk1ZTVJCai0yNnowclFRdDJKSUFPU0hzaHN3cVc0VlNnREZUVE9DUW1XTWhfLUdTaUpkRjZYdWx3YzVjVkhna2ZEZkx5RHA?oc=5",
+       "p": "Finanzen.net",
+       "d": "2026-12-21"
       },
       {
        "t": "Hanwha startet zwei Korea-ETFs für Rüstung und Industrie",
@@ -4780,17 +4761,15 @@
     {
      "symbol": "SOXX",
      "name": "Halbleiter US (ETF)",
-     "price": 147.52,
-     "d1": -0.82,
-     "d5": 14.21,
-     "m1": 7.1,
-     "rsi": 54.6,
-     "vs_sma50": -0.65,
-     "vs_sma200": -9.28,
-     "from_high": -32.29,
+     "price": 143.13,
+     "d1": 1.79,
+     "d5": 4.6,
+     "m1": 2.23,
+     "rsi": 51.4,
+     "vs_sma50": -2.58,
+     "vs_sma200": -12.14,
+     "from_high": -34.3,
      "spark": [
-      146.54,
-      146.37,
       155.16,
       154.75,
       149.07,
@@ -4818,24 +4797,24 @@
       136.84,
       148.78,
       148.74,
-      147.52
+      147.52,
+      140.61,
+      143.13
      ],
-     "vol_ratio": 1.17,
-     "rs5": 9.55,
-     "rs20": 12.94,
-     "rs_state": "frueh_rein",
-     "signals": [
-      "Frühsignal: relative Stärke dreht nach oben (+9.5 % in 5 Tagen), Kurs noch nicht bestätigt"
-     ],
-     "score": 10,
+     "vol_ratio": 0.47,
+     "rs5": -0.33,
+     "rs20": 8.77,
+     "rs_state": "fuehrend",
+     "signals": [],
+     "score": 0,
      "trend": "ab",
      "group": "Halbleiter",
      "news": [
       {
-       "t": "VANECK SEMICONDUCTOR ETF Kurs | A2QC5J | IE00BMC38736",
-       "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hNHduOTBfVzF4akhTU19yM0lQS0xLUUZOMjF0Y2xuajF6TDFiUTdMQlBWcHF3VDMwV1RIUW8xQ005VW5QNHg1cXR3VTBiRXVFdG9KNUxZdW9VSHBMdW1XV0tBbGNJQWs3VHg0aHNnTndVQ0Vw?oc=5",
+       "t": "AMUNDI MSCI SEMICONDUCTORS ETF Kurs | LYX018 | LU1900066033",
+       "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlYXV5LUg5dGh0MGFqd3dDQV9mM1diYk1XNF9oa19yaEdWaGhiT3ZiRVc4TFlrNk1ZTVJCai0yNnowclFRdDJKSUFPU0hzaHN3cVc0VlNnREZUVE9DUW1XTWhfLUdTaUpkRjZYdWx3YzVjVkhna2ZEZkx5RHA?oc=5",
        "p": "Finanzen.net",
-       "d": "2026-12-17"
+       "d": "2026-12-21"
       },
       {
        "t": "Hanwha startet zwei Korea-ETFs für Rüstung und Industrie",
@@ -4844,27 +4823,25 @@
        "d": "2026-12-17"
       },
       {
-       "t": "Neue US-Exportbeschränkungen für Halbleiter belasten globale Märkte",
-       "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOF94SjdVWU9KOEdUcFNYQURhY2lhMDA0aGJETnBsNmxlX3VzSV9nR21rUnBwWC1nZEJwT3hQZE9ibG5zdzBzc01jM3hDSUZxZENQN0JEaWNzaVFBemxUN2NEcWdjMUNXdHlYeUdKaDZjVkc3WmhnbFIySEVOQkxIYkFzd2E3Nkt1YnktZlRpbVpwdjdrOGc?oc=5",
-       "p": "aktien.news",
-       "d": "2026-12-22"
+       "t": "VanEck Semiconductor UCITS ETF | IE00BMC38736 | A2QC5J",
+       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hd0hVQlRmWmRIRkFzYTNGWFZEREhYV1BodUFDWDgzLW9Pd3Vud1dHQldrbktqNkRFampWMXRnUEtHZUtZUllLbHJRU3k0dlNvcVROb2NCSjU3dTls?oc=5",
+       "p": "extraETF",
+       "d": "2026-12-21"
       }
      ]
     },
     {
      "symbol": "TSM",
      "name": "TSMC",
-     "price": 358.04,
-     "d1": 0.84,
-     "d5": 10.78,
-     "m1": 2.01,
-     "rsi": 50.6,
-     "vs_sma50": -5.9,
-     "vs_sma200": -10.43,
-     "from_high": -26.07,
+     "price": 349.85,
+     "d1": 0.8,
+     "d5": 4.93,
+     "m1": -3.48,
+     "rsi": 48.0,
+     "vs_sma50": -7.12,
+     "vs_sma200": -12.48,
+     "from_high": -27.76,
      "spark": [
-      387.41,
-      395.25,
       412.07,
       404.23,
       397.49,
@@ -4892,16 +4869,16 @@
       333.4,
       357.07,
       355.06,
-      358.04
+      358.04,
+      347.09,
+      349.85
      ],
-     "vol_ratio": 0.68,
-     "rs5": 6.25,
-     "rs20": 6.3,
-     "rs_state": "frueh_rein",
-     "signals": [
-      "Frühsignal: relative Stärke dreht nach oben (+6.3 % in 5 Tagen), Kurs noch nicht bestätigt"
-     ],
-     "score": 10,
+     "vol_ratio": 0.57,
+     "rs5": -0.01,
+     "rs20": -1.92,
+     "rs_state": "neutral",
+     "signals": [],
+     "score": 0,
      "trend": "ab",
      "group": "Halbleiter",
      "news": [
@@ -4912,15 +4889,15 @@
        "d": "2026-12-18"
       },
       {
-       "t": "TSMC investiert weitere Milliarden in US-Chipproduktion",
-       "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzNCTGhfdVBhUDJrR2hWS0wzb0JDbGNJaWZXdHRrSnFFR21vLS1ZdEdQZnYwS3ZXN1hlUVZNVTFBQmQxc1E3bk1yVFhqRzR2ZkloMHVNaktNOFphOUluaXlhbU85M1E3b1NpZHBjNlpHWmlsZU9lTy1rS0VhRE5mRVZPRG9BaHBDTEdJdElkN1dGRXVrX2c?oc=5",
-       "p": "ECOreporter.de",
-       "d": "2026-12-17"
+       "t": "TSMC Aktie: Gewinn steckt die 2-Nanometer-Kosten weg",
+       "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdE1UZTgzbkhlZ0txMll3R2E4RzRZclJSRzM1a0RtYzVUTFpzNlpsQUxCc3Frc2FTN01kaVVEaDI4elBNeHI1ZEZjYnNMVzVIWXFucXh1akZaRTR0ZUtSOGk3OXpBWXMzLTBzRTNpdXZPUk1NSHBrTlprdm9QVlU3MnBmNjRNMldy?oc=5",
+       "p": "Finanztrends",
+       "d": "2026-12-21"
       },
       {
-       "t": "TSMC-Aktie: Startet jetzt die große Aufholjagd?",
-       "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QZ2ZtY0MxOU84Z3kxMi1jdnVBeVFuRFVxMUZUcGtpWmhCM0ZXMjhFektncElFSVcyRWVzX19vUTF6OVBpT2pJM0NmT1FURXpPdmt3a2YyVk00VEprSUhtRXpjZVU4Y0NwWHpoOEhKd1RmQWlIRE54RE5yTHNmUQ?oc=5",
-       "p": "sharedeals.de",
+       "t": "TSMC baut 2-Nanometer-Fabrik in Texas, voller Betrieb ab 2032",
+       "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYSGpQXzlXeUdxZ1NuckJKT3RYanRpU1Z3VjlkclRKSUZJY1A5clV1V2JwMHVIZGY4UjkyVDdDNnVIZ3d5S2l6NGJHTWVoRlBMdnUyRlhDNnZtMzcyWjVqQm55SG1Fdw?oc=5",
+       "p": "www.blogspan.net",
        "d": "2026-12-17"
       }
      ]
@@ -4928,17 +4905,15 @@
     {
      "symbol": "AMD",
      "name": "AMD",
-     "price": 504.94,
-     "d1": -1.54,
-     "d5": 23.61,
-     "m1": 3.22,
-     "rsi": 56.2,
-     "vs_sma50": 2.64,
-     "vs_sma200": 11.24,
-     "from_high": -22.25,
+     "price": 487.62,
+     "d1": 2.52,
+     "d5": 7.3,
+     "m1": 7.53,
+     "rsi": 53.1,
+     "vs_sma50": 0.08,
+     "vs_sma200": 6.77,
+     "from_high": -24.91,
      "spark": [
-      508.58,
-      515.21,
       552.9,
       585.3,
       534.06,
@@ -4966,14 +4941,18 @@
       454.45,
       507.18,
       512.84,
-      504.94
+      504.94,
+      475.64,
+      487.62
      ],
-     "vol_ratio": 0.82,
-     "rs5": 18.56,
-     "rs20": 12.23,
+     "vol_ratio": 0.55,
+     "rs5": 2.25,
+     "rs20": 15.15,
      "rs_state": "fuehrend",
-     "signals": [],
-     "score": 0,
+     "signals": [
+      "Starke Tagesbewegung +2.5 %"
+     ],
+     "score": 2.5,
      "trend": "auf",
      "group": "Halbleiter",
      "forecast": "up",
@@ -4985,33 +4964,31 @@
        "d": "2026-12-20"
       },
       {
+       "t": "AMD Aktie • 863186 • US0079031078",
+       "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RYmFURnFGUHlFbFJlcUNTSlVXY2NNbVpGSl9CN3BUWWdocGZYRHJORFFwYVFYcU13ejNkQ2xFMHFSVTA4WVpNRXpBLXByZWVvZlh2RWdza3hyWXJSYkRvb3ZR?oc=5",
+       "p": "Onvista",
+       "d": "2026-12-24"
+      },
+      {
        "t": "AMD-Aktie im Aufwind: Jetzt wartet die entscheidende Kurshürde",
        "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcU9FWnRmclBjMjJDR0ZLRk9GbzdOUV9xU0p0OHI1MnFxOXNvU0MwUG5SUWJrQm5qV3ptVklnZFhGVGpnY1RTaUNDaWVGem9pQXBnaHlrOHJmNHlFZHJZZl9BMFZlV0ZRcURVRlRPN1hpWWprX1lpU2pyR1I1T3lVNmxKUVNhNEJsaW5USHlaT1A3ekVGSEJIWjlYeTRUV3VGVld3YXpVWWc4Qk5Rb1QzVm5KdEZiZGZNLXVRWXRLdVFtdEZJX2c4VWUzaw?oc=5",
        "p": "Der Aktionär",
        "d": "2026-12-19"
-      },
-      {
-       "t": "Treiber-Update: AMD Adrenalin 26.12.1 ergänzt Spiele­unter­stützung und DXCGC",
-       "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZC03UWZYQnV6d0NBV29LWGJaR19vV2pGQ0N0bWJMR2NMejNVWkNlamNaUEdsek9ORkJHWUV4SzkyVmlUUkE5dUdzZTRlQU1oMklYZFFJZS1UT01BZUVuV0JEMXRkSk15UUxIaVhyUzE5SVo1cUlUUGZnbjBEOGpOZkdyd0EyZWlYZUhfMFFNQ1ZEc3Y2UzRPdzlqSENLOGtMTjdhQ05GSjJvZk1LWDRyelJ5ZERNZWxoUzFJRVZHRHgxXy1DZ093VWtB?oc=5",
-       "p": "ComputerBase",
-       "d": "2026-12-17"
       }
      ]
     },
     {
      "symbol": "ASML",
      "name": "ASML",
-     "price": 1408.56,
-     "d1": -1.8,
-     "d5": 10.77,
-     "m1": 3.86,
-     "rsi": 53.1,
-     "vs_sma50": -3.48,
-     "vs_sma200": -11.33,
-     "from_high": -29.01,
+     "price": 1365.01,
+     "d1": 1.11,
+     "d5": 2.67,
+     "m1": -1.36,
+     "rsi": 49.1,
+     "vs_sma50": -5.5,
+     "vs_sma200": -14.07,
+     "from_high": -31.21,
      "spark": [
-      1513.25,
-      1507.85,
       1534.42,
       1497.12,
       1495.16,
@@ -5039,30 +5016,30 @@
       1329.46,
       1396.2,
       1434.43,
-      1408.56
+      1408.56,
+      1350.0,
+      1365.01
      ],
-     "vol_ratio": 0.8,
-     "rs5": 6.25,
-     "rs20": 4.93,
-     "rs_state": "frueh_rein",
-     "signals": [
-      "Frühsignal: relative Stärke dreht nach oben (+6.2 % in 5 Tagen), Kurs noch nicht bestätigt"
-     ],
-     "score": 10,
+     "vol_ratio": 0.67,
+     "rs5": -2.16,
+     "rs20": -0.29,
+     "rs_state": "neutral",
+     "signals": [],
+     "score": 0,
      "trend": "ab",
      "group": "Halbleiter",
      "news": [
-      {
-       "t": "MATCH Act: Was der neue US-Chipkontrollzwang für Zeiss und ASML bedeutet",
-       "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdWx5Y3I3cG8ydUlGeWZTbEh2VXlYdXJNY0ZmT3FyVF90bjFYWTBSb2Y2ZjNkYm1xZVE0NnRQLWNPRUxfSFlKMy1FdGc1cWpDVVZ0Q0hGVXZ5eHFITjllTGh5TFBKaVRvYXNJeDJ6cVJnZ293SzhiMEQ2TFFoeUM4M0w4THUtUHdSU2pRbTRuZ0dKNi15c3FhMHc4N09UVHB2QXVVVWhpOTJwRWxPYjQ4Tl9sbzg3NjZfelBuaVh6dTU1U25paFdTZlpHSE9ZUzNfT2xEc0t6bGN6eTBXTkxEYlJRQ0tKRUU3?oc=5",
-       "p": "FAZ",
-       "d": "2026-12-23"
-      },
       {
        "t": "ASML-Embargo bedroht Europas wertvollsten Konzern – und die Niederlande",
        "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZHp5YUtRXzJON2liazFqLUFmVV94d19PYU1lbzJ6dmNQOHFWcFBvSjRpeTFGUkdobnQ4NVM0VG5GNUw2dHBsVmlNa0JmN3F4TWJENmwtbWpvOVdYVF9wd1F5dzY0TUgyWlpZd0liTEJSRGlYYWpGLVdtYkRGSXp0YWgxQXBlNGxSNzRvU2VVNmV5YlI3UDZDRUtJd0dRTkNwSnpvaDJNV2EwYjJFMDAyMFBR?oc=5",
        "p": "Frankfurter Rundschau",
        "d": "2026-12-20"
+      },
+      {
+       "t": "MATCH Act: Was der neue US-Chipkontrollzwang für Zeiss und ASML bedeutet",
+       "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdWx5Y3I3cG8ydUlGeWZTbEh2VXlYdXJNY0ZmT3FyVF90bjFYWTBSb2Y2ZjNkYm1xZVE0NnRQLWNPRUxfSFlKMy1FdGc1cWpDVVZ0Q0hGVXZ5eHFITjllTGh5TFBKaVRvYXNJeDJ6cVJnZ293SzhiMEQ2TFFoeUM4M0w4THUtUHdSU2pRbTRuZ0dKNi15c3FhMHc4N09UVHB2QXVVVWhpOTJwRWxPYjQ4Tl9sbzg3NjZfelBuaVh6dTU1U25paFdTZlpHSE9ZUzNfT2xEc0t6bGN6eTBXTkxEYlJRQ0tKRUU3?oc=5",
+       "p": "FAZ",
+       "d": "2026-12-23"
       },
       {
        "t": "ASML: Wie gefährlich ist das neue US-Chipgesetz?",
@@ -5075,17 +5052,15 @@
     {
      "symbol": "AVGO",
      "name": "Broadcom",
-     "price": 399.79,
-     "d1": 2.42,
-     "d5": 15.05,
-     "m1": 15.54,
-     "rsi": 69.5,
-     "vs_sma50": 19.36,
-     "vs_sma200": 8.88,
-     "from_high": -16.55,
+     "price": 399.65,
+     "d1": 2.75,
+     "d5": 11.01,
+     "m1": 27.69,
+     "rsi": 67.0,
+     "vs_sma50": 18.77,
+     "vs_sma200": 8.68,
+     "from_high": -16.57,
      "spark": [
-      318.89,
-      331.37,
       344.58,
       363.69,
       346.37,
@@ -5113,14 +5088,18 @@
       360.02,
       388.33,
       390.33,
-      399.79
+      399.79,
+      388.94,
+      399.65
      ],
-     "vol_ratio": 0.67,
-     "rs5": 10.35,
-     "rs20": 24.11,
+     "vol_ratio": 0.51,
+     "rs5": 5.78,
+     "rs20": 29.78,
      "rs_state": "fuehrend",
-     "signals": [],
-     "score": 0,
+     "signals": [
+      "Starke Tagesbewegung +2.8 %"
+     ],
+     "score": 2.8,
      "trend": "auf",
      "group": "Halbleiter",
      "forecast": "up",
@@ -5132,30 +5111,30 @@
        "d": "2026-12-22"
       },
       {
-       "t": "Broadcom Aktie: Baird schraubt Kursziel auf 690 Dollar hoch",
-       "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObmlJNG5JMHVqSldaMHEzZVpHNHFEV0VTZFc1ZEpLQ1M2T1VYVEpucUVqMF9PdGxkTHRpSkwxZFROVG9SZm5oUjJCTzBsZ0ZuSVFKdmhuTUtaQzFoc0NzLXZMajA4cGc2UWV2dFRLaTVfMVNURHBabnBXWFZPdVcxeDNidHZZXzB0UUZROWNNeEs3bzRjeFNr?oc=5",
-       "p": "Finanztrends",
-       "d": "2026-12-16"
+       "t": "Broadcom - Überzeugender Kursverlauf + starke Saisonalität",
+       "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQTJscElXbWxMYzFPc2Qtb2YwR1dQYUJjYUdYeVg3bE9xNzVQQTBmLXVDakhwYS1fNUNYOXFubHIwQjlQM1VmZkc1Ym9yemZYLUI1OV9UbmRiTDZ4NG5MZGVyMWJubW9XU0E0QnltY0xRZnhzZjRxeE1KWW9QbENqQVVlNDljcFZQRHVYLVFJSEZ1N1BBQ3NwZmlnZTROeVR6TGRmU0lhQUlHLXc0Y2c?oc=5",
+       "p": "Onvista",
+       "d": "2026-12-21"
       },
       {
-       "t": "Broadcom warnt: Kritische VMware-Lücken ermöglichen VM-Ausbruch",
-       "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZk56NUxCb2wzODd1NW9ERFJTT01TdjNsdWdPRGdXSFM0aVJjd3RHbjhGUkdOQnRlNEowRjI3bmZTUG12bE16RTB6N3J0SXZPdUxTU2NXRHU0d3JNVWk1d2xmWTJ1UERfMnNKU0xjVDU5ZlJMaTY1OWVUc0E1TUgxTjVobkhMV19DZmY1SmR2VGRYVGdvMVh3X0gtaUdyRmRVcDU2eDVmNTdqUEhS?oc=5",
-       "p": "Golem.de",
-       "d": "2026-12-18"
+       "t": "Broadcom - Überzeugender Kursverlauf + starke Saisonalität",
+       "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ2RtUFBCdjhCcVlVOGR5b3RTOTVtemEzNThDQXp1aGtRaVZUUWhLX0t0VllGZFdiNXFWSHc4R25QS25BeTJVcE9vaWtOdzFORFhhSTRob1hEeDV2UHMtaUplaTNjdDJVRGI3bmR2UmVObTM3bEwxU3EzYzlNMHR2Wjh0X0M3VmlzNFlwa0ZhU2xuclhGX3JKNC1sMHF0andmTjVFMW55SzdNN2M?oc=5",
+       "p": "Finanzen.net",
+       "d": "2026-12-21"
       }
      ]
     },
     {
      "symbol": "IFX.DE",
      "name": "Infineon",
-     "price": 49.17,
-     "d1": 1.01,
-     "d5": 8.8,
-     "m1": 12.42,
-     "rsi": 55.6,
-     "vs_sma50": 1.58,
-     "vs_sma200": -15.23,
-     "from_high": -44.13,
+     "price": 49.22,
+     "d1": 1.12,
+     "d5": 8.92,
+     "m1": 12.54,
+     "rsi": 55.7,
+     "vs_sma50": 1.69,
+     "vs_sma200": -15.13,
+     "from_high": -44.07,
      "spark": [
       52.11,
       49.88,
@@ -5186,11 +5165,11 @@
       50.0,
       49.79,
       48.67,
-      49.17
+      49.22
      ],
-     "vol_ratio": 0.14,
-     "rs5": 4.1,
-     "rs20": 17.7,
+     "vol_ratio": 0.7,
+     "rs5": 3.79,
+     "rs20": 17.35,
      "rs_state": "fuehrend",
      "signals": [],
      "score": 0,
@@ -5211,27 +5190,25 @@
        "d": "2026-12-21"
       },
       {
-       "t": "Infineon erzielt Etappensieg im Patentstreit mit Innoscience",
-       "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODJIbG9LV3pDWm0tS19tV3lYeEtIcEhHa0tRTmVldWl3SXR5WkRwdlJCYlo2SzUyTDk4cU5CTkR6MWt5WHh4NFJPdlV5SlM2RllheTRoMEJMMC1OMFh5Zl9RWlJxMjN5XzJacTREcnV6eERkdkhkOUJVRnY5a1lURE1jWDgyeE9WU0t5YkJoSUVBcmx2cGNOTHBXUEx0c2FmdVJXcFdlQ0M3NzV6NG5B?oc=5",
-       "p": "all-electronics.de",
-       "d": "2026-12-22"
+       "t": "„Wir sind nicht von der deutschen Autoindustrie abhängig“",
+       "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTWxQWURWYnBtM2F1dzJQeW1fcmNOd1hFTEN2aHFhQ1FpRmdFQ1UwWkU4NFM5T1lMcVlubWhfZ3I1QkdtMWF3bkN6R1JKdVVZazh2WVJQams1dUxGOHBja25ia0puTG4yMmMtQnlyYUtFVHR6NUIyQ2lVUFlvUV9hSXNiR0RjSVp6cjhpLTlmWG5qc0VaOTBIb2xLbHFnY25rd3ZFQ1hyNzVfNFR6TFQ1ZEtRTlVGUndOOHh2SWN6TWhKNE5LX1Q0Ui0xbEJRT0pIWE1ha0ZhMFdCdUxoSG92WXVSd3hIX2pmUnV6QlFn?oc=5",
+       "p": "FAZ",
+       "d": "2026-12-24"
       }
      ]
     },
     {
      "symbol": "MU",
      "name": "Micron",
-     "price": 800.0,
-     "d1": -0.79,
-     "d5": 8.16,
-     "m1": 15.87,
-     "rsi": 54.1,
-     "vs_sma50": 1.62,
-     "vs_sma200": -0.55,
-     "from_high": -34.06,
+     "price": 771.03,
+     "d1": -0.37,
+     "d5": -3.84,
+     "m1": 8.95,
+     "rsi": 51.1,
+     "vs_sma50": -1.06,
+     "vs_sma200": -4.6,
+     "from_high": -36.45,
      "spark": [
-      733.15,
-      725.11,
       811.3,
       798.44,
       778.31,
@@ -5259,19 +5236,21 @@
       801.79,
       859.81,
       806.37,
-      800.0
+      800.0,
+      773.92,
+      771.03
      ],
-     "vol_ratio": 0.7,
-     "rs5": 3.74,
-     "rs20": 26.93,
+     "vol_ratio": 0.58,
+     "rs5": -8.37,
+     "rs20": 19.48,
      "rs_state": "fuehrend",
      "signals": [
       "Death Cross (SMA50 unter SMA200) in den letzten 5 Tagen"
      ],
      "score": 9,
-     "trend": "seitwärts",
+     "trend": "ab",
      "group": "Halbleiter",
-     "forecast": "up",
+     "forecast": "down",
      "news": [
       {
        "t": "Micron statt Nvidia: Der große Gewinner unter den KI-Aktien 2027?",
@@ -5286,9 +5265,9 @@
        "d": "2026-12-18"
       },
       {
-       "t": "Börse: Dax im Plus, Micron-Aktie mit Kurssturz",
-       "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZWdqbkN3dFJCWTlUcFlxQ0JaNHVlSDFQNUdFejYxZ21PbjItQ0J4ZFJvX3kzMlNmM3lpV08ybjY1azVoZjROcEk4azJlcDlCSk9PTy1TM1dHVGlnVWQ5a2FWSlR4Z0VCbVRuY2lqQ29NR1phWlB5bUlIaF9GbTdLZUF1SV85UXRoUTdfSjNoeWxqbFRKdTExQm5fNHFlOFNFbmNPYTNuSEpRNER3WWIyQXQyMjhFOWJFTEhXb2ppNDRrYU81ZnZpSFFUZw?oc=5",
-       "p": "Manager Magazin",
+       "t": "Micron: Die Aktie fällt nach Rekordzahlen vorbörslich",
+       "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOak1jOUowMkRnd1hQUWZ5VzNLYWNUS0FDZzJvbFh5aWNidC1fY3hWeHd5OFl4dnB3ekgxdmxjSzM4VFBMZzBGQWg5TEYyQ0c5YTRmNTNUdnl2cWlCWm1IWlEzS0QwZlQtNTBYQ2dadkh5Y3JPQU1McTdZMXlObUNMZTBzdUszUWtENDhtZEhiZTJRdXZOVU5mR2pQWF9jQXdFTl9icFI3UWtCQXNxQW1EWHp3?oc=5",
+       "p": "Onvista",
        "d": "2026-12-18"
       }
      ]
@@ -5297,22 +5276,20 @@
   },
   {
    "name": "AI",
-   "comment": "AI: Tagesstimmung freundlich (Ø +1.4 %, 6 von 6 im Plus). Stärkster: Alphabet (+2.7 %), schwächster: Nvidia (+0.2 %). Auf Monatssicht Ø +8.1 %.",
+   "comment": "AI: Tagesstimmung freundlich (Ø +1.1 %, 5 von 6 im Plus). Stärkster: Nvidia (+4.4 %), schwächster: Alphabet (-0.2 %). Auf Monatssicht Ø +4.4 %.",
    "items": [
     {
      "symbol": "NVDA",
      "name": "Nvidia",
-     "price": 141.44,
-     "d1": 0.16,
-     "d5": 14.42,
-     "m1": -2.96,
-     "rsi": 46.3,
-     "vs_sma50": -17.85,
-     "vs_sma200": -28.65,
-     "from_high": -40.78,
+     "price": 140.81,
+     "d1": 4.36,
+     "d5": 14.22,
+     "m1": -14.55,
+     "rsi": 46.7,
+     "vs_sma50": -16.48,
+     "vs_sma200": -28.8,
+     "from_high": -41.05,
      "spark": [
-      178.38,
-      168.62,
       173.45,
       165.92,
       162.59,
@@ -5340,14 +5317,19 @@
       123.28,
       137.77,
       141.22,
-      141.44
+      141.44,
+      134.93,
+      140.81
      ],
-     "vol_ratio": 0.65,
-     "rs5": 9.74,
-     "rs20": 6.45,
-     "rs_state": "neutral",
-     "signals": [],
-     "score": 0,
+     "vol_ratio": 0.7,
+     "rs5": 8.84,
+     "rs20": -11.42,
+     "rs_state": "frueh_rein",
+     "signals": [
+      "Frühsignal: relative Stärke dreht nach oben (+8.8 % in 5 Tagen), Kurs noch nicht bestätigt",
+      "Starke Tagesbewegung +4.4 %"
+     ],
+     "score": 14.4,
      "trend": "ab",
      "group": "AI",
      "news": [
@@ -5358,15 +5340,15 @@
        "d": "2026-12-21"
       },
       {
-       "t": "Spionage-Affäre: Nvidia-Chips offenbar in iranischen Drohnen entdeckt – die zuvor US-Streitkräfte angriffen",
-       "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOYkZJZzhCb3BzOUYyVFd4V3djS0ttWnNLTU9wd1ptRUlxaEhrSzZfV2RqZXhYZEFHd3lLS3I0bTR2enFqTXJWZjBtclhCdm03dGROdUtoVHRDTlNsVmh3V3RIbGg5UHk5cjAzT05TQ3NnU3pjS3lMNWxMT1pEZmpWaUZLY3NSbXNYdll2cnRuZklhTVN6eVRFQkVzeXpBMmV3eWNoSUw0OEtyLUctdERlckdKWkIxSi1FaEZRRy10dFRNbzhwQTQzTzk5YV9XYy1VZ3N1LXJYdFZ1TjBaR0pRVXVuRHVZb2F0eFMwZURReE9QMlZBTHQxTzUteEdQeGI0ODhIcA?oc=5",
-       "p": "WELT",
+       "t": "New York Times - Nvidia-Chips in iranischen Drohnen gefunden",
+       "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVC04UC1wRDlBNlZMaFhRa2Joem9DWC1ndG9RRHJiSVZuejRzZW1zQXdzTXBRc21VZVBxbDZ6NjlQYmZ0TTVpUktYc25ZRFFFUTVMNEN0V1J2ODNGbGNBWXcycW9jaEU2S2o4NlVrTFN1Y1VPd245d3p3bkQ4dFNwUUR6dlVyUVE1VWl3?oc=5",
+       "p": "Deutschlandfunk",
        "d": "2026-12-23"
       },
       {
-       "t": "„Ich bin zu 100 Prozent zurück“: Jensen Huang will NVIDIA neu aufstellen",
-       "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUXM3RWIyUHZKTUNRZU1fWWUzUmlWRXZXd1hWM3ZpSEZTeGQ5ZTdfeHFram0wc2JTV19Lb3Z6OWhHcnhfUFZtYVdSQTVKcXRWQzNOWXJ5WThfSVZULTlpZzFLX2ZDci1kOEI1aFZMdFdicG03NFRmNzVQeERWSEZ2dWFhc3I1ZWNRcXZaNEtWMjFva2pac2N0ZWF4TmR2V2RkVkg3NlA4eVgzSHlpSENPQkpzX0RrOTZVU3BfRFVXUlZMZEdrUGt6VTRxNS1Xc3RiM25ITDJVN3o3MlpCVnJ5SE9GOTN2RzFkOUE?oc=5",
-       "p": "Finanzen.net",
+       "t": "Spionage-Affäre: Nvidia-Chips offenbar in iranischen Drohnen entdeckt – die zuvor US-Streitkräfte angriffen",
+       "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOYkZJZzhCb3BzOUYyVFd4V3djS0ttWnNLTU9wd1ptRUlxaEhrSzZfV2RqZXhYZEFHd3lLS3I0bTR2enFqTXJWZjBtclhCdm03dGROdUtoVHRDTlNsVmh3V3RIbGg5UHk5cjAzT05TQ3NnU3pjS3lMNWxMT1pEZmpWaUZLY3NSbXNYdll2cnRuZklhTVN6eVRFQkVzeXpBMmV3eWNoSUw0OEtyLUctdERlckdKWkIxSi1FaEZRRy10dFRNbzhwQTQzTzk5YV9XYy1VZ3N1LXJYdFZ1TjBaR0pRVXVuRHVZb2F0eFMwZURReE9QMlZBTHQxTzUteEdQeGI0ODhIcA?oc=5",
+       "p": "WELT",
        "d": "2026-12-23"
       }
      ]
@@ -5374,17 +5356,15 @@
     {
      "symbol": "MSFT",
      "name": "Microsoft",
-     "price": 458.76,
-     "d1": 1.46,
-     "d5": 7.14,
-     "m1": -7.93,
-     "rsi": 46.1,
-     "vs_sma50": -8.2,
-     "vs_sma200": 2.35,
-     "from_high": -17.3,
+     "price": 460.21,
+     "d1": 0.28,
+     "d5": 8.98,
+     "m1": -6.56,
+     "rsi": 46.8,
+     "vs_sma50": -7.3,
+     "vs_sma200": 2.55,
+     "from_high": -17.04,
      "spark": [
-      544.13,
-      532.13,
       520.13,
       521.99,
       522.87,
@@ -5412,11 +5392,13 @@
       422.29,
       439.2,
       452.15,
-      458.76
+      458.76,
+      458.91,
+      460.21
      ],
-     "vol_ratio": 0.62,
-     "rs5": 2.76,
-     "rs20": -10.69,
+     "vol_ratio": 0.44,
+     "rs5": 3.85,
+     "rs20": -9.47,
      "rs_state": "schwach",
      "signals": [],
      "score": 0,
@@ -5431,33 +5413,31 @@
        "d": "2026-12-19"
       },
       {
-       "t": "Anmeldeprobleme: Microsoft meldet erneute Störungen in Office 365 und Teams",
-       "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUkVzVGZyOGpTekw5U0NLRVZFdmphVW9aRVRPdlFTQ3dzNmFNVXNHY2h2TDNkY05NV3FQd2ZFMXlqQy1nZDlUSW5jeV8wV213TEhpMWEycjFRWkZTaWVBT0g3TlZqSHFleWdhdTZCb2lVRmJUWXNsV0JhTjE2RGhscmRXUHVSeWVodlp3dXhxM3I2bkFMMXpPVFNDdHBCMGRLZG9FVmtGOHRGcmY4WmFmcF95N3NMUndBa3c?oc=5",
-       "p": "Golem.de",
-       "d": "2026-12-17"
+       "t": "Digitale Verwaltung: Deutschland steckt in der Microsoft-Falle",
+       "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeEsyZzhKMmhJb0draGhoNVJVOFJ5aUZiWjJ6QmYwa1BsLWh0NDVUTGdOVXZPMXJfajJHVDgzSlhYNi1laEJLTWF4MzNkU3JBbS1OUGtDUUNsUnZ5RWVFWDVJN1ZRRXZVOFFTblN3YVNMaXRyUnVXNENQSWhCYVhIcnBFMTA5S1lMMUx1Z0F3VEJqSlU1UHJBeHBVWHV5RnkyQnZnTGVhV3ppQnhYS0Q3Y1NMVk4tV2FNRDBrN0VhSGtsWmNQ?oc=5",
+       "p": "WELT",
+       "d": "2026-12-23"
       },
       {
-       "t": "18 Sekunden: Wenn selbst die Zwei-Faktor-Authentifizierung nicht reicht",
-       "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQclEyVlVMajFoblg2ci1GZDBza24yS2xQYTUzM3JuWWlxd1VERHlYWVA4eVo2aFRTV25uUEVNZUw0UXpiTEtsbEYwY3FEWk1SN1pFTGNfc1o2TkJhamhqQnpzN0Rzd25kdXZuVzFtQ1R3cE90a1A3TF9CZERBeWZ1VG45RFg5SGphbzhHenpQOTNTYklOX0gxZ2FiellIYjQxZmFicl9hYVJzM3RXMzNjUEtkeVNSa2J2RjFRM2YwMnVXdmI5aUZtcQ?oc=5",
-       "p": "PC Games Hardware",
-       "d": "2026-12-16"
+       "t": "Attacken auf IT-Systeme: Microsoft-Chef fordert mehr Sicherheit durch gemeinsame KI-Forschung",
+       "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMXZON3Q4M1J6RG8zTmRzdTV4SF9pbFNTNUVuQXA2RlA1NDVyMDczMXV5UmtjY1NUT0VvQmJFQkx0SHhob0wtYWZrY05ZRkNaQzBHc0pTRHhydElmYkNwSEJzWFNQbzJjek5xSzZHZWc2VndKWk5vdkdwR1FGOW1iUXQ1ZDUzODNvcGVhb2Y3dWp3WlhmbHZKTTRFOXduU09YVVQtaXF2UVJaUQ?oc=5",
+       "p": "DIE ZEIT",
+       "d": "2026-12-21"
       }
      ]
     },
     {
      "symbol": "GOOGL",
      "name": "Alphabet",
-     "price": 290.16,
-     "d1": 2.72,
-     "d5": 8.84,
-     "m1": 6.5,
-     "rsi": 54.2,
-     "vs_sma50": -2.0,
-     "vs_sma200": -13.05,
-     "from_high": -27.79,
+     "price": 289.42,
+     "d1": -0.17,
+     "d5": 8.8,
+     "m1": 2.67,
+     "rsi": 53.7,
+     "vs_sma50": -1.41,
+     "vs_sma200": -13.23,
+     "from_high": -27.97,
      "spark": [
-      287.93,
-      287.16,
       293.22,
       298.47,
       295.54,
@@ -5485,17 +5465,18 @@
       266.0,
       279.92,
       282.49,
-      290.16
+      290.16,
+      289.92,
+      289.42
      ],
-     "vol_ratio": 0.59,
-     "rs5": 4.39,
-     "rs20": 3.25,
+     "vol_ratio": 0.54,
+     "rs5": 3.68,
+     "rs20": 1.3,
      "rs_state": "frueh_rein",
      "signals": [
-      "Frühsignal: relative Stärke dreht nach oben (+4.4 % in 5 Tagen), Kurs noch nicht bestätigt",
-      "Starke Tagesbewegung +2.7 %"
+      "Frühsignal: relative Stärke dreht nach oben (+3.7 % in 5 Tagen), Kurs noch nicht bestätigt"
      ],
-     "score": 12.7,
+     "score": 10,
      "trend": "ab",
      "group": "AI",
      "news": [
@@ -5506,33 +5487,31 @@
        "d": "2026-12-21"
       },
       {
-       "t": "Google: Google-Mutterkonzern Alphabet zahlt in Europa nur geringfügig Steuern",
-       "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN2wzOG1qMEwxVi1TZUhlazlTbFMxRlJqUFhSMUlneXpQeEx4Tk10NFFmZzNacUZWODNWTFM3czZianFYQ0FpSFRRNG10dHlabmRIbW9YUDVDRUtKdnAwSDUtREg4NmJWLXk5NGkxQzJrdExTc0t4QmhHNFB1bWhIRVhJQ1BjSDdNVnU5MEZKQ0R5ZmM4YlBnN1RvZUlzRTNVdGxwc2ZLbw?oc=5",
-       "p": "DIE ZEIT",
-       "d": "2026-12-20"
-      },
-      {
        "t": "Dank Alphabet-News: Mag7 geben Gas",
        "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZElZNVFHQUduaG11VGNnQk0yXzQtOU9hdnRhV1NHYlFqOTZsUVBWSHU3QkFZYWxoZjVtRXFvUWdYbzg3SnhKYXMzX2NzaFRZWWxMWXVYTHZRY2lMNUg1YVk0MkhQdWVHOHh3SmtITEZvcXhQVFprTElScUoweFpsU1RFcTlMMng5R2MwdmdhYlg4RDh4?oc=5",
        "p": "Der Aktionär",
        "d": "2026-12-21"
+      },
+      {
+       "t": "Google: Google-Mutterkonzern Alphabet zahlt in Europa nur geringfügig Steuern",
+       "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN2wzOG1qMEwxVi1TZUhlazlTbFMxRlJqUFhSMUlneXpQeEx4Tk10NFFmZzNacUZWODNWTFM3czZianFYQ0FpSFRRNG10dHlabmRIbW9YUDVDRUtKdnAwSDUtREg4NmJWLXk5NGkxQzJrdExTc0t4QmhHNFB1bWhIRVhJQ1BjSDdNVnU5MEZKQ0R5ZmM4YlBnN1RvZUlzRTNVdGxwc2ZLbw?oc=5",
+       "p": "DIE ZEIT",
+       "d": "2026-12-20"
       }
      ]
     },
     {
      "symbol": "PLTR",
      "name": "Palantir",
-     "price": 207.04,
-     "d1": 1.36,
-     "d5": 17.71,
-     "m1": 34.72,
-     "rsi": 68.8,
-     "vs_sma50": 14.69,
-     "vs_sma200": 30.95,
-     "from_high": -0.96,
+     "price": 207.83,
+     "d1": 1.01,
+     "d5": 13.59,
+     "m1": 30.42,
+     "rsi": 68.6,
+     "vs_sma50": 15.18,
+     "vs_sma200": 31.01,
+     "from_high": -0.58,
      "spark": [
-      169.2,
-      168.82,
       172.4,
       171.58,
       167.99,
@@ -5560,11 +5539,13 @@
       182.96,
       194.8,
       204.26,
-      207.04
+      207.04,
+      205.75,
+      207.83
      ],
-     "vol_ratio": 0.87,
-     "rs5": 12.9,
-     "rs20": 36.1,
+     "vol_ratio": 0.91,
+     "rs5": 8.24,
+     "rs20": 25.84,
      "rs_state": "fuehrend",
      "signals": [],
      "score": 0,
@@ -5579,33 +5560,31 @@
        "d": "2026-12-21"
       },
       {
-       "t": "Palantir: Burry sagt „Sekten-Aktie“ – Karp „ahnungslose Konkurrenz“",
-       "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUDlLTEV3S0VueXUtOXR6aDV6cnV0MUZ0QlZtdDRCYTkxRk50T3djZ1ZveWhEbWF4XzdhVE5GSXp0QlROSko0R21JQTgwYnNZRWx5WlBkU2I1M1hsOXJaZmd4WUsydXBYcHkwVVNPeENxT001Qm4yRHFzeFctVHRBbjNyTGFCVzNMbjZ6ZWg1WTU2TjZmYXFDSDU2TUVBVk5mRV9SX0JxOHJGc2hWMnZTUXMtbGMyXzdCX3F2bm02ZlBGQVJYYklPbzc5bEU4UGM?oc=5",
-       "p": "Der Aktionär",
-       "d": "2026-12-18"
-      },
-      {
        "t": "Palantir Technologies Aktie: Kurs steigt trotz Chip-Schwäche um 6,28 Prozent",
        "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX1ptWGJjbkNSWDhvS2NteWRqalc2dXh2ZGhrbXBpY2Q3YjhaNEM3WEVWV1dzcUo1bWd4b3VHX0FsOXhlSWZoYjlzYUI3OVZwbzZjdXdvbjBCTzhNSG5ETllMaEZCN2k2a2xBaGw5NWU1dXBIYThILU1Ud3hOd3FFNldZS1dzTFJHYU1IUUJnN1JQUnhKdkpuV2FhUDY1ZVZJTE9LeW1lV2w0Zw?oc=5",
        "p": "Goldesel.de",
        "d": "2026-12-18"
+      },
+      {
+       "t": "Table-Podcast „UNMANNED“: Die Bundeswehr und Palantir im Schlagabtausch",
+       "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM3BVSUtEa3FwcXBaaTFxYUx1QmlYLXV0bGNNVzJpZE1GTzVQSndGSjdDS0U0X1dpS0N6aFdIdG5YNVBUNjhpUllOeS1TV0ZhLUN1Q2h1NGxNOHBybFJfV0pTUHc5YWF0b3IxOWNkRDlOVWdac0FybUwyekFfdV84Y2RiYy02UXM1Wk15WDdLZmJNa2xKMDRGMnRkN0lCUQ?oc=5",
+       "p": "Table.Briefings",
+       "d": "2026-12-20"
       }
      ]
     },
     {
      "symbol": "AIQ",
      "name": "AI & Big Data (ETF)",
-     "price": 59.56,
-     "d1": 0.64,
-     "d5": 8.49,
-     "m1": 9.45,
-     "rsi": 58.8,
-     "vs_sma50": 1.49,
-     "vs_sma200": -0.14,
-     "from_high": -15.08,
+     "price": 59.39,
+     "d1": 1.33,
+     "d5": 6.53,
+     "m1": 8.22,
+     "rsi": 57.4,
+     "vs_sma50": 1.68,
+     "vs_sma200": -0.58,
+     "from_high": -15.33,
      "spark": [
-      58.77,
-      58.4,
       59.91,
       59.49,
       58.72,
@@ -5633,16 +5612,16 @@
       55.75,
       58.15,
       59.18,
-      59.56
+      59.56,
+      58.61,
+      59.39
      ],
      "vol_ratio": 0.71,
-     "rs5": 4.05,
-     "rs20": 10.11,
+     "rs5": 1.51,
+     "rs20": 7.85,
      "rs_state": "fuehrend",
-     "signals": [
-      "Death Cross (SMA50 unter SMA200) in den letzten 5 Tagen"
-     ],
-     "score": 9,
+     "signals": [],
+     "score": 0,
      "trend": "seitwärts",
      "group": "AI",
      "forecast": "up",
@@ -5654,33 +5633,31 @@
        "d": "2026-12-20"
       },
       {
+       "t": "Börsenjahr 2026: Cyberaktien hängen KI ab, Krypto halbiert sich",
+       "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kWGV2UE8yaWd3MDhNbjBiNnQwYndXVFAzWFh6WUVibFNnZXRFeU82UmhiQ1NlYVdPc2k1cEZkX2ZoenMyMi1hLVNwaHRXYnpXNjJtM3pFZ2Z3MnpOZlJBYXBWbU1qUjBMeTN1OGJnZjIxdWwy?oc=5",
+       "p": "Trending Topics",
+       "d": "2026-12-24"
+      },
+      {
        "t": "Themen-ETFs im Check: Rüstung und KI haben sich verdoppelt",
        "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16QmZjTlByMmFIVVpTVEs1cTZ4VjBvemVCNjZZU043c2o5MjkzLXR1VHNVV2xGSk02OXlHQUtKVjB6WGsxQ0FHTG9kcWp6MlBqTzkzVzd5am5NQW9uNV9fM0ptbjVRNHV1dldjWnZhTkRrVjVjNXZzeVhZT1JmZw?oc=5",
        "p": "AktienCheck.de",
        "d": "2026-12-21"
-      },
-      {
-       "t": "WISDOMTREE ARTIFICIAL INTELLIGENCE ETF Kurs | A2N7KX | IE00BDVPNG13",
-       "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1hEMnpqeXVwNWJlVHlUMEhETjZEeVJzNUZRSlU5UHJzWWJ6RlNWQlBkTmtwNW94THhtN2VNd1ZPLVJPXzBSem02cE8tc0ZiQnFIck9FWkZWYWZjQjFZYlB1ck1VYVV1ZHN3aE56eUNOZEV1VkRiRjBkSm4xTmd4cFNUa0d0bXM?oc=5",
-       "p": "Finanzen.net",
-       "d": "2026-12-17"
       }
      ]
     },
     {
      "symbol": "BOTZ",
      "name": "Robotik & AI (ETF)",
-     "price": 31.62,
-     "d1": 1.8,
-     "d5": 7.55,
-     "m1": 9.03,
-     "rsi": 57.0,
-     "vs_sma50": 0.6,
-     "vs_sma200": -10.4,
-     "from_high": -24.01,
+     "price": 31.32,
+     "d1": 0.03,
+     "d5": 5.1,
+     "m1": 6.49,
+     "rsi": 54.7,
+     "vs_sma50": 0.1,
+     "vs_sma200": -11.13,
+     "from_high": -24.73,
      "spark": [
-      31.88,
-      31.57,
       32.23,
       31.42,
       31.23,
@@ -5708,11 +5685,13 @@
       29.8,
       30.96,
       31.06,
-      31.62
+      31.62,
+      31.31,
+      31.32
      ],
-     "vol_ratio": 0.78,
-     "rs5": 3.16,
-     "rs20": 9.09,
+     "vol_ratio": 0.5,
+     "rs5": 0.15,
+     "rs20": 3.72,
      "rs_state": "fuehrend",
      "signals": [],
      "score": 0,
@@ -5721,16 +5700,16 @@
      "forecast": "up",
      "news": [
       {
-       "t": "L&G ROBO GLOBAL ROBOTICS AND AUTOMATION ETF Kurs | A12DB1 | IE00BMW3QX54",
-       "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUmpfMTB6VXlWcFlab1l2SXRHMVk2elBoemhxM0RWQ0JlbHNjNjlzN3pHR0ZYTExmWmdSaERmeHczMXF6eElielc5Z3dEV0tnTzdLNkl3NkJHUkNMZ2l5cmV3UlU4Tk54UFhwajFDUXhPazZNbE1VbmZTa1RZOXJGcVdFSzhNX29ERVRFaQ?oc=5",
-       "p": "Finanzen.net",
-       "d": "2026-12-17"
-      },
-      {
        "t": "XTRACKERS ARTIFICIAL INTELLIGENCE & BIG DATA ETF 1C Kurs | A2N6LC | IE00BGV5VN51",
        "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0ptSVZtVlp6akxrQnhjUWR0bjFtLVQzN3pyN29FdkJrQktZTnp2cG1pbWplcUl6TjUzR204Q1luTEloUUNxeUlOMjdkWlhwWklCRnRGX09RZXlpWVc3X0FrN3JidzFqaXI1cXZDdTROUUtyd1RqZFBQUFJLenZzUnQ4Q2w1MUk3eFkwdHNhNS1MZEVDRnc?oc=5",
        "p": "Finanzen.net",
        "d": "2026-12-20"
+      },
+      {
+       "t": "L&G ROBO GLOBAL ROBOTICS AND AUTOMATION ETF Kurs | 000A12 | DE000A12GJD2",
+       "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUEQtUktFT1VqMHo5WWZKLWd3bmNqUUx2YWZBbXFDckVBdnJQQ2pGU3JsbHdFejBUV2xxQmRpdVVsQnVFZlBTbDhlX2JIQnVzeHpxRmVxZUM5OHJ4YXBsNkU4YWJobmxuczBOR1BxcUNVVjVEVnU4SThWZFc2ODlQNnFkVGVlb2pWcmpZWA?oc=5",
+       "p": "Finanzen.net",
+       "d": "2026-12-17"
       },
       {
        "t": "Themen-ETFs im Check: Rüstung und KI haben sich verdoppelt",
