@@ -1,174 +1,270 @@
 {
- "generated": "2026-12-23T11:52+00:00",
+ "generated": "2026-12-24T01:39+00:00",
  "demo": false,
  "live": {
-  "n": 652,
-  "hits": 260,
-  "rate": 39.9,
-  "ci": 3.8,
+  "n": 688,
+  "hits": 268,
+  "rate": 39.0,
+  "ci": 3.6,
   "base_up": 63.7,
-  "edge": -23.8,
+  "edge": -24.7,
   "by_group": {
    "Welt-Indizes": {
-    "n": 116,
-    "rate": 41.4
+    "n": 121,
+    "rate": 41.3
    },
    "Zinsen & Währungen": {
-    "n": 48,
-    "rate": 41.7
+    "n": 52,
+    "rate": 46.2
    },
    "Finanzen": {
-    "n": 70,
-    "rate": 27.1
+    "n": 74,
+    "rate": 25.7
    },
    "Industrie": {
-    "n": 43,
-    "rate": 25.6
+    "n": 45,
+    "rate": 24.4
    },
    "Rüstung": {
-    "n": 62,
+    "n": 64,
     "rate": 51.6
    },
    "Energie & Versorger": {
-    "n": 57,
-    "rate": 38.6
+    "n": 58,
+    "rate": 37.9
    },
    "Gesundheit & Pharma": {
-    "n": 56,
-    "rate": 62.5
+    "n": 61,
+    "rate": 57.4
    },
    "Edelmetalle": {
-    "n": 23,
-    "rate": 65.2
+    "n": 27,
+    "rate": 55.6
    },
    "Industriemetalle": {
-    "n": 36,
-    "rate": 41.7
+    "n": 38,
+    "rate": 42.1
    },
    "Halbleiter": {
-    "n": 74,
-    "rate": 23.0
+    "n": 77,
+    "rate": 22.1
    },
    "AI": {
-    "n": 61,
-    "rate": 41.0
+    "n": 65,
+    "rate": 38.5
    }
   },
   "by_direction": {
    "steigt": {
-    "n": 279,
-    "rate": 54.1
+    "n": 294,
+    "rate": 53.1
    },
    "fällt": {
-    "n": 373,
-    "rate": 29.2
+    "n": 394,
+    "rate": 28.4
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 652,
-    "rate": 39.9
+    "n": 688,
+    "rate": 39.0
    },
    "Momentum (5 Tage)": {
-    "n": 650,
-    "rate": 40.9
+    "n": 686,
+    "rate": 41.5
    },
    "RSI-Extreme (Gegenbewegung)": {
     "n": 48,
     "rate": 66.7
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 427,
-    "rate": 43.3
+    "n": 450,
+    "rate": 41.3
    }
   }
  },
- "live_offen": 67,
+ "live_offen": 31,
  "backtest": {
-  "n": 9869,
-  "hits": 4841,
-  "rate": 49.1,
+  "n": 9857,
+  "hits": 4820,
+  "rate": 48.9,
   "ci": 1.0,
-  "base_up": 51.7,
-  "edge": -2.6,
+  "base_up": 51.6,
+  "edge": -2.7,
   "by_group": {
    "Welt-Indizes": {
-    "n": 1562,
-    "rate": 47.4
+    "n": 1556,
+    "rate": 47.2
    },
    "Zinsen & Währungen": {
-    "n": 869,
-    "rate": 51.3
+    "n": 871,
+    "rate": 51.7
    },
    "Finanzen": {
-    "n": 1019,
-    "rate": 50.0
+    "n": 1020,
+    "rate": 49.7
    },
    "Industrie": {
-    "n": 672,
-    "rate": 47.9
+    "n": 671,
+    "rate": 47.7
    },
    "Rüstung": {
-    "n": 910,
-    "rate": 50.5
+    "n": 907,
+    "rate": 50.4
    },
    "Energie & Versorger": {
-    "n": 905,
-    "rate": 49.3
+    "n": 904,
+    "rate": 49.1
    },
    "Gesundheit & Pharma": {
-    "n": 855,
-    "rate": 47.5
+    "n": 852,
+    "rate": 47.2
    },
    "Edelmetalle": {
     "n": 424,
     "rate": 50.9
    },
    "Industriemetalle": {
-    "n": 510,
-    "rate": 46.3
+    "n": 509,
+    "rate": 46.2
    },
    "Halbleiter": {
-    "n": 1257,
-    "rate": 50.0
+    "n": 1258,
+    "rate": 49.8
    },
    "AI": {
-    "n": 886,
-    "rate": 48.8
+    "n": 885,
+    "rate": 48.4
    }
   },
   "by_direction": {
    "steigt": {
-    "n": 5059,
-    "rate": 50.5
+    "n": 5062,
+    "rate": 50.4
    },
    "fällt": {
-    "n": 4810,
-    "rate": 47.5
+    "n": 4795,
+    "rate": 47.3
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 9869,
-    "rate": 49.1
+    "n": 9857,
+    "rate": 48.9
    },
    "Momentum (5 Tage)": {
-    "n": 9838,
+    "n": 9827,
     "rate": 48.8
    },
    "RSI-Extreme (Gegenbewegung)": {
-    "n": 776,
+    "n": 774,
     "rate": 54.5
    },
    "Relative Stärke (Frühindikator)": {
     "n": 6066,
-    "rate": 49.7
+    "rate": 49.5
    }
   },
-  "tage_x_werte": 14245,
+  "tage_x_werte": 14241,
   "abdeckung": 69.6
  },
  "recent": [
+  {
+   "date": "2026-12-23",
+   "name": "Aluminium",
+   "symbol": "ALI=F",
+   "pred": -1,
+   "chg": -6.33,
+   "hit": true
+  },
+  {
+   "date": "2026-12-23",
+   "name": "Palladium",
+   "symbol": "PA=F",
+   "pred": -1,
+   "chg": 3.61,
+   "hit": false
+  },
+  {
+   "date": "2026-12-23",
+   "name": "Platin",
+   "symbol": "PL=F",
+   "pred": -1,
+   "chg": 3.14,
+   "hit": false
+  },
+  {
+   "date": "2026-12-23",
+   "name": "Silber",
+   "symbol": "SI=F",
+   "pred": -1,
+   "chg": 2.26,
+   "hit": false
+  },
+  {
+   "date": "2026-12-23",
+   "name": "Roche (ADR)",
+   "symbol": "RHHBY",
+   "pred": -1,
+   "chg": 1.48,
+   "hit": false
+  },
+  {
+   "date": "2026-12-23",
+   "name": "Gold",
+   "symbol": "GC=F",
+   "pred": -1,
+   "chg": 0.39,
+   "hit": false
+  },
+  {
+   "date": "2026-12-23",
+   "name": "US-Rendite 10 J.",
+   "symbol": "^TNX",
+   "pred": 1,
+   "chg": 0.36,
+   "hit": true
+  },
+  {
+   "date": "2026-12-23",
+   "name": "US-Rendite 5 J.",
+   "symbol": "^FVX",
+   "pred": 1,
+   "chg": 0.31,
+   "hit": true
+  },
+  {
+   "date": "2026-12-23",
+   "name": "Dollar-Index",
+   "symbol": "DX-Y.NYB",
+   "pred": 1,
+   "chg": 0.16,
+   "hit": true
+  },
+  {
+   "date": "2026-12-23",
+   "name": "Nasdaq 100",
+   "symbol": "^NDX",
+   "pred": 1,
+   "chg": -0.12,
+   "hit": false
+  },
+  {
+   "date": "2026-12-23",
+   "name": "Euro/US-Dollar",
+   "symbol": "EURUSD=X",
+   "pred": -1,
+   "chg": -0.04,
+   "hit": true
+  },
+  {
+   "date": "2026-12-22",
+   "name": "AMD",
+   "symbol": "AMD",
+   "pred": 1,
+   "chg": -5.8,
+   "hit": false
+  },
   {
    "date": "2026-12-22",
    "name": "Aluminium",
@@ -179,115 +275,19 @@
   },
   {
    "date": "2026-12-22",
-   "name": "Infineon",
-   "symbol": "IFX.DE",
+   "name": "Micron",
+   "symbol": "MU",
    "pred": 1,
-   "chg": -2.25,
+   "chg": -3.26,
    "hit": false
   },
   {
    "date": "2026-12-22",
-   "name": "Nasdaq 100",
-   "symbol": "^NDX",
+   "name": "Broadcom",
+   "symbol": "AVGO",
    "pred": 1,
-   "chg": -1.33,
+   "chg": -2.71,
    "hit": false
-  },
-  {
-   "date": "2026-12-22",
-   "name": "Deutsche Bank",
-   "symbol": "DBK.DE",
-   "pred": -1,
-   "chg": 1.13,
-   "hit": false
-  },
-  {
-   "date": "2026-12-22",
-   "name": "Hensoldt",
-   "symbol": "HAG.DE",
-   "pred": 1,
-   "chg": 1.1,
-   "hit": true
-  },
-  {
-   "date": "2026-12-22",
-   "name": "Siemens",
-   "symbol": "SIE.DE",
-   "pred": -1,
-   "chg": 0.68,
-   "hit": false
-  },
-  {
-   "date": "2026-12-22",
-   "name": "Rheinmetall",
-   "symbol": "RHM.DE",
-   "pred": -1,
-   "chg": 0.57,
-   "hit": false
-  },
-  {
-   "date": "2026-12-22",
-   "name": "Gold",
-   "symbol": "GC=F",
-   "pred": -1,
-   "chg": -0.57,
-   "hit": true
-  },
-  {
-   "date": "2026-12-22",
-   "name": "BAE Systems",
-   "symbol": "BA.L",
-   "pred": 1,
-   "chg": -0.51,
-   "hit": false
-  },
-  {
-   "date": "2026-12-22",
-   "name": "Euro/US-Dollar",
-   "symbol": "EURUSD=X",
-   "pred": -1,
-   "chg": 0.24,
-   "hit": false
-  },
-  {
-   "date": "2026-12-22",
-   "name": "US-Rendite 10 J.",
-   "symbol": "^TNX",
-   "pred": 1,
-   "chg": 0.02,
-   "hit": true
-  },
-  {
-   "date": "2026-12-22",
-   "name": "US-Rendite 5 J.",
-   "symbol": "^FVX",
-   "pred": 1,
-   "chg": -0.02,
-   "hit": false
-  },
-  {
-   "date": "2026-12-22",
-   "name": "Dollar-Index",
-   "symbol": "DX-Y.NYB",
-   "pred": 1,
-   "chg": 0.02,
-   "hit": true
-  },
-  {
-   "date": "2026-12-22",
-   "name": "US-Dollar/Yen",
-   "symbol": "JPY=X",
-   "pred": 1,
-   "chg": 0.0,
-   "hit": null
-  },
-  {
-   "date": "2026-12-21",
-   "name": "BAE Systems",
-   "symbol": "BA.L",
-   "pred": 1,
-   "chg": 5.25,
-   "hit": true
   }
  ],
  "method": "Prognose = Vorzeichen eines Punktesystems aus vier Indikatoren (Trend (Kurs über/unter SMA50); Momentum (5 Tage); RSI-Extreme (Gegenbewegung); Relative Stärke (Frühindikator)), nur ab Betrag 1.0. Sie nutzt ausschließlich Daten bis zum Vortagesschluss und wird morgens im Repo festgeschrieben. Bewertung: Schlusskurs des Tages gegen Vortagesschluss. Rückschau = dieselben Regeln auf die letzten 200 Handelstage, ohne spätere Daten; die Regeln wurden nicht an diesen Daten optimiert, sind aber vor der Rückschau festgelegt worden - Zufallstreffer sind möglich."
