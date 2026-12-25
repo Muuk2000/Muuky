@@ -1,15 +1,13 @@
 {
- "generated": "2026-12-23T11:53+00:00",
+ "generated": "2026-12-25T11:50+00:00",
  "pairs": [
   {
-   "tone_now": -1.32,
-   "tone_base": -1.77,
-   "tone_z": 0.34,
-   "tension_ratio": 0.65,
+   "tone_now": -2.44,
+   "tone_base": -1.54,
+   "tone_z": -0.79,
+   "tension_ratio": 1.24,
    "state": "unverändert",
    "spark": [
-    -3.96,
-    -4.11,
     -1.4,
     -1.04,
     -1.43,
@@ -34,7 +32,10 @@
     -1.71,
     -0.79,
     -0.92,
-    -2.26
+    -2.26,
+    -2.57,
+    -3.33,
+    -1.43
    ],
    "pair": "USA – Russland"
   }
@@ -42,28 +43,28 @@
  "markets": [
   {
    "name": "S&P 500",
-   "d1": 0.66,
-   "m1": 2.42
+   "d1": 0.71,
+   "m1": 3.19
   },
   {
    "name": "Luft/Rüstung (ETF)",
-   "d1": 1.94,
-   "m1": 9.64
+   "d1": 0.72,
+   "m1": 11.5
   },
   {
    "name": "Rheinmetall",
-   "d1": 1.52,
-   "m1": 10.02
+   "d1": 3.56,
+   "m1": 12.23
   },
   {
    "name": "Öl (WTI)",
-   "d1": -3.25,
-   "m1": 1.78
+   "d1": -0.44,
+   "m1": -1.37
   },
   {
    "name": "Gold",
-   "d1": 0.28,
-   "m1": -0.93
+   "d1": 0.78,
+   "m1": 2.38
   }
  ],
  "note": "Automatische Auswertung der Medien-Stimmung (GDELT), kein Lagebericht. Viel Rauschen."

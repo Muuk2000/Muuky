@@ -1,50 +1,51 @@
 {
- "generated": "2026-12-24T12:01+00:00",
+ "generated": "2026-12-25T11:52+00:00",
  "mode": "regelbasiert",
- "date": "2026-12-24",
- "words": 307,
+ "date": "2026-12-25",
+ "words": 311,
  "sections": [
   {
    "title": "Marktüberblick",
    "lines": [
-    "Stand 24.12.2026: 11 von 13 Weltindizes im Plus (Ø +0,5 %).",
-    "USA: Dow Jones +0,7 %, S&P 500 +0,8 %, Nasdaq 100 +1,2 %.",
-    "Europa: DAX +1,4 %, Euro Stoxx 50 +0,0 %, FTSE 100 +0,3 %.",
-    "Asien/Pazifik: Nikkei 225 +0,7 %, Hang Seng +0,5 %, Shanghai Comp. +0,1 %, Kospi +0,4 %, ASX 200 +0,7 %.",
+    "Stand 25.12.2026: 10 von 13 Weltindizes im Plus (Ø +0,3 %).",
+    "USA: Dow Jones +0,9 %, S&P 500 +0,7 %, Nasdaq 100 +0,5 %.",
+    "Europa: DAX +1,4 %, Euro Stoxx 50 +0,2 %, FTSE 100 +0,3 %.",
+    "Asien/Pazifik: Nikkei 225 -0,6 %, Hang Seng +0,5 %, Shanghai Comp. -0,7 %, Kospi +0,4 %, ASX 200 +0,7 %.",
     "Auf oder nahe dem 52-Wochen-Hoch: FTSE 100."
    ]
   },
   {
    "title": "Branchen",
    "lines": [
-    "Stärkste Branchen heute: Halbleiter US (ETF) +1,8 %, Halbleiter (ETF) +1,8 %. Schwächste: Robotik & AI (ETF) +0,0 %, Energie (US, ETF) +0,1 %.",
-    "Frühwarnung (relative Stärke lässt nach): Biotech (US, ETF), Versorger (US, ETF).",
-    "Rohstoffe als mögliche Treiber: Gold +1,1 %, Öl (WTI) -0,2 %, Kupfer +1,9 %, US-Erdgas -12,1 %.",
-    "Zinsen und Währungen: US-Rendite 10 J. +0,3 %, Euro/Dollar -0,1 %, Dollar-Index -0,1 %."
+    "Stärkste Branchen heute: Robotik & AI (ETF) +1,8 %, Finanzen Europa (ETF) +1,4 %. Schwächste: Halbleiter US (ETF) -1,0 %, Halbleiter (ETF) -0,7 %.",
+    "Frühsignal (relative Stärke dreht nach oben, Kurs noch nicht bestätigt): Energie (US, ETF), Finanzen Europa (ETF).",
+    "Frühwarnung (relative Stärke lässt nach): Biotech (US, ETF).",
+    "Rohstoffe als mögliche Treiber: Gold +0,8 %, Öl (WTI) -0,4 %, Kupfer +0,8 %, US-Erdgas -2,8 %.",
+    "Zinsen und Währungen: US-Rendite 10 J. +0,0 %, Euro/Dollar +0,4 %, Dollar-Index -0,3 %."
    ]
   },
   {
    "title": "Auffällige Einzelwerte",
    "lines": [
-    "Nvidia +4,4 % (Frühsignal: relative Stärke dreht nach oben (+8,8 % in 5 Tagen), Kurs noch nicht bestätigt). Schlagzeile: „Nvidia: US-Kongress verschärft Exportregeln für KI-Chips nach Skandal“ (Spiegel).",
-    "Rheinmetall +3,6 % (Starke Tagesbewegung +3,6 %). Schlagzeile: „Rheinmetall will Alstom-Flächen in Kassel und 450 Beschäftigte übernehmen“ (hessenschau.de).",
-    "Broadcom +2,8 % (Starke Tagesbewegung +2,8 %). Schlagzeile: „Discount Optionsschein Call auf Broadcom Inc 390,00 / 420,00 18.3.2027“ (CMC Markets)."
+    "Rheinmetall +3,6 % (Starke Tagesbewegung +3,6 %). Schlagzeile: „Rheinmetall: Finanzchef geht – die Details“ (Der Aktionär).",
+    "Allianz +1,6 % (Nahe/auf 52-Wochen-Hoch - Ausbruch/Trendstärke). Schlagzeile: „ALLIANZ GLOBAL INVESTORS FUND - ALLIANZ GERMAN EQUITY FONDS aktueller Kurs | A1J5TA | LU0840617350“ (Finanzen.net).",
+    "Eli Lilly +1,6 %. Schlagzeile: „Pharma: 1.800 Menschen arbeiten am Bau von Eli-Lilly-Werk in Alzey“ (DIE ZEIT)."
    ]
   },
   {
    "title": "Wirtschaft und Geopolitik",
    "lines": [
-    "USA – Russland: Medienstimmung „unverändert“ (Ton -1,3 gegenüber -1,8 im 30-Tage-Schnitt).",
-    "Erdgas Europa (TTF): 66,5 €/MWh, -5,1 % heute, Lage „eher fallend“.",
-    "Bitcoin: 48.224 $, +2,6 % heute, Lage „eher bärisch“.",
+    "USA – Russland: Medienstimmung „unverändert“ (Ton -2,4 gegenüber -1,5 im 30-Tage-Schnitt).",
+    "Erdgas Europa (TTF): 63,8 €/MWh, -4,0 % heute, Lage „eher fallend“.",
+    "Bitcoin: 50.301 $, +2,3 % heute, Lage „eher bärisch“.",
     "Konjunkturdaten sind nicht hinterlegt; keine Aussage dazu."
    ]
   },
   {
    "title": "Stimmung",
    "lines": [
-    "VIX 15,6 (-0,8 %): ruhig; im Jahresvergleich Perzentil 19.",
-    "37 % der beobachteten Werte liegen über SMA50 und SMA200 (intakter Trend); 1 überkauft (RSI ≥ 70), 1 überverkauft (RSI ≤ 30).",
+    "VIX 14,8 (-5,5 %): ruhig; im Jahresvergleich Perzentil 6.",
+    "43 % der beobachteten Werte liegen über SMA50 und SMA200 (intakter Trend); 1 überkauft (RSI ≥ 70), 1 überverkauft (RSI ≤ 30).",
     "Gesamtbild: gemischt/neutral."
    ]
   },
