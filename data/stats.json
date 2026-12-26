@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T11:50+00:00",
+ "generated": "2026-12-26T01:27+00:00",
  "demo": false,
  "live": {
   "n": 748,
@@ -85,15 +85,15 @@
  },
  "live_offen": 55,
  "backtest": {
-  "n": 9872,
-  "hits": 4842,
+  "n": 9871,
+  "hits": 4841,
   "rate": 49.0,
   "ci": 1.0,
   "base_up": 51.8,
   "edge": -2.7,
   "by_group": {
    "Welt-Indizes": {
-    "n": 1560,
+    "n": 1559,
     "rate": 47.4
    },
    "Zinsen & Währungen": {
@@ -143,17 +143,17 @@
     "rate": 50.6
    },
    "fällt": {
-    "n": 4786,
+    "n": 4785,
     "rate": 47.4
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 9872,
+    "n": 9871,
     "rate": 49.0
    },
    "Momentum (5 Tage)": {
-    "n": 9841,
+    "n": 9840,
     "rate": 49.0
    },
    "RSI-Extreme (Gegenbewegung)": {
@@ -165,8 +165,8 @@
     "rate": 49.6
    }
   },
-  "tage_x_werte": 14288,
-  "abdeckung": 69.4
+  "tage_x_werte": 14283,
+  "abdeckung": 69.5
  },
  "recent": [
   {
