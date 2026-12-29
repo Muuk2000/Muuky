@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-26T01:27+00:00",
+ "generated": "2026-12-29T03:52+00:00",
  "demo": false,
  "live": {
-  "n": 748,
-  "hits": 294,
-  "rate": 39.3,
+  "n": 749,
+  "hits": 295,
+  "rate": 39.4,
   "ci": 3.5,
-  "base_up": 65.0,
-  "edge": -25.7,
+  "base_up": 64.9,
+  "edge": -25.5,
   "by_group": {
    "Welt-Indizes": {
-    "n": 128,
-    "rate": 42.2
+    "n": 129,
+    "rate": 42.6
    },
    "Zinsen & Währungen": {
     "n": 54,
@@ -60,17 +60,17 @@
     "rate": 54.9
    },
    "fällt": {
-    "n": 422,
-    "rate": 27.3
+    "n": 423,
+    "rate": 27.4
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 748,
-    "rate": 39.3
+    "n": 749,
+    "rate": 39.4
    },
    "Momentum (5 Tage)": {
-    "n": 745,
+    "n": 746,
     "rate": 43.8
    },
    "RSI-Extreme (Gegenbewegung)": {
@@ -83,92 +83,100 @@
    }
   }
  },
- "live_offen": 55,
+ "live_offen": 54,
  "backtest": {
-  "n": 9871,
-  "hits": 4841,
+  "n": 9870,
+  "hits": 4836,
   "rate": 49.0,
   "ci": 1.0,
   "base_up": 51.8,
-  "edge": -2.7,
+  "edge": -2.8,
   "by_group": {
    "Welt-Indizes": {
-    "n": 1559,
+    "n": 1556,
     "rate": 47.4
    },
    "Zinsen & Währungen": {
-    "n": 869,
-    "rate": 51.4
+    "n": 872,
+    "rate": 51.6
    },
    "Finanzen": {
-    "n": 1027,
-    "rate": 49.5
+    "n": 1029,
+    "rate": 49.7
    },
    "Industrie": {
-    "n": 672,
-    "rate": 48.1
+    "n": 671,
+    "rate": 48.0
    },
    "Rüstung": {
-    "n": 913,
+    "n": 912,
     "rate": 51.0
    },
    "Energie & Versorger": {
-    "n": 901,
-    "rate": 49.4
+    "n": 900,
+    "rate": 49.3
    },
    "Gesundheit & Pharma": {
     "n": 855,
-    "rate": 47.1
+    "rate": 47.0
    },
    "Edelmetalle": {
-    "n": 418,
-    "rate": 51.2
+    "n": 417,
+    "rate": 50.8
    },
    "Industriemetalle": {
-    "n": 507,
-    "rate": 46.4
+    "n": 506,
+    "rate": 46.0
    },
    "Halbleiter": {
-    "n": 1262,
-    "rate": 49.8
+    "n": 1265,
+    "rate": 49.9
    },
    "AI": {
-    "n": 888,
-    "rate": 48.6
+    "n": 887,
+    "rate": 48.3
    }
   },
   "by_direction": {
    "steigt": {
-    "n": 5086,
+    "n": 5096,
     "rate": 50.6
    },
    "fällt": {
-    "n": 4785,
-    "rate": 47.4
+    "n": 4774,
+    "rate": 47.3
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 9871,
+    "n": 9870,
     "rate": 49.0
    },
    "Momentum (5 Tage)": {
-    "n": 9840,
+    "n": 9839,
     "rate": 49.0
    },
    "RSI-Extreme (Gegenbewegung)": {
-    "n": 772,
-    "rate": 54.4
+    "n": 771,
+    "rate": 54.5
    },
    "Relative Stärke (Frühindikator)": {
     "n": 6095,
     "rate": 49.6
    }
   },
-  "tage_x_werte": 14283,
-  "abdeckung": 69.5
+  "tage_x_werte": 14285,
+  "abdeckung": 69.4
  },
  "recent": [
+  {
+   "date": "2026-12-25",
+   "name": "Shanghai Comp.",
+   "symbol": "000001.SS",
+   "pred": -1,
+   "chg": -0.73,
+   "hit": true
+  },
   {
    "date": "2026-12-24",
    "name": "Robotik & AI (ETF)",
@@ -279,14 +287,6 @@
    "symbol": "XLB",
    "pred": -1,
    "chg": 0.85,
-   "hit": false
-  },
-  {
-   "date": "2026-12-24",
-   "name": "Novo Nordisk",
-   "symbol": "NVO",
-   "pred": -1,
-   "chg": 0.84,
    "hit": false
   }
  ],
