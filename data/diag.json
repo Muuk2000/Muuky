@@ -1,8 +1,11 @@
 {
- "news_google": 72,
- "news_yahoo": 3,
+ "news_google": 70,
+ "news_yahoo": 4,
  "news_errors": [
-  "Google ^NSEI: HTTP Error 429: Too Many Requests"
+  "Google ^DJI: HTTP Error 429: Too Many Requests",
+  "Google ^BVSP: HTTP Error 429: Too Many Requests",
+  "Google EXX6.DE: HTTP Error 429: Too Many Requests",
+  "Google BOTZ: HTTP Error 429: Too Many Requests"
  ],
  "sample": {
   "symbol": "^DJI",

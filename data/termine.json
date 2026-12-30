@@ -9,6 +9,11 @@
    "date": "2027-01-14",
    "what": "Quartalszahlen TSMC",
    "kind": "earnings"
+  },
+  {
+   "date": "2027-01-19",
+   "what": "Quartalszahlen Goldman Sachs",
+   "kind": "earnings"
   }
  ],
  "errors": [],

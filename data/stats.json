@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T02:01+00:00",
+ "generated": "2026-12-30T12:21+00:00",
  "demo": false,
  "live": {
   "n": 749,
@@ -83,89 +83,89 @@
    }
   }
  },
- "live_offen": 54,
+ "live_offen": 110,
  "backtest": {
-  "n": 9858,
-  "hits": 4826,
+  "n": 9901,
+  "hits": 4852,
   "rate": 49.0,
   "ci": 1.0,
-  "base_up": 51.9,
-  "edge": -3.0,
+  "base_up": 51.8,
+  "edge": -2.8,
   "by_group": {
    "Welt-Indizes": {
-    "n": 1554,
-    "rate": 47.3
+    "n": 1561,
+    "rate": 47.5
    },
    "Zinsen & Währungen": {
-    "n": 877,
-    "rate": 51.9
+    "n": 878,
+    "rate": 52.1
    },
    "Finanzen": {
-    "n": 1028,
-    "rate": 49.6
-   },
-   "Industrie": {
-    "n": 669,
-    "rate": 47.8
-   },
-   "Rüstung": {
-    "n": 911,
-    "rate": 50.9
-   },
-   "Energie & Versorger": {
-    "n": 900,
-    "rate": 49.3
-   },
-   "Gesundheit & Pharma": {
-    "n": 853,
-    "rate": 46.8
-   },
-   "Edelmetalle": {
-    "n": 419,
-    "rate": 51.3
-   },
-   "Industriemetalle": {
-    "n": 505,
-    "rate": 46.1
-   },
-   "Halbleiter": {
-    "n": 1259,
+    "n": 1035,
     "rate": 49.8
    },
+   "Industrie": {
+    "n": 672,
+    "rate": 47.6
+   },
+   "Rüstung": {
+    "n": 916,
+    "rate": 50.7
+   },
+   "Energie & Versorger": {
+    "n": 905,
+    "rate": 49.4
+   },
+   "Gesundheit & Pharma": {
+    "n": 856,
+    "rate": 46.7
+   },
+   "Edelmetalle": {
+    "n": 418,
+    "rate": 51.9
+   },
+   "Industriemetalle": {
+    "n": 507,
+    "rate": 46.0
+   },
+   "Halbleiter": {
+    "n": 1267,
+    "rate": 50.0
+   },
    "AI": {
-    "n": 883,
+    "n": 886,
     "rate": 48.0
    }
   },
   "by_direction": {
    "steigt": {
-    "n": 5103,
+    "n": 5137,
     "rate": 50.6
    },
    "fällt": {
-    "n": 4755,
-    "rate": 47.2
+    "n": 4764,
+    "rate": 47.3
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 9858,
+    "n": 9901,
     "rate": 49.0
    },
    "Momentum (5 Tage)": {
-    "n": 9827,
+    "n": 9870,
     "rate": 49.0
    },
    "RSI-Extreme (Gegenbewegung)": {
-    "n": 771,
-    "rate": 54.6
+    "n": 772,
+    "rate": 54.7
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 6086,
-    "rate": 49.6
+    "n": 6105,
+    "rate": 49.5
    }
   },
-  "tage_x_werte": 14258,
+  "tage_x_werte": 14311,
   "abdeckung": 69.5
  },
  "recent": [
