@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T01:58+00:00",
+ "generated": "2027-01-02T02:06+00:00",
  "demo": false,
  "live": {
   "n": 805,
@@ -85,36 +85,36 @@
  },
  "live_offen": 0,
  "backtest": {
-  "n": 9879,
-  "hits": 4850,
+  "n": 9784,
+  "hits": 4803,
   "rate": 49.1,
   "ci": 1.0,
-  "base_up": 51.6,
-  "edge": -2.5,
+  "base_up": 51.4,
+  "edge": -2.3,
   "by_group": {
    "Welt-Indizes": {
     "n": 1559,
-    "rate": 47.3
+    "rate": 47.4
    },
    "Zinsen & Währungen": {
-    "n": 876,
-    "rate": 52.3
+    "n": 763,
+    "rate": 52.4
    },
    "Finanzen": {
-    "n": 1036,
-    "rate": 50.1
+    "n": 1040,
+    "rate": 50.3
    },
    "Industrie": {
-    "n": 669,
+    "n": 672,
     "rate": 47.5
    },
    "Rüstung": {
-    "n": 913,
-    "rate": 50.9
+    "n": 917,
+    "rate": 50.8
    },
    "Energie & Versorger": {
-    "n": 903,
-    "rate": 49.2
+    "n": 900,
+    "rate": 49.1
    },
    "Gesundheit & Pharma": {
     "n": 857,
@@ -126,47 +126,47 @@
    },
    "Industriemetalle": {
     "n": 506,
-    "rate": 46.0
+    "rate": 45.8
    },
    "Halbleiter": {
-    "n": 1261,
-    "rate": 50.2
+    "n": 1267,
+    "rate": 50.4
    },
    "AI": {
-    "n": 881,
+    "n": 885,
     "rate": 48.0
    }
   },
   "by_direction": {
    "steigt": {
-    "n": 5139,
-    "rate": 50.6
+    "n": 5056,
+    "rate": 50.4
    },
    "fällt": {
-    "n": 4740,
-    "rate": 47.5
+    "n": 4728,
+    "rate": 47.7
    }
   },
   "by_component": {
    "Trend (Kurs über/unter SMA50)": {
-    "n": 9879,
+    "n": 9784,
     "rate": 49.1
    },
    "Momentum (5 Tage)": {
-    "n": 9849,
+    "n": 9755,
     "rate": 49.1
    },
    "RSI-Extreme (Gegenbewegung)": {
-    "n": 765,
+    "n": 767,
     "rate": 54.2
    },
    "Relative Stärke (Frühindikator)": {
-    "n": 6093,
+    "n": 6111,
     "rate": 49.7
    }
   },
-  "tage_x_werte": 14270,
-  "abdeckung": 69.6
+  "tage_x_werte": 14101,
+  "abdeckung": 69.7
  },
  "recent": [
   {
